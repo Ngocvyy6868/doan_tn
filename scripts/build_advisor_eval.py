@@ -144,5 +144,14 @@ for i in range(45):
 
 out = root / 'data/eval/advisor_eval.jsonl'
 out.parent.mkdir(parents=True, exist_ok=True)
+if out.exists():
+    existing = {
+        row['id']: row for row in map(json.loads, out.read_text(encoding='utf8').splitlines())
+        if row['group'] == 'complete' and row.get('relevant_product_ids')
+    }
+    for row in rows:
+        previous = existing.get(row['id'])
+        if previous and all(previous[key] == row[key] for key in ('messages', 'requirements')):
+            row['relevant_product_ids'] = previous['relevant_product_ids']
 out.write_text(''.join(json.dumps(r, ensure_ascii=False) + '\n' for r in rows), encoding='utf8')
 print({g: sum(r['group'] == g for r in rows) for g in ('vague', 'complete', 'lookup')}, '→', out)
