@@ -1,0 +1,98 @@
+[
+  {
+    "id": "mygear-pc-10595",
+    "sku": "MYGEAR-10595",
+    "category": "pc",
+    "brand": "ASUS",
+    "name": "PC ASUS ROG G1000 Edition 20 (2026) GM1000 (Ryzen 9 9950X3D / RTX 5080 / 64GB / 2TB)",
+    "badge": "Giá ước tính",
+    "price": 155826140,
+    "stock": 1,
+    "img": "/images/parts/gm1000.jpg",
+    "description": "Giá ước tính theo tổng giá linh kiện bán lẻ tương đương, chưa gồm công lắp. MyGear để giá liên hệ. Mã linh kiện OEM có thể khác phương án bán lẻ. Tồn kho giả lập.\nCấu hình theo bản lưu MyGear: https://mygear.com.vn/asus-rog-g1000-edition-20-2026-gm1000",
+    "specs": {
+      "CPU": "AMD Ryzen 9 9950X3D (16 nhân, 32 luồng)",
+      "Mainboard": "Bo mạch ASUS GM1000, 4 khe DDR5 U-DIMM, 4 khe M.2 2280, 6 cổng SATA",
+      "RAM": "64GB (2 x 32GB) DDR5 U-DIMM, tối đa 128GB",
+      "VGA": "GeForce RTX 5080 ROG OC 16GB GDDR7 (3 DP, 2 HDMI)",
+      "SSD": "2TB (2 x 1TB) M.2 2280 NVMe PCIe 4.0",
+      "PSU": "1000W 80 Plus Gold (công suất đỉnh 2000W)",
+      "Case": "ASUS ROG G1000 Edition 20 đen, 29 × 58,27 × 61,48 cm",
+      "Tản nhiệt": "Tản nhiệt nước 420 mm",
+      "Hệ điều hành": "Windows 11 Home"
+    }
+  },
+  {
+    "id": "cpu-100-100000719wof",
+    "category": "cpu",
+    "brand": "AMD",
+    "sku": "100-100000719WOF",
+    "name": "CPU AMD Ryzen 9 9950X3D (AM5, 16 nhân 32 luồng, 170W)",
+    "price": 21438400,
+    "img": "/images/parts/9950x3d.jpg",
+    "stock": 1,
+    "specs": {
+      "socket": "AM5",
+      "cores": 16,
+      "threads": 32,
+      "base_ghz": 4.3,
+      "boost_ghz": 5.7,
+      "tdp_w": 170,
+      "has_igpu": true,
+      "stock_cooler": false
+    },
+    "description": "CPU bán lẻ cùng model với cấu hình GM1000 trên MyGear. Không kèm tản nhiệt.\nGiá tham khảo từ https://apshop.vn/products/cpu-amd-ryzen-9-9950x3d\nTồn kho giả lập cho catalog demo."
+  },
+  {
+    "id": "gpu-rog-astral-rtx5080-o16g-gaming",
+    "category": "gpu",
+    "brand": "ASUS",
+    "sku": "ROG-ASTRAL-RTX5080-O16G-GAMING",
+    "name": "VGA ASUS ROG Astral GeForce RTX 5080 OC 16GB GDDR7",
+    "price": 48990000,
+    "img": "/images/parts/astral-5080-oc.png",
+    "stock": 1,
+    "specs": {
+      "chip": "GeForce RTX 5080",
+      "vram_gb": 16,
+      "tdp_w": 360,
+      "length_mm": 357.6
+    },
+    "description": "Phương án bán lẻ tham khảo cho cấu hình GM1000. Chưa xác nhận mã OEM trong máy.\nGiá tham khảo từ https://cellphones.com.vn/vga-asus-rog-astral-geforce-rtx-5080-oc-16gb.html\nTồn kho giả lập cho catalog demo."
+  },
+  {
+    "id": "cooler-arctic-lf-iii-pro-420",
+    "category": "cooler",
+    "brand": "ARCTIC",
+    "sku": "ARCTIC-LF-III-PRO-420",
+    "name": "Tản nhiệt nước ARCTIC Liquid Freezer III Pro 420",
+    "price": 3990000,
+    "img": "/images/parts/arctic-420-pro.webp",
+    "stock": 1,
+    "specs": {
+      "cooler_type": "liquid",
+      "sockets": [
+        "AM5",
+        "AM4",
+        "LGA1700",
+        "LGA1851"
+      ],
+      "height_mm": null,
+      "tdp_w": null,
+      "radiator_mm": 420
+    },
+    "description": "Phương án bán lẻ tham khảo cho cấu hình GM1000. Chưa xác nhận mã OEM trong máy.\nGiá tham khảo từ https://sicomp.vn/tan-nhiet-nuoc-arctic-liquid-freezer-iii-pro-420\nTồn kho giả lập cho catalog demo."
+  },
+  {
+    "id": "license-kw9-00632",
+    "category": "license",
+    "brand": "Microsoft",
+    "sku": "KW9-00632",
+    "name": "Bản quyền Microsoft Windows 11 Home 64-bit OEM (KW9-00632)",
+    "price": 3058000,
+    "img": "/images/parts/win11-home-kw9.jpg",
+    "stock": 1,
+    "specs": {},
+    "description": "Phương án bán lẻ tham khảo cho cấu hình GM1000. Chưa xác nhận mã OEM trong máy.\nGiá tham khảo từ https://smnet.vn/san-pham/microsoft-windows-home-11-64bit-eng-intl-1pk-dsp-oei-kw9-00632/\nTồn kho giả lập cho catalog demo."
+  }
+]

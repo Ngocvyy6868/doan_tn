@@ -47,8 +47,12 @@ def check_build(products, final=True):
 
     add('R1', ['cpu', 'mainboard'], 'Socket CPU – mainboard',
         lambda c, m: fold(c['socket']) == fold(m['socket']), [(0, 'socket'), (1, 'socket')])
-    add('R2', ['ram', 'mainboard'], 'Chuẩn RAM',
-        lambda r, m: bool(values(r['ram_type']) & values(m['ram_type'])),
+    def ram_compatible(r, m):
+        def slot(spec):
+            return fold(spec.get('ram_form_factor') or 'DIMM').replace('-', '').replace(' ', '')
+        return slot(r) == slot(m) and bool(values(r['ram_type']) & values(m['ram_type']))
+
+    add('R2', ['ram', 'mainboard'], 'Chuẩn RAM', ram_compatible,
         [(0, 'ram_type'), (1, 'ram_type')])
     add('R3', ['ram', 'mainboard'], 'Số thanh RAM / số khe',
         lambda r, m: ge(m['ram_slots'], r['modules']), [(0, 'modules'), (1, 'ram_slots')])
@@ -77,14 +81,17 @@ def check_build(products, final=True):
     add('R10', ['case', 'gpu'], 'Chiều dài GPU',
         lambda k, g: ge(k['max_gpu_length_mm'], g['length_mm']),
         [(0, 'max_gpu_length_mm'), (1, 'length_mm')], unknown_severity='warning')
-    # R11 applies to air coolers. An AIO has no tower height; its radiator mount is not modelled,
-    # so it is a non-blocking warning instead of an unknown error.
     cooler_type = fold(by_cat.get('cooler', {}).get('specs', {}).get('cooler_type') or '')
-    if cooler_type in LIQUID and 'case' in by_cat:
-        checks.append({'code': 'R11', 'rule': 'Chiều cao tản nhiệt', 'severity': 'warning',
-                       'pair': by_cat['case'].get('name', 'case') + ' / ' + by_cat['cooler'].get('name', 'cooler'),
-                       'status': 'unknown',
-                       'message': 'Tản nước không áp dụng chiều cao tản khí; cần kiểm tra vị trí lắp radiator trên case.'})
+    if cooler_type in LIQUID:
+        def radiator_supported(case, cooler):
+            size = number(cooler.get('radiator_mm'))
+            sizes = {number(value) for value in values(case.get('radiator_sizes_mm'))}
+            if not size or not (sizes - {None}):
+                return None
+            return size in sizes
+
+        add('R11', ['case', 'cooler'], 'Cỡ radiator tản nước / case',
+            radiator_supported, unknown_severity='warning')
     else:
         add('R11', ['case', 'cooler'], 'Chiều cao tản nhiệt',
             lambda k, t: None if fold(t.get('cooler_type', '')) not in AIR else

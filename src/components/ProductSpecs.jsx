@@ -24,6 +24,12 @@ export function keySpecs(product, limit = 4) {
  const out = [];
  const add = (Icon, label, text, ...needed) => {if (needed.every(has)) out.push({Icon, label, text});};
  switch (typeOf(product)) {
+  case 'pc':
+   add(Cpu, 'CPU', s.CPU, s.CPU);
+   add(Gpu, 'VGA', s.VGA, s.VGA);
+   add(MemoryStick, 'RAM', s.RAM, s.RAM);
+   add(HardDrive, 'SSD', s.SSD?.split(' M.2')[0], s.SSD);
+   break;
   case 'cpu':
    add(Microchip, 'Socket', s.socket, s.socket);
    add(Cpu, 'Nhân / luồng', `${s.cores} nhân / ${s.threads} luồng`, s.cores, s.threads);

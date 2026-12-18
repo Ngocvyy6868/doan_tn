@@ -2,6 +2,7 @@ import React, {useEffect, useRef, useState} from 'react';
 import {Bot, ChevronDown, History, Maximize2, MessageCircle, Minimize2, Plus, RefreshCw, Send, Sparkles, X} from 'lucide-react';
 import './chatbot.css';
 import {readStore, writeStore} from './SiteLayout.jsx';
+import {track, usePersonalization} from './Personalization.jsx';
 
 const endpoint = `${import.meta.env.VITE_API_BASE_URL || 'http://localhost:8000/api'}/chat/`;
 const STARTERS = [
@@ -75,6 +76,9 @@ function Checks({checks}) {
 }
 
 export default function Chatbot() {
+ const preference = usePersonalization();
+ const [pinCurrent, setPinCurrent] = useState(false);
+ const productId = location.pathname.startsWith('/product/') ? decodeURIComponent(location.pathname.split('/')[2] || '') : '';
  const [open, setOpen] = useState(false), [expanded, setExpanded] = useState(readExpanded), [messages, setMessages] = useState([]);
  const [input, setInput] = useState(''), [busy, setBusy] = useState(false);
  const [error, setError] = useState(''), [token, setToken] = useState(''), [login, setLogin] = useState(false);
@@ -119,11 +123,10 @@ export default function Chatbot() {
   pending.current = true; setBusy(true); setError('');
   setMessages(items => [...items, {role:'user', text, optimistic:true}]); setInput('');
   try {
-   const productId = location.pathname.startsWith('/product/') ? decodeURIComponent(location.pathname.split('/')[2] || '') : '';
    const response = await fetch(endpoint, {method:'POST', credentials:'include',
     headers:{'Content-Type':'application/json', 'X-CSRFToken':token},
     // swapIds: khách bấm "Đổi" một linh kiện; backend ghim sản phẩm mới và lắp lại phần còn lại.
-    body:JSON.stringify(swapIds ? {message:text, product_ids:swapIds, swap:true} : {message:text, product_ids:productId ? [productId] : []}), signal:AbortSignal.timeout(145000)});
+    body:JSON.stringify(swapIds ? {message:text, product_ids:swapIds, swap:true} : {message:text, product_ids:pinCurrent && productId ? [productId] : []}), signal:AbortSignal.timeout(145000)});
    const data = await response.json();
    if (!response.ok) {setLogin(response.status === 401); throw new Error(data.message || 'Không gửi được câu hỏi. Hãy mở lại chat để thử lại.');}
    setMessages(items => [...items.map(m => m.optimistic ? {role:m.role, text:m.text} : m), {...data, role:'assistant', text:data.answer}]);
@@ -146,7 +149,7 @@ export default function Chatbot() {
   } catch(e) {setError(e.message);}
   finally {pending.current = false; setBusy(false);}
  }
- async function addBuild(products) {
+ async function addBuild({products, budget, total, peripheral_reserve: reserve = 0, over_budget: overBudget}) {
   if (pending.current) return;
   pending.current = true; setBusy(true); setError('');
   try {
@@ -160,7 +163,20 @@ export default function Chatbot() {
    const data = await response.json();
    if (!response.ok) throw new Error(data.message || 'Không kiểm tra được cấu hình.');
    if (!data.can_add_to_cart) throw new Error([...data.errors, ...data.checks.filter(c => c.severity === 'error' && c.status !== 'pass').map(c => c.rule + ': ' + c.message)].join(' '));
+   const buildIds = new Set(products.map(p => p.id));
+   const currentTotal = data.products.reduce((sum, p) => sum + (buildIds.has(p.id) ? p.price : 0), 0);
+   const currentOverage = Number.isFinite(budget) ? Math.max(0, currentTotal + reserve - budget) : overBudget;
+   if (overBudget > 0 || currentOverage > 0 || currentTotal > total) {
+    const details = [
+     `Giá cấu hình hiện tại là ${money(currentTotal)}.`,
+     reserve > 0 && `Dự phòng phụ kiện ${money(reserve)}.`,
+     currentOverage > 0 && `Vượt ngân sách ${money(currentOverage)}.`,
+     'Anh/chị có muốn thêm cả bộ vào giỏ với mức giá này không?',
+    ].filter(Boolean).join('\n');
+    if (!window.confirm(details)) return;
+   }
    writeStore('techzone_cart', data.products.map(p => ({...p, q:p.quantity})));
+   track('CART_ADD', {ids:[...buildIds]});
    window.dispatchEvent(new CustomEvent('techzone:cart'));
    setMessages(items => [...items, {role:'assistant', text:'Đã thêm cấu hình vào giỏ theo giá và tồn kho hiện tại.'}]);
   } catch(e) {setError(e.message);}
@@ -212,6 +228,11 @@ export default function Chatbot() {
        {message.role !== 'user' && <span className="ai-avatar"><Sparkles/></span>}
        <div className="ai-bubble">
         <p className="ai-text">{message.text}</p>
+        {preference?.enabled && message.interest_names?.length > 0 && <div className="tz-interest">
+         <strong>{message.stage === 'clarification' ? 'Em có thể cân nhắc các món anh/chị quan tâm' : 'Linh kiện trùng với sở thích gần đây'}</strong>
+         {message.interest_names.map(name => <div key={name}>{name}</div>)}
+         <a href="/profile#personalization">Quản lý cá nhân hóa</a>
+        </div>}
         {message.products?.length > 0 && <div className="ai-products">{message.products.map(product => {
          const swappable = message.stage === 'recommendation' && index === messages.length - 1 && SWAPPABLE.has(product.cat);
          return <div className="ai-product-wrap" key={product.id}>
@@ -233,7 +254,9 @@ export default function Chatbot() {
         {message.errors?.map((a,i) => <p key={i} className="ai-error">{a}</p>)}
         {message.alternatives?.missing?.length > 0 && <Alternatives data={message.alternatives}/>}
         {message.checks?.length > 0 && <Checks checks={message.checks}/>}
-        {message.can_add_to_cart && <button type="button" className="ai-add" disabled={busy} onClick={() => addBuild(message.products)}>Thêm cả bộ vào giỏ</button>}
+        {message.can_add_to_cart && <button type="button" className="ai-add" disabled={busy} onClick={() => addBuild(message)}>
+         {message.over_budget > 0 ? 'Xem giá và xác nhận thêm cả bộ' : 'Thêm cả bộ vào giỏ'}
+        </button>}
         {index === messages.length - 1 && message.quick_replies?.map(group => <div key={group.question} className="ai-starters" role="group" aria-label={group.question}>
          {group.options.map(text => <button key={text} type="button" disabled={disabled} onClick={() => send(text)}>{text}</button>)}
         </div>)}
@@ -244,13 +267,14 @@ export default function Chatbot() {
      </div>
     </div>
     {error && <div className="ai-error ai-error-bar" role="alert">{error} {login && <a href="/login">Đăng nhập</a>}</div>}
+    {productId && !login && <label className="tz-pin"><input type="checkbox" checked={pinCurrent} onChange={e=>setPinCurrent(e.target.checked)}/> Giữ linh kiện đang xem khi ráp máy</label>}
     <form className="ai-composer" onSubmit={event => {event.preventDefault(); send();}}>
      <textarea ref={textarea} rows={1} aria-label="Câu hỏi tư vấn" maxLength={2000} value={input} disabled={busy || login}
       onChange={e => setInput(e.target.value)} placeholder="Nhập nhu cầu, ngân sách hoặc tên linh kiện…"
       onKeyDown={e => {if (e.key === 'Enter' && !e.shiftKey && !e.nativeEvent.isComposing) {e.preventDefault(); send();}}}/>
      <button aria-label="Gửi câu hỏi" disabled={disabled || !input.trim()}><Send/></button>
     </form>
-    <small className="ai-footnote">Enter để gửi · Shift+Enter xuống dòng · Giá và tồn kho lấy từ hệ thống</small>
+    <small className="ai-footnote">Enter để gửi · Shift+Enter xuống dòng {preference && <>· <a href="/profile#personalization">Cá nhân hóa {preference.enabled?'đang bật':'đang tắt'}</a></>}</small>
    </div>
   </section>}
  </>;

@@ -1,0 +1,116 @@
+[
+  {
+    "id": "cpu-100-100001978wof",
+    "sku": "100-100001978WOF",
+    "name": "CPU AMD Ryzen 9 9950X3D2 Dual Edition (16 nhân 32 luồng, AM5)",
+    "brand": "AMD",
+    "category": "cpu",
+    "price": 27040000,
+    "stock": 1,
+    "img": "/images/parts/9950x3d2.png",
+    "description": "Bản hộp không kèm tản nhiệt.\nLinh kiện bán lẻ thuộc cấu hình Hera TH024. Giá tham khảo từ https://tawin.vn/san-pham/cpu-amd-ryzen-9-9950x3d2-dual-edition-am5-16-core-32-thread-amd-3d-v-cache/\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "socket": "AM5",
+      "cores": 16,
+      "threads": 32,
+      "base_ghz": 4.3,
+      "boost_ghz": 5.6,
+      "tdp_w": 200,
+      "has_igpu": true,
+      "stock_cooler": false
+    }
+  },
+  {
+    "id": "mainboard-rog-crosshair-x870e-edition-20",
+    "sku": "ROG-CROSSHAIR-X870E-EDITION-20",
+    "name": "Mainboard ASUS ROG CROSSHAIR X870E EDITION 20 (AMD AM5, DDR5, E-ATX)",
+    "brand": "ASUS",
+    "category": "mainboard",
+    "price": 99990000,
+    "stock": 1,
+    "img": "/images/parts/x870e-ed20.png",
+    "description": "Có 5 khe M.2 trên bo mạch, hỗ trợ tối đa 9 khe khi dùng thêm card mở rộng.\nLinh kiện bán lẻ thuộc cấu hình Hera TH024. Giá tham khảo từ https://pcmarket.vn/mainboard-asus-rog-crosshair-x870e-edition-20\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "socket": "AM5",
+      "chipset": "X870E",
+      "form_factor": "E-ATX",
+      "ram_type": "DDR5",
+      "ram_slots": 4,
+      "max_ram_gb": 256,
+      "m2_slots": 5
+    }
+  },
+  {
+    "id": "case-rog-gr20-edition-20",
+    "sku": "ROG-GR20-EDITION-20",
+    "name": "Vỏ case ASUS ROG GR20 Edition 20",
+    "brand": "ASUS",
+    "category": "case",
+    "price": 19590000,
+    "stock": 1,
+    "img": "/images/parts/gr20.png",
+    "description": "Hỗ trợ E-ATX đến 12 × 10,9 inch, nguồn dài tối đa 190 mm và radiator 360 mm.\nLinh kiện bán lẻ thuộc cấu hình Hera TH024. Giá tham khảo từ https://hotgear.vn/products/case-asus-rog-gr20-edition-20\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "E-ATX",
+        "ATX",
+        "Micro ATX",
+        "Mini ITX"
+      ],
+      "max_gpu_length_mm": 368,
+      "max_cooler_height_mm": null,
+      "radiator_sizes_mm": [
+        "360"
+      ]
+    }
+  },
+  {
+    "id": "psu-rog-thor-1600t3-gaming-evo",
+    "sku": "ROG-THOR-1600T3-GAMING-EVO",
+    "name": "Nguồn ASUS ROG Thor 1600W Titanium III EVO ATX 3.1 80 Plus Titanium ARGB",
+    "brand": "ASUS",
+    "category": "psu",
+    "price": 21990000,
+    "stock": 1,
+    "img": "/images/parts/thor-1600-evo.webp",
+    "description": "Bản EVO, cáp rời toàn bộ.\nLinh kiện bán lẻ thuộc cấu hình Hera TH024. Giá tham khảo từ https://www.tnc.com.vn/nguon-asus-rog-thor-1600w-titanium-iii-evo.html\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "watt": 1600,
+      "efficiency": "80 Plus Titanium",
+      "modular": true
+    }
+  },
+  {
+    "id": "ssd-mz-v9s1t0bw",
+    "sku": "MZ-V9S1T0BW",
+    "name": "SSD Samsung 990 EVO Plus 1TB M.2 2280 PCIe 4.0 x4 NVMe 2.0 (MZ-V9S1T0BW)",
+    "brand": "Samsung",
+    "category": "ssd",
+    "price": 7690000,
+    "stock": 1,
+    "img": "/images/parts/mz-v9s1t0bw.webp",
+    "description": "Hỗ trợ PCIe 4.0 x4 hoặc PCIe 5.0 x2.\nLinh kiện bán lẻ thuộc cấu hình Hera TH024. Giá tham khảo từ https://tgbshop.vn/o-cung-ssd-samsung-990-evo-plus-1tb-pcie-4-0-x4-pcie-5-0-x2-nvme-v-nand-m-2-2280-mz-v9s1t0bw\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "interface": "nvme",
+      "capacity_gb": 1000,
+      "pcie_gen": 4
+    }
+  },
+  {
+    "id": "gpu-rog-astral-rtx5090-p32g-edition-20",
+    "sku": "ROG-ASTRAL-RTX5090-P32G-EDITION-20",
+    "name": "VGA ASUS ROG Astral GeForce RTX 5090 Edition 20 32GB GDDR7",
+    "brand": "ASUS",
+    "category": "gpu",
+    "price": 269699000,
+    "stock": 1,
+    "img": "/images/parts/5090-ed20.webp",
+    "description": "Dùng mức công suất tối đa 800W khi cấp điện kép để dự trù nguồn. Cần bo mạch hỗ trợ BTF để dùng chế độ này.\nLinh kiện bán lẻ thuộc cấu hình Hera TH024. Giá tham khảo từ https://akpc.vn/p/vga-asus-rog-astral-geforce-rtx-5090-edi\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "chip": "GeForce RTX 5090",
+      "vram_gb": 32,
+      "tdp_w": 800,
+      "length_mm": 357.6
+    }
+  }
+]

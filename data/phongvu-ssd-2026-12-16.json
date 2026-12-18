@@ -1,0 +1,84 @@
+[
+  {
+    "id": "pv-ssd-230500634",
+    "sku": "PV-230500634",
+    "name": "SSD Samsung 990 Pro 1TB M2 PCIe 4.0 NVMe (MZ-V9P1T0BW)",
+    "brand": "Samsung",
+    "category": "ssd",
+    "price": 8290000,
+    "old": 9390000,
+    "stock": 30,
+    "img": "https://lh3.googleusercontent.com/XejNwHFinB1QCQWQyMrvyqjhK1jmHsmtDMo2HBSQRNDuwdgUo6w1DF8I3C_gi-B1h2kDwI-hpVRJwHV4r1xOoRRs_iIYvDie",
+    "description": "Nguồn giá và ảnh: bản HTML lưu từ Phong Vũ. https://phongvu.vn/o-cung-ssd-samsung-990-pro-1tb-m2-pcie-4-0-mz-v9p1t0bw--s230500634\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "interface": "nvme",
+      "capacity_gb": 1000,
+      "pcie_gen": 4
+    }
+  },
+  {
+    "id": "pv-ssd-230500911",
+    "sku": "PV-230500911",
+    "name": "SSD Samsung 990 Pro 2TB M2 PCIe 4.0 NVMe (MZ-V9P2T0BW)",
+    "brand": "Samsung",
+    "category": "ssd",
+    "price": 16590000,
+    "stock": 30,
+    "img": "https://lh3.googleusercontent.com/_JD1lV2F3XaKUOm7Y1naRoMc0zkyM2PPfXQnBJudM23rJSlxUMMMkwfPNmc4b_iYo0aIScDn-6lY4gd7v_vx6-37mGxiJJ4",
+    "description": "Nguồn giá và ảnh: bản HTML lưu từ Phong Vũ. https://phongvu.vn/o-cung-gan-trong-ssd-samsung-990-pro-2tb-m2-pcie-4-0-mz-v9p2t0bw--s230500911\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "interface": "nvme",
+      "capacity_gb": 2000,
+      "pcie_gen": 4
+    }
+  },
+  {
+    "id": "pv-ssd-261001301",
+    "sku": "PV-261001301",
+    "name": "SSD SanDisk Optimus 5100 2TB NVMe M.2 PCIe 4.0 x4",
+    "brand": "SanDisk",
+    "category": "ssd",
+    "price": 12490000,
+    "stock": 30,
+    "img": "https://lh3.googleusercontent.com/3oRpWYu0tXtjp7MGNOHJCBVdM14BL6Xf_azf7n_PPw2B4HnlymoeH8jiyETUdAE9JmXEmdu1SbDgJCNnd01HRUW1wIUA7TmIRA=s0",
+    "description": "Nguồn giá và ảnh: bản HTML lưu từ Phong Vũ. https://phongvu.vn/o-cung-ssd-sandisk-optimus-5100-2tb-nvme-m-2-pcie-4-0-x4--s261001301\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "interface": "nvme",
+      "capacity_gb": 2000,
+      "pcie_gen": 4
+    }
+  },
+  {
+    "id": "pv-ssd-261001291",
+    "sku": "PV-261001291",
+    "name": "SSD Kingmax AX4480 256GB M.2 2280 NVMe PCIe 4.0",
+    "brand": "Kingmax",
+    "category": "ssd",
+    "price": 1490000,
+    "stock": 30,
+    "img": "https://lh3.googleusercontent.com/USxp-kR_05U0A2bCBC9wVfqanGULrDE2gN69M9uykQt1xVXXnTAno72FC79kTbCbKRemuRZpfi2Y3-391zc7F0mlXLQ1f5vf=s0",
+    "description": "Nguồn giá và ảnh: bản HTML lưu từ Phong Vũ. https://phongvu.vn/o-cung-gan-trong-ssd-kingmax-ax4480-256gb-m-2-2280-pcie-4-0--s261001291\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "interface": "nvme",
+      "capacity_gb": 256,
+      "pcie_gen": 4
+    }
+  },
+  {
+    "id": "pv-ssd-240901736",
+    "sku": "PV-240901736",
+    "name": "SSD Kingston NV3 500GB M.2 2280 PCIe Gen4 NVMe (SNV3S/500G)",
+    "brand": "Kingston",
+    "category": "ssd",
+    "price": 3290000,
+    "old": 4790000,
+    "stock": 30,
+    "img": "https://lh3.googleusercontent.com/tb1tOKxtaNm6_lI4Igkqo3Gt7UOtrsXJ_6nvK-fZ4kPwaeGwZXNURNpadXo1K9-9q_9MZKxJ_8d3nBMNf-TKMU2qySbnJjjz",
+    "description": "Nguồn giá và ảnh: bản HTML lưu từ Phong Vũ. https://phongvu.vn/o-cung-ssd-kingston-500gb-m-2-2280-5000-3000mb-s-snv3s-500g--s240901736\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "interface": "nvme",
+      "capacity_gb": 500,
+      "pcie_gen": 4
+    }
+  }
+]

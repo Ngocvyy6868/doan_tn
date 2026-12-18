@@ -32,6 +32,7 @@ class Customer(models.Model):
     full_name = models.CharField(max_length=150)
     phone = models.CharField(max_length=15, unique=True)
     avatar_url = models.URLField(max_length=500, blank=True, default='')
+    advisor_personalization = models.BooleanField(default=False)
     created_at = models.DateTimeField(auto_now_add=True)
     updated_at = models.DateTimeField(auto_now=True)
 
@@ -192,6 +193,11 @@ class CustomerEvent(models.Model):
         ORDER_PLACED = 'ORDER_PLACED', 'Đặt đơn hàng'
         ORDER_STATUS = 'ORDER_STATUS', 'Cập nhật trạng thái đơn hàng'
         CHAT_STARTED = 'CHAT_STARTED', 'Trò chuyện với trợ lý AI'
+        PRODUCT_VIEW = 'PRODUCT_VIEW', 'Xem sản phẩm'
+        CATEGORY_VIEW = 'CATEGORY_VIEW', 'Xem danh mục'
+        SEARCH = 'SEARCH', 'Tìm kiếm sản phẩm'
+        CART_ADD = 'CART_ADD', 'Thêm vào giỏ hàng'
+        VIEW_TIME = 'VIEW_TIME', 'Thời gian xem sản phẩm'
         NOTE_ADDED = 'NOTE_ADDED', 'Thêm ghi chú'
         TASK_CREATED = 'TASK_CREATED', 'Tạo công việc'
         TASK_COMPLETED = 'TASK_COMPLETED', 'Hoàn thành công việc'

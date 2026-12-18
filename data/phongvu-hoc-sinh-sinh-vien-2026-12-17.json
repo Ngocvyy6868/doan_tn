@@ -1,0 +1,4590 @@
+[
+  {
+    "id": "pv-ram-221003862",
+    "sku": "PV-221003862",
+    "name": "RAM PC Adata 8GB (1 x 8GB) DDR4 3200MHz",
+    "brand": "Adata",
+    "category": "ram",
+    "price": 1990000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-ram-221003862.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/bo-nho-ram-desktop-adata-xpg-d50-ddr4-8gb-3200-rgb-grey-ax4u32008g16a-st50--s221003862\nPart-number: AX4U32008G16A-ST50\nBảo hành: 60 tháng\nMàu sắc: Xám\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "ram_type": "DDR4",
+      "modules": 1,
+      "capacity_gb": 8,
+      "speed_mhz": 3200,
+      "ram_form_factor": "DIMM",
+      "cas_latency": 16
+    },
+    "old": 3190000
+  },
+  {
+    "id": "pv-ram-220303972",
+    "sku": "PV-220303972",
+    "name": "RAM PC Corsair Vengeance LPX 8GB (1 x 8GB) DDR4 3200MHz",
+    "brand": "Corsair",
+    "category": "ram",
+    "price": 2390000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-ram-220303972.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/ram-pc-corsair-vengeance-lpx-8gb-black-ddr4-3200mhz-cmk8gx4m1e3200c16--s220303972\nPart-number: CMK8GX4M1E3200C16\nBảo hành: 36 tháng\nMàu sắc: Đen\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "ram_type": "DDR4",
+      "modules": 1,
+      "capacity_gb": 8,
+      "speed_mhz": 3200,
+      "ram_form_factor": "DIMM",
+      "cas_latency": 16
+    },
+    "old": 3190000
+  },
+  {
+    "id": "pv-ram-220303973",
+    "sku": "PV-220303973",
+    "name": "RAM PC Corsair Vengeance LPX 16GB (1 x 16GB) DDR4 3200MHz",
+    "brand": "Corsair",
+    "category": "ram",
+    "price": 3990000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-ram-220303973.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/ram-pc-corsair-vengeance-lpx-16gb-black-ddr4-3200mhz-cmk16gx4m1e3200c16--s220303973\nPart-number: CMK16GX4M1E3200C16\nBảo hành: 36 tháng\nMàu sắc: Đen\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "ram_type": "DDR4",
+      "modules": 1,
+      "capacity_gb": 16,
+      "speed_mhz": 3200,
+      "ram_form_factor": "DIMM",
+      "cas_latency": 16
+    },
+    "old": 5790000
+  },
+  {
+    "id": "pv-cpu-231204438",
+    "sku": "PV-231204438",
+    "name": "CPU Intel Core i3-14100 (4 nhân 8 luồng - Boost to 4.7 GHz - 12MB - 1700)",
+    "brand": "Intel",
+    "category": "cpu",
+    "price": 4090000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-cpu-231204438.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/cpu-intel-core-i3-14100--s231204438\nBảo hành: 36 tháng\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "socket": "LGA1700",
+      "cores": 4,
+      "threads": 8,
+      "base_ghz": 3.5,
+      "boost_ghz": 4.7,
+      "tdp_w": 60,
+      "has_igpu": true,
+      "stock_cooler": null
+    },
+    "old": 4400000
+  },
+  {
+    "id": "pv-cpu-251204778",
+    "sku": "PV-251204778",
+    "name": "CPU Intel i3-14100 Tray (3.5 GHz - 4.7 GHz / 4 nhân 8 luồng / 12MB / 1700)",
+    "brand": "Intel",
+    "category": "cpu",
+    "price": 3990000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-cpu-251204778.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/cpu-intel-core-i3-14100-tray--s251204778\nBảo hành: 36 tháng\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "socket": "LGA1700",
+      "cores": 4,
+      "threads": 8,
+      "base_ghz": 3.5,
+      "boost_ghz": 4.7,
+      "tdp_w": 60,
+      "has_igpu": true,
+      "stock_cooler": false
+    },
+    "old": 4990000
+  },
+  {
+    "id": "pv-ram-261200005",
+    "sku": "PV-261200005",
+    "name": "RAM PC Corsair Vengeance 8GB (1 x 8GB) DDR5 5200MHz",
+    "brand": "Corsair",
+    "category": "ram",
+    "price": 3990000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-ram-261200005.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/bo-nho-trong-ram-corsair-vengeance-8gb-ddr5-5200-black-cmk8gx5m1b5200c40--s261200005\nPart-number: CMK8GX5M1B5200C40\nBảo hành: 36 tháng\nMàu sắc: Đen\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "ram_type": "DDR5",
+      "modules": 1,
+      "capacity_gb": 8,
+      "speed_mhz": 5200,
+      "ram_form_factor": "DIMM",
+      "cas_latency": 40
+    },
+    "old": 4990000
+  },
+  {
+    "id": "pv-cpu-231204444",
+    "sku": "PV-231204444",
+    "name": "CPU Intel i7-14700F (2.1 GHz - 5.4 GHz / 20 nhân 28 luồng / 33MB / 1700)",
+    "brand": "Intel",
+    "category": "cpu",
+    "price": 10290000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-cpu-231204444.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/cpu-intel-core-i7-14700f--s231204444\nBảo hành: 36 tháng\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "socket": "LGA1700",
+      "cores": 20,
+      "threads": 28,
+      "base_ghz": 2.1,
+      "boost_ghz": 5.4,
+      "tdp_w": 65,
+      "has_igpu": false,
+      "stock_cooler": null
+    },
+    "old": 15990000
+  },
+  {
+    "id": "pv-cpu-211208131",
+    "sku": "PV-211208131",
+    "name": "CPU Intel i5-12400 (2.5 GHz - 4.4 GHz / 6 nhân 12 luồng / 18MB / 1700)",
+    "brand": "Intel",
+    "category": "cpu",
+    "price": 5150000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-cpu-211208131.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/cpu-intel-core-i5-12400-6-nhan-12-luong-boost-toi-da-4-4-ghz-18mb-1700--s211208131\nBảo hành: 36 tháng\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "socket": "LGA1700",
+      "cores": 6,
+      "threads": 12,
+      "base_ghz": 2.5,
+      "boost_ghz": 4.4,
+      "tdp_w": 65,
+      "has_igpu": true,
+      "stock_cooler": null
+    },
+    "old": 6990000
+  },
+  {
+    "id": "pv-ram-260900181",
+    "sku": "PV-260900181",
+    "name": "RAM laptop Acer SD200 16GB (1 x 16GB) DDR5 4800MHz",
+    "brand": "Acer",
+    "category": "ram",
+    "price": 5890000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-ram-260900181.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/bo-nho-trong-ram-laptop-acer-ud200-16gb-sodimm-ddr5-4800mhz-cl40-ud200-16gb-4800-1r8-bl-9bwwa-412--s260900181\nBảo hành: 36 tháng\nMàu sắc: Đen\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "ram_type": "DDR5",
+      "modules": 1,
+      "capacity_gb": 16,
+      "speed_mhz": 4800,
+      "ram_form_factor": "SO-DIMM",
+      "cas_latency": 40
+    },
+    "old": 7490000
+  },
+  {
+    "id": "pv-cpu-231204441",
+    "sku": "PV-231204441",
+    "name": "CPU Intel Core i5-14400F (10 nhân 16 luồng - Boost to 4.7 GHz - 20MB - 1700)",
+    "brand": "Intel",
+    "category": "cpu",
+    "price": 4290000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-cpu-231204441.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/cpu-intel-core-i5-14400f-2-5ghz-4-7ghz-turbo-boost--s231204441\nBảo hành: 36 tháng\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "socket": "LGA1700",
+      "cores": 10,
+      "threads": 16,
+      "base_ghz": 2.5,
+      "boost_ghz": 4.7,
+      "tdp_w": 65,
+      "has_igpu": false,
+      "stock_cooler": null
+    },
+    "old": 6990000
+  },
+  {
+    "id": "pv-cpu-260106711",
+    "sku": "PV-260106711",
+    "name": "CPU AMD Ryzen 7 5700X Tray (3.4 GHz - 4.6 GHz / 8 nhân 16 luồng / 32MB / AM4)",
+    "brand": "AMD",
+    "category": "cpu",
+    "price": 4290000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-cpu-260106711.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/cpu-amd-ryzen-7-5700x-tray--s260106711\nBảo hành: 36 tháng\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "socket": "AM4",
+      "cores": 8,
+      "threads": 16,
+      "base_ghz": 3.4,
+      "boost_ghz": 4.6,
+      "tdp_w": 65,
+      "has_igpu": false,
+      "stock_cooler": false
+    },
+    "old": 5790000
+  },
+  {
+    "id": "pv-cpu-261001307",
+    "sku": "PV-261001307",
+    "name": "CPU AMD Ryzen 5 5600X3D (3.3 GHz - 4.4 GHz / 6 nhân 12 luồng / 96MB / AM4)",
+    "brand": "AMD",
+    "category": "cpu",
+    "price": 6190000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-cpu-261001307.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/bo-vi-xu-ly-cpu-amd-ryzen-5-5600x3d-am4-3-3-ghz-4-4-ghz-6-cores-12-threads--s261001307\nBảo hành: 36 tháng\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "socket": "AM4",
+      "cores": 6,
+      "threads": 12,
+      "base_ghz": 3.3,
+      "boost_ghz": 4.4,
+      "tdp_w": 105,
+      "has_igpu": false,
+      "stock_cooler": false
+    },
+    "old": 6990000
+  },
+  {
+    "id": "pv-cpu-231204443",
+    "sku": "PV-231204443",
+    "name": "CPU Intel Core i7-14700 (2.1 GHz - 5.4 GHz / 20 nhân 28 luồng / 30MB / 1700)",
+    "brand": "Intel",
+    "category": "cpu",
+    "price": 9490000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-cpu-231204443.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/cpu-intel-core-i7-14700--s231204443\nBảo hành: 36 tháng\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "socket": "LGA1700",
+      "cores": 20,
+      "threads": 28,
+      "base_ghz": 2.1,
+      "boost_ghz": 5.4,
+      "tdp_w": 65,
+      "has_igpu": true,
+      "stock_cooler": null
+    },
+    "old": 12990000
+  },
+  {
+    "id": "1794407070156",
+    "sku": "220800030",
+    "name": "CPU AMD Ryzen 5 3400G (3.7 GHz - 4.2 GHz / 4 nhân 8 luồng / 4MB / AM4)",
+    "brand": "AMD",
+    "category": "cpu",
+    "price": 2090000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-cpu-220800030.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/cpu-amd-ryzen-5-3400g-3-7ghz-boost-to-4-2ghz--s220800030\nBảo hành: 36 tháng\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "socket": "AM4",
+      "cores": 4,
+      "threads": 8,
+      "base_ghz": 3.7,
+      "boost_ghz": 4.2,
+      "tdp_w": 65,
+      "has_igpu": true,
+      "stock_cooler": null
+    },
+    "old": 4719000
+  },
+  {
+    "id": "pv-ram-251102053",
+    "sku": "PV-251102053",
+    "name": "RAM PC Kingston FURY Beast 8GB (1 x 8GB) DDR4 3200MHz",
+    "brand": "Kingston",
+    "category": "ram",
+    "price": 1690000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-ram-251102053.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/ram-pc-kingston-fury-beast-8gb-ddr4-3200mhz-kf432c16bb-8wp--s251102053\nPart-number: KF432C16BB/8WP\nBảo hành: 36 tháng\nMàu sắc: Đen\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "ram_type": "DDR4",
+      "modules": 1,
+      "capacity_gb": 8,
+      "speed_mhz": 3200,
+      "ram_form_factor": "DIMM",
+      "cas_latency": 16
+    },
+    "old": 3190000
+  },
+  {
+    "id": "pv-cpu-251204776",
+    "sku": "PV-251204776",
+    "name": "CPU Intel i5-12400F Tray (2.5 GHz - 4.4 GHz / 6 nhân 12 luồng / 18MB / 1700)",
+    "brand": "Intel",
+    "category": "cpu",
+    "price": 4090000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-cpu-251204776.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/cpu-intel-core-i5-12400f-tray--s251204776\nBảo hành: 36 tháng\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "socket": "LGA1700",
+      "cores": 6,
+      "threads": 12,
+      "base_ghz": 2.5,
+      "boost_ghz": 4.4,
+      "tdp_w": 65,
+      "has_igpu": false,
+      "stock_cooler": false
+    },
+    "old": 5490000
+  },
+  {
+    "id": "pv-cpu-231204445",
+    "sku": "PV-231204445",
+    "name": "CPU Intel Core i9-14900 (2.0 GHz - 5.8 GHz / 24 nhân 32 luồng / 36MB / 1700)",
+    "brand": "Intel",
+    "category": "cpu",
+    "price": 16690000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-cpu-231204445.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/cpu-intel-core-i9-14900--s231204445\nBảo hành: 36 tháng\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "socket": "LGA1700",
+      "cores": 24,
+      "threads": 32,
+      "base_ghz": 2.0,
+      "boost_ghz": 5.8,
+      "tdp_w": 65,
+      "has_igpu": true,
+      "stock_cooler": null
+    },
+    "old": 19990000
+  },
+  {
+    "id": "pv-cpu-211208130",
+    "sku": "PV-211208130",
+    "name": "CPU Intel i5-12400F (2.5 GHz - 4.4 GHz / 6 nhân 12 luồng / 18MB / 1700)",
+    "brand": "Intel",
+    "category": "cpu",
+    "price": 4290000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-cpu-211208130.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/cpu-intel-core-i5-12400f-6-nhan-12-luong-boost-toi-da-4-4-ghz-18mb-1700--s211208130\nBảo hành: 36 tháng\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "socket": "LGA1700",
+      "cores": 6,
+      "threads": 12,
+      "base_ghz": 2.5,
+      "boost_ghz": 4.4,
+      "tdp_w": 65,
+      "has_igpu": false,
+      "stock_cooler": null
+    },
+    "old": 5490000
+  },
+  {
+    "id": "pv-cpu-260203203",
+    "sku": "PV-260203203",
+    "name": "CPU Intel i5-14400 Tray (2.5 GHz - 4.7 GHz / 10 nhân 16 luồng / 20MB / 1700)",
+    "brand": "Intel",
+    "category": "cpu",
+    "price": 5790000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-cpu-260203203.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/cpu-intel-core-i5-14400-tray--s260203203\nBảo hành: 36 tháng\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "socket": "LGA1700",
+      "cores": 10,
+      "threads": 16,
+      "base_ghz": 2.5,
+      "boost_ghz": 4.7,
+      "tdp_w": 65,
+      "has_igpu": true,
+      "stock_cooler": false
+    },
+    "old": 7890000
+  },
+  {
+    "id": "pv-ram-260803510",
+    "sku": "PV-260803510",
+    "name": "RAM PC G.skill Trident Z5 RGB 16GB (1 x 16GB) DDR5 6000MHz",
+    "brand": "G.skill",
+    "category": "ram",
+    "price": 7590000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-ram-260803510.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/bo-nho-trong-ram-g-skill-trident-z5-rgb-1x16gb-6000mhz-ddr5-f5-6000j3636f16gx1-tz5rk--s260803510\nPart-number: F5-6000J3636F16GX1-TZ5RK\nBảo hành: 36 tháng\nMàu sắc: Đen\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "ram_type": "DDR5",
+      "modules": 1,
+      "capacity_gb": 16,
+      "speed_mhz": 6000,
+      "ram_form_factor": "DIMM",
+      "cas_latency": 36
+    },
+    "old": 9590000
+  },
+  {
+    "id": "pv-ram-220303974",
+    "sku": "PV-220303974",
+    "name": "RAM PC Corsair Vengeance RGB RS 8GB (1 x 8GB) DDR4 3200MHz",
+    "brand": "Corsair",
+    "category": "ram",
+    "price": 2590000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-ram-220303974.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/ram-pc-corsair-vengeance-rgb-rs-8gb-black-ddr4-3200mhz-cmg8gx4m1e3200c16--s220303974\nPart-number: CMG8GX4M1E3200C16\nBảo hành: 36 tháng\nMàu sắc: Đen\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "ram_type": "DDR4",
+      "modules": 1,
+      "capacity_gb": 8,
+      "speed_mhz": 3200,
+      "ram_form_factor": "DIMM",
+      "cas_latency": 16
+    },
+    "old": 3290000
+  },
+  {
+    "id": "pv-ram-251200624",
+    "sku": "PV-251200624",
+    "name": "RAM laptop Transcend 16GB (1 x 16GB) DDR5 4800MHz",
+    "brand": "Transcend",
+    "category": "ram",
+    "price": 6590000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-ram-251200624.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/bo-nho-trong-ram-laptop-transcend-16gb-jm-ddr5-4800-so-dimm-1rx8-2gx8-cl40-1-1v-jm4800ase-16g--s251200624\nPart-number: JM4800ASE-16G\nBảo hành: 60 tháng\nMàu sắc: Xanh\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "ram_type": "DDR5",
+      "modules": 1,
+      "capacity_gb": 16,
+      "speed_mhz": 4800,
+      "ram_form_factor": "SO-DIMM",
+      "cas_latency": 40
+    },
+    "old": 8290000
+  },
+  {
+    "id": "pv-case-231000901",
+    "sku": "PV-231000901",
+    "name": "Case máy tính MIK AETHER GAMING Đen",
+    "brand": "MIK",
+    "category": "case",
+    "price": 649000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-231000901.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/thung-may-case-mik-aether-gaming-black--s231000901\nBảo hành: 12 tháng\nMàu sắc: Đen\nKích thước: 31.8 x 21 x 39.8 cm\nKích thước radiator tối đa: 240 mm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Mini ITX",
+        "Micro ATX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 175,
+      "radiator_sizes_mm": [
+        "240"
+      ]
+    },
+    "old": 699000
+  },
+  {
+    "id": "pv-case-260508561",
+    "sku": "PV-260508561",
+    "name": "Case máy tính Jonsbo D200 Đen",
+    "brand": "Jonsbo",
+    "category": "case",
+    "price": 1290000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-260508561.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/vo-may-tinh-case-jonsbo-d200-m-atx-den--s260508561\nBảo hành: 12 tháng\nMàu sắc: Đen\nLoại case: Mid Tower\nKích thước: 43.7x 21.6 x  41.9cm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Mini ITX",
+        "Micro ATX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 171
+    },
+    "old": 1390000
+  },
+  {
+    "id": "pv-case-260508567",
+    "sku": "PV-260508567",
+    "name": "Case máy tính Jonsbo D200 Trắng",
+    "brand": "Jonsbo",
+    "category": "case",
+    "price": 1290000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-260508567.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/vo-may-tinh-case-jonsbo-d200-m-atx-trang--s260508567\nBảo hành: 12 tháng\nMàu sắc: Trắng\nLoại case: Mid Tower\nKích thước: 43.7x 21.6 x  41.9cm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Mini ITX",
+        "Micro ATX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 171
+    },
+    "old": 1390000
+  },
+  {
+    "id": "pv-case-260302513",
+    "sku": "PV-260302513",
+    "name": "Case máy tính Jonsbo D300 Black (M-ATX)",
+    "brand": "Jonsbo",
+    "category": "case",
+    "price": 1690000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-260302513.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/thung-may-case-jonsbo-d300-black-m-atx--s260302513\nBảo hành: 12 tháng\nMàu sắc: Đen\nLoại case: Mid Tower\nKích thước: 23.64 x 42.09 x 46.02 cm\nKích thước radiator tối đa: Trên 360mm / Sau 140mm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Mini ITX",
+        "Micro ATX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 180,
+      "radiator_sizes_mm": [
+        "360",
+        "140"
+      ]
+    },
+    "old": 1990000
+  },
+  {
+    "id": "pv-case-260302519",
+    "sku": "PV-260302519",
+    "name": "Case máy tính Jonsbo D300 Trắng",
+    "brand": "Jonsbo",
+    "category": "case",
+    "price": 1690000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-260302519.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/thung-may-case-jonsbo-d300-white-m-atx--s260302519\nBảo hành: 12 tháng\nMàu sắc: Trắng\nLoại case: Mid Tower\nKích thước: 23.64 x 42.09 x 46.02 cm\nKích thước radiator tối đa: Trên 360mm / Sau 140mm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Mini ITX",
+        "Micro ATX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 180,
+      "radiator_sizes_mm": [
+        "360",
+        "140"
+      ]
+    },
+    "old": 1990000
+  },
+  {
+    "id": "pv-case-260302523",
+    "sku": "PV-260302523",
+    "name": "Case máy tính Jonsbo D400 Đen",
+    "brand": "Jonsbo",
+    "category": "case",
+    "price": 1590000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-260302523.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/thung-may-case-jonsbo-d400-black-atx--s260302523\nBảo hành: 12 tháng\nMàu sắc: Đen\nLoại case: Mid Tower\nKích thước: 488 x 239 x 514mm\nKích thước radiator tối đa: 360 mm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "ATX",
+        "Micro ATX",
+        "Mini ITX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 169,
+      "radiator_sizes_mm": [
+        "360"
+      ]
+    },
+    "old": 1890000
+  },
+  {
+    "id": "pv-case-260302526",
+    "sku": "PV-260302526",
+    "name": "Case máy tính Jonsbo D400 Trắng",
+    "brand": "Jonsbo",
+    "category": "case",
+    "price": 1590000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-260302526.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/thung-may-case-jonsbo-d400-white-atx--s260302526\nBảo hành: 12 tháng\nMàu sắc: Trắng\nLoại case: Mid Tower\nKích thước: 488 x 239 x 514mm\nKích thước radiator tối đa: 360 mm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "ATX",
+        "Micro ATX",
+        "Mini ITX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 169,
+      "radiator_sizes_mm": [
+        "360"
+      ]
+    },
+    "old": 1890000
+  },
+  {
+    "id": "pv-case-260302472",
+    "sku": "PV-260302472",
+    "name": "Case máy tính Jonsbo TK-3 Trắng",
+    "brand": "Jonsbo",
+    "category": "case",
+    "price": 1890000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-260302472.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/thung-may-case-jonsbo-tk-3-white-atx--s260302472\nBảo hành: 12 tháng\nMàu sắc: Trắng\nLoại case: Mid Tower\nKích thước: 288 x 438 x 415mm\nKích thước radiator tối đa: 360 mm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Mini ITX",
+        "Micro ATX",
+        "ATX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 165,
+      "radiator_sizes_mm": [
+        "360"
+      ]
+    },
+    "old": 2190000
+  },
+  {
+    "id": "pv-case-260302481",
+    "sku": "PV-260302481",
+    "name": "Case máy tính Jonsbo BO400 Đen",
+    "brand": "Jonsbo",
+    "category": "case",
+    "price": 5690000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-260302481.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/thung-may-case-jonsbo-bo400-atx--s260302481\nBảo hành: 12 tháng\nMàu sắc: Đen\nLoại case: Mid Tower\nKích thước: 474 × 311 × 489 mm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Mini ITX",
+        "Micro ATX",
+        "ATX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 173
+    },
+    "old": 5990000
+  },
+  {
+    "id": "pv-case-260302494",
+    "sku": "PV-260302494",
+    "name": "Case máy tính Jonsbo C6 Max Trắng",
+    "brand": "Jonsbo",
+    "category": "case",
+    "price": 990000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-260302494.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/thung-may-case-jonsbo-c6-max-white-m-atx--s260302494\nBảo hành: 12 tháng\nMàu sắc: Trắng\nLoại case: Micro Tower\nKích thước: 202 x 349 x 295 mm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Mini ITX",
+        "Micro ATX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 170
+    },
+    "old": 1190000
+  },
+  {
+    "id": "pv-case-260302506",
+    "sku": "PV-260302506",
+    "name": "Case máy tính Jonsbo D32 STD Trắng",
+    "brand": "Jonsbo",
+    "category": "case",
+    "price": 990000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-260302506.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/thung-may-case-jonsbo-d32-std-white-m-atx--s260302506\nBảo hành: 12 tháng\nMàu sắc: Trắng\nLoại case: Mini Tower\nKích thước: 395 x 207 x 314 mm\nKích thước radiator tối đa: 240 mm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Mini ITX",
+        "Micro ATX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 163,
+      "radiator_sizes_mm": [
+        "240"
+      ]
+    },
+    "old": 1190000
+  },
+  {
+    "id": "pv-case-260302465",
+    "sku": "PV-260302465",
+    "name": "Case máy tính Jonsbo TK-3 Đen",
+    "brand": "Jonsbo",
+    "category": "case",
+    "price": 1890000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-260302465.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/thung-may-case-jonsbo-tk-3-black-atx--s260302465\nBảo hành: 12 tháng\nMàu sắc: Đen\nLoại case: Mid Tower\nKích thước: 288 x 438 x 415mm\nKích thước radiator tối đa: 360 mm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Mini ITX",
+        "Micro ATX",
+        "ATX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 165,
+      "radiator_sizes_mm": [
+        "360"
+      ]
+    },
+    "old": 2190000
+  },
+  {
+    "id": "pv-case-210801121",
+    "sku": "PV-210801121",
+    "name": "Case máy tính DeepCool Matrexx 40 3FS Đen",
+    "brand": "DeepCool",
+    "category": "case",
+    "price": 809000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-210801121.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/thung-may-case-may-tinh-deepcool-matrexx-40-3fs--s210801121\nPart-number: DP-MATX-MATREXX40-3FS\nBảo hành: 12 tháng\nMàu sắc: Đen\nLoại case: Mid Tower\nKích thước: 40 x 21.5 x 43.1 cm\nSố lượng quạt tặng kèm: 3 x 120 mm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Mini ITX",
+        "Micro ATX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 165
+    },
+    "old": 990000
+  },
+  {
+    "id": "pv-cpu-251204779",
+    "sku": "PV-251204779",
+    "name": "CPU Intel i7-12700 Tray (2.1 GHz - 4.9 GHz / 12 nhân 20 luồng / 25MB / 1700)",
+    "brand": "Intel",
+    "category": "cpu",
+    "price": 9290000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-cpu-251204779.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/cpu-intel-core-i5-12700-tray--s251204779\nBảo hành: 36 tháng\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "socket": "LGA1700",
+      "cores": 12,
+      "threads": 20,
+      "base_ghz": 2.1,
+      "boost_ghz": 4.9,
+      "tdp_w": 65,
+      "has_igpu": true,
+      "stock_cooler": false
+    },
+    "old": 12990000
+  },
+  {
+    "id": "pv-cpu-231204440",
+    "sku": "PV-231204440",
+    "name": "CPU Intel Core i5-14400 (10 nhân 16 luồng - Boost to 4.7 GHz - 20MB - 1700)",
+    "brand": "Intel",
+    "category": "cpu",
+    "price": 5890000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-cpu-231204440.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/cpu-intel-core-i5-14400-2-5ghz-4-7ghz-turbo-boost--s231204440\nBảo hành: 36 tháng\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "socket": "LGA1700",
+      "cores": 10,
+      "threads": 16,
+      "base_ghz": 2.5,
+      "boost_ghz": 4.7,
+      "tdp_w": 65,
+      "has_igpu": true,
+      "stock_cooler": null
+    },
+    "old": 7990000
+  },
+  {
+    "id": "pv-cpu-211208136",
+    "sku": "PV-211208136",
+    "name": "CPU Intel Core i7 12700 (12 nhân 20 luồng - Boost tối đa 4.9 GHz - 25MB - 1700)",
+    "brand": "Intel",
+    "category": "cpu",
+    "price": 9490000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-cpu-211208136.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/cpu-intel-core-i7-12700-12-nhan-20-luong-boost-toi-da-4-9-ghz-25mb-1700--s211208136\nBảo hành: 36 tháng\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "socket": "LGA1700",
+      "cores": 12,
+      "threads": 20,
+      "base_ghz": 2.1,
+      "boost_ghz": 4.9,
+      "tdp_w": 65,
+      "has_igpu": true,
+      "stock_cooler": null
+    },
+    "old": 12990000
+  },
+  {
+    "id": "pv-ram-221003863",
+    "sku": "PV-221003863",
+    "name": "RAM PC Adata XPG D50 8GB (1 x 8GB) DDR4 3200MHz",
+    "brand": "Adata",
+    "category": "ram",
+    "price": 2490000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-ram-221003863.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/bo-nho-ram-desktop-adata-xpg-d50-ddr4-8gb-3200-white-version-ax4u32008g16a-sw50--s221003863\nPart-number: AX4U320016G16A-SW50\nBảo hành: 60 tháng\nMàu sắc: Trắng\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "ram_type": "DDR4",
+      "modules": 1,
+      "capacity_gb": 8,
+      "speed_mhz": 3200,
+      "ram_form_factor": "DIMM",
+      "cas_latency": 16
+    },
+    "old": 3190000
+  },
+  {
+    "id": "pv-cpu-260501434",
+    "sku": "PV-260501434",
+    "name": "CPU Intel Core i7-14700F Tray (2.1 - 5.4 GHz / 20 nhân 28 luồng / 33MB / 1700)",
+    "brand": "Intel",
+    "category": "cpu",
+    "price": 9490000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-cpu-260501434.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/cpu-intel-core-i7-14700f-tray--s260501434\nBảo hành: 36 tháng\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "socket": "LGA1700",
+      "cores": 20,
+      "threads": 28,
+      "base_ghz": 2.1,
+      "boost_ghz": 5.4,
+      "tdp_w": 65,
+      "has_igpu": false,
+      "stock_cooler": false
+    },
+    "old": 10790000
+  },
+  {
+    "id": "pv-cpu-251204777",
+    "sku": "PV-251204777",
+    "name": "CPU Intel Core i5-12400 Tray (2.5 GHz - 4.4 GHz / 6 nhân 12 luồng / 18MB / 1700)",
+    "brand": "Intel",
+    "category": "cpu",
+    "price": 5590000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-cpu-251204777.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/cpu-intel-core-i5-12400-tray-khong-box--s251204777\nBảo hành: 36 tháng\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "socket": "LGA1700",
+      "cores": 6,
+      "threads": 12,
+      "base_ghz": 2.5,
+      "boost_ghz": 4.4,
+      "tdp_w": 65,
+      "has_igpu": true,
+      "stock_cooler": false
+    },
+    "old": 6990000
+  },
+  {
+    "id": "pv-ram-220700867",
+    "sku": "PV-220700867",
+    "name": "RAM PC Crucial 16GB (1 x 16GB) DDR5 4800MHz",
+    "brand": "Crucial",
+    "category": "ram",
+    "price": 6790000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-ram-220700867.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/ram-desktop-crucial-16gb-ddr5-4800-ct16g48c40u5--s220700867\nPart-number: CT16G48C40U5\nBảo hành: 36 tháng\nMàu sắc: Đen\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "ram_type": "DDR5",
+      "modules": 1,
+      "capacity_gb": 16,
+      "speed_mhz": 4800,
+      "ram_form_factor": "DIMM",
+      "cas_latency": 40
+    },
+    "old": 8590000
+  },
+  {
+    "id": "pv-ram-220700866",
+    "sku": "PV-220700866",
+    "name": "RAM PC Crucial 8GB (1 x 8GB) DDR5 4800MHz",
+    "brand": "Crucial",
+    "category": "ram",
+    "price": 4390000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-ram-220700866.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/ram-desktop-crucial-8gb-ddr5-4800-ct8g48c40u5--s220700866\nPart-number: CT8G48C40U5\nBảo hành: 36 tháng\nMàu sắc: Đen\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "ram_type": "DDR5",
+      "modules": 1,
+      "capacity_gb": 8,
+      "speed_mhz": 4800,
+      "ram_form_factor": "DIMM",
+      "cas_latency": 40
+    },
+    "old": 4690000
+  },
+  {
+    "id": "pv-ram-220500575",
+    "sku": "PV-220500575",
+    "name": "RAM PC Kingston FURY Beast 32GB (2 x 16GB) DDR5 5600MHz",
+    "brand": "Kingston",
+    "category": "ram",
+    "price": 19990000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-ram-220500575.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/ram-pc-kingston-fury-beast-32gb-2x16gb-ddr5-5600mhz-kf556c40bbk2-32wp--s220500575\nPart-number: KF556C40BBK2-32WP\nBảo hành: 36 tháng\nMàu sắc: Đen\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "ram_type": "DDR5",
+      "modules": 2,
+      "capacity_gb": 32,
+      "speed_mhz": 5600,
+      "ram_form_factor": "DIMM",
+      "cas_latency": 40
+    },
+    "old": 22990000
+  },
+  {
+    "id": "pv-ram-220500526",
+    "sku": "PV-220500526",
+    "name": "RAM PC Kingston FURY Beast 16GB (1 x 16GB) DDR5 5200MHz",
+    "brand": "Kingston",
+    "category": "ram",
+    "price": 6990000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-ram-220500526.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/ram-pc-kingston-fury-beast-16gb-ddr5-5200mhz-kf552c40bb-16--s220500526\nPart-number: KF552C40BB-16\nBảo hành: 36 tháng\nMàu sắc: Đen\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "ram_type": "DDR5",
+      "modules": 1,
+      "capacity_gb": 16,
+      "speed_mhz": 5200,
+      "ram_form_factor": "DIMM",
+      "cas_latency": 40
+    },
+    "old": 8790000
+  },
+  {
+    "id": "pv-cpu-220800020",
+    "sku": "PV-220800020",
+    "name": "CPU AMD Ryzen 7 5700X (3.4 GHz - 4.6 GHz / 8 nhân 16 luồng / 32MB / AM4)",
+    "brand": "AMD",
+    "category": "cpu",
+    "price": 6090000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-cpu-220800020.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/cpu-amd-ryzen-7-5700x-3-4ghz-boost-to-4-6ghz--s220800020\nBảo hành: 36 tháng\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "socket": "AM4",
+      "cores": 8,
+      "threads": 16,
+      "base_ghz": 3.4,
+      "boost_ghz": 4.6,
+      "tdp_w": 65,
+      "has_igpu": false,
+      "stock_cooler": null
+    },
+    "old": 6590000
+  },
+  {
+    "id": "pv-cpu-260100164",
+    "sku": "PV-260100164",
+    "name": "CPU Intel i7-14700 Tray (2.1 GHz - 5.4 GHz / 20 nhân 28 luồng / 30MB / 1700)",
+    "brand": "Intel",
+    "category": "cpu",
+    "price": 10990000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-cpu-260100164.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/cpu-intel-core-i7-14700-tray--s260100164\nBảo hành: 36 tháng\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "socket": "LGA1700",
+      "cores": 20,
+      "threads": 28,
+      "base_ghz": 2.1,
+      "boost_ghz": 5.4,
+      "tdp_w": 65,
+      "has_igpu": true,
+      "stock_cooler": false
+    },
+    "old": 12990000
+  },
+  {
+    "id": "pv-cpu-260301106",
+    "sku": "PV-260301106",
+    "name": "CPU AMD Ryzen 5 3400G MPK (3.7 GHz - 4.2 GHz / 4 nhân 8 luồng / 4MB / AM4)",
+    "brand": "AMD",
+    "category": "cpu",
+    "price": 1990000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-cpu-260301106.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/cpu-amd-ryzen-5-3400g-mpk--s260301106\nBảo hành: 36 tháng\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "socket": "AM4",
+      "cores": 4,
+      "threads": 8,
+      "base_ghz": 3.7,
+      "boost_ghz": 4.2,
+      "tdp_w": 65,
+      "has_igpu": true,
+      "stock_cooler": null
+    },
+    "old": 2090000
+  },
+  {
+    "id": "pv-ram-221201943",
+    "sku": "PV-221201943",
+    "name": "RAM laptop Adata 8GB (1 x 8GB) DDR4 3200MHz",
+    "brand": "Adata",
+    "category": "ram",
+    "price": 2490000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-ram-221201943.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/ram-laptop-adata-8gb-1x8gb-ddr4-3200-ad4s32008g22-sgn--s221201943\nPart-number: AD4S32008G22-SGN\nBảo hành: 60 tháng\nMàu sắc: Xanh\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "ram_type": "DDR4",
+      "modules": 1,
+      "capacity_gb": 8,
+      "speed_mhz": 3200,
+      "ram_form_factor": "SO-DIMM"
+    },
+    "old": 3190000
+  },
+  {
+    "id": "pv-ram-221201944",
+    "sku": "PV-221201944",
+    "name": "RAM laptop Adata 16GB (1 x 16GB) DDR4 3200MHz",
+    "brand": "Adata",
+    "category": "ram",
+    "price": 4590000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-ram-221201944.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/ram-laptop-adata-16gb-1x16gb-ddr4-3200-ad4s320016g22-sgn--s221201944\nPart-number: AD4S320016G22-SGN\nBảo hành: 60 tháng\nMàu sắc: Xanh\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "ram_type": "DDR4",
+      "modules": 1,
+      "capacity_gb": 16,
+      "speed_mhz": 3200,
+      "ram_form_factor": "SO-DIMM"
+    },
+    "old": 4990000
+  },
+  {
+    "id": "pv-ram-250907122",
+    "sku": "PV-250907122",
+    "name": "RAM PC TeamGroup T FORCE XTREEM ARGB 32GB (2 x 16GB) DDR5 7200MHz",
+    "brand": "TeamGroup",
+    "category": "ram",
+    "price": 13990000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-ram-250907122.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/bo-nho-trong-ram-teamgroup-t-force-xtreem-argb-ddr5-32gb-7200mhz-2x16gb-expo-xmp--s250907122\nPart-number: FF9D532G7200HC34ADC01\nBảo hành: 36 tháng\nMàu sắc: Đen\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "ram_type": "DDR5",
+      "modules": 2,
+      "capacity_gb": 32,
+      "speed_mhz": 7200,
+      "ram_form_factor": "DIMM",
+      "cas_latency": 34
+    },
+    "old": 17590000
+  },
+  {
+    "id": "pv-ram-231204421",
+    "sku": "PV-231204421",
+    "name": "RAM PC Adata XPG D35 8GB (1 x 8GB) DDR4 3200MHz",
+    "brand": "Adata",
+    "category": "ram",
+    "price": 2490000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-ram-231204421.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/bo-nho-trong-ram-adata-xpg-8gb-ddr4-3200-ax4u32008g16a-sbkd35--s231204421\nPart-number: AX4U320016G16A-SBKD35\nBảo hành: 60 tháng\nMàu sắc: Đen\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "ram_type": "DDR4",
+      "modules": 1,
+      "capacity_gb": 8,
+      "speed_mhz": 3200,
+      "ram_form_factor": "DIMM",
+      "cas_latency": 16
+    }
+  },
+  {
+    "id": "pv-ram-231204422",
+    "sku": "PV-231204422",
+    "name": "RAM PC Adata XPG D35 16GB (1 x 16GB) DDR4 3200MHz",
+    "brand": "Adata",
+    "category": "ram",
+    "price": 4490000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-ram-231204422.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/bo-nho-trong-ram-adata-xpg-16gb-ddr4-3200-ax4u320016g16a-sbkd35--s231204422\nPart-number: AX4U320016G16A-SBKD35\nBảo hành: 60 tháng\nMàu sắc: Đen\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "ram_type": "DDR4",
+      "modules": 1,
+      "capacity_gb": 16,
+      "speed_mhz": 3200,
+      "ram_form_factor": "DIMM",
+      "cas_latency": 16
+    },
+    "old": 4990000
+  },
+  {
+    "id": "pv-ram-220303975",
+    "sku": "PV-220303975",
+    "name": "RAM PC Corsair Vengeance RGB RS 32GB (2 x 16GB) DDR4 3200MHz",
+    "brand": "Corsair",
+    "category": "ram",
+    "price": 8790000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-ram-220303975.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/ram-pc-corsair-vengeance-rgb-rs-32gb-2x16gb-black-ddr4-3200mhz-cmg32gx4m2e3200c16--s220303975\nPart-number: CMG32GX4M2E3200C16\nBảo hành: 36 tháng\nMàu sắc: Đen\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "ram_type": "DDR4",
+      "modules": 2,
+      "capacity_gb": 32,
+      "speed_mhz": 3200,
+      "ram_form_factor": "DIMM",
+      "cas_latency": 16
+    }
+  },
+  {
+    "id": "pv-ram-220303993",
+    "sku": "PV-220303993",
+    "name": "RAM PC Kingston FURY Beast 16GB (1 x 16GB) DDR4 3200MHz",
+    "brand": "Kingston",
+    "category": "ram",
+    "price": 4890000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-ram-220303993.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/ram-pc-kingston-fury-beast-16gb-ddr4-3200mhz-kf432c16bb-16--s220303993\nPart-number: KF432C16BB/16\nBảo hành: 36 tháng\nMàu sắc: Đen\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "ram_type": "DDR4",
+      "modules": 1,
+      "capacity_gb": 16,
+      "speed_mhz": 3200,
+      "ram_form_factor": "DIMM",
+      "cas_latency": 17
+    },
+    "old": 6190000
+  },
+  {
+    "id": "pv-ram-220500527",
+    "sku": "PV-220500527",
+    "name": "RAM PC Kingston FURY Beast 32GB (2 x 16GB) DDR5 6000MHz",
+    "brand": "Kingston",
+    "category": "ram",
+    "price": 3199000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-ram-220500527.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/ram-pc-kingston-fury-beast-32gb-2x16gb-ddr5-6000mhz-kf560c40bbk2-32--s220500527\nPart-number: KF560C40BBK2-32\nBảo hành: 36 tháng\nMàu sắc: Đen\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "ram_type": "DDR5",
+      "modules": 2,
+      "capacity_gb": 32,
+      "speed_mhz": 6000,
+      "ram_form_factor": "DIMM",
+      "cas_latency": 40
+    },
+    "old": 6599000
+  },
+  {
+    "id": "pv-ram-211109621",
+    "sku": "PV-211109621",
+    "name": "RAM PC Kingston FURY Beast 32GB (2 x 16GB) DDR5 5200MHz",
+    "brand": "Kingston",
+    "category": "ram",
+    "price": 4590000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-ram-211109621.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/ram-pc-kingston-fury-beast-32gb-2x16gb-ddr5-5200mhz-kf552c40bbk2-32--s211109621\nPart-number: KF552C40BBK2-32\nBảo hành: 36 tháng\nMàu sắc: Đen\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "ram_type": "DDR5",
+      "modules": 2,
+      "capacity_gb": 32,
+      "speed_mhz": 5200,
+      "ram_form_factor": "DIMM"
+    },
+    "old": 4990000
+  },
+  {
+    "id": "pv-ram-211006325",
+    "sku": "PV-211006325",
+    "name": "RAM PC Corsair Vengeance RGB RS 64GB (2 x 32GB) DDR4 3200MHz",
+    "brand": "Corsair",
+    "category": "ram",
+    "price": 9990000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-ram-211006325.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/ram-pc-corsair-vengeance-rgb-rs-64gb-2x32gb-black-ddr4-3200mhz-cmg64gx4m2e3200c16--s211006325\nPart-number: CMG64GX4M2E3200C16\nBảo hành: 36 tháng\nMàu sắc: Đen\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "ram_type": "DDR4",
+      "modules": 2,
+      "capacity_gb": 64,
+      "speed_mhz": 3200,
+      "ram_form_factor": "DIMM",
+      "cas_latency": 16
+    }
+  },
+  {
+    "id": "pv-ram-210800095",
+    "sku": "PV-210800095",
+    "name": "RAM PC Kingston FURY Beast 8GB (1 x 8GB) DDR4 3200MHz",
+    "brand": "Kingston",
+    "category": "ram",
+    "price": 2490000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-ram-210800095.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/ram-pc-kingston-fury-beast-8gb-ddr4-3200mhz-kf432c16bb-16--s210800095\nPart-number: KF432C16BB/16\nBảo hành: 36 tháng\nMàu sắc: Đen\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "ram_type": "DDR4",
+      "modules": 1,
+      "capacity_gb": 8,
+      "speed_mhz": 3200,
+      "ram_form_factor": "DIMM",
+      "cas_latency": 16
+    },
+    "old": 3190000
+  },
+  {
+    "id": "pv-case-220502680",
+    "sku": "PV-220502680",
+    "name": "Case máy tính Segotep Artist 2F RGB Trắng",
+    "brand": "Segotep",
+    "category": "case",
+    "price": 890000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-220502680.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/case-segotep-artist-2f-rgb-white--s220502680\nBảo hành: 12 tháng\nMàu sắc: Trắng\nLoại case: Mini Tower\nKích thước: 350 x 200 x 382mm\nKích thước radiator tối đa: 280 mm\nSố lượng quạt tặng kèm: 2 x 120 mm RGB\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Mini ITX",
+        "Micro ATX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 160,
+      "radiator_sizes_mm": [
+        "280"
+      ]
+    }
+  },
+  {
+    "id": "pv-case-19070611",
+    "sku": "PV-19070611",
+    "name": "Case máy tính Golden Field X10 Bạc",
+    "brand": "Golden Field",
+    "category": "case",
+    "price": 379000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-19070611.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/thung-may-case-golden-field-x10--s19070611\nBảo hành: 1 tháng\nMàu sắc: Bạc\nLoại case: Mid Tower\nKích thước: 29.5 x 17.5 x 35.5 cm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Mini ITX",
+        "Micro ATX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 145
+    },
+    "old": 499000
+  },
+  {
+    "id": "pv-case-19070609",
+    "sku": "PV-19070609",
+    "name": "Case máy tính Golden Field H3B Đen",
+    "brand": "Golden Field",
+    "category": "case",
+    "price": 445000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-19070609.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/thung-may-case-golden-field-h3b--s19070609\nBảo hành: 1 tháng\nMàu sắc: Đen\nLoại case: Mid Tower\nKích thước: 373 x 182 x 420 mm\nKích thước radiator tối đa: 240 mm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Mini ITX",
+        "Micro ATX",
+        "ATX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 158,
+      "radiator_sizes_mm": [
+        "240"
+      ]
+    },
+    "old": 550000
+  },
+  {
+    "id": "pv-case-19070608",
+    "sku": "PV-19070608",
+    "name": "Case máy tính Golden Field H2B Đen",
+    "brand": "Golden Field",
+    "category": "case",
+    "price": 490000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-19070608.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/thung-may-case-golden-field-h2b--s19070608\nBảo hành: 1 tháng\nMàu sắc: Đen\nLoại case: Full Tower\nKích thước: 372 x 182 x 420 mm\nKích thước radiator tối đa: 240 mm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Mini ITX",
+        "Micro ATX",
+        "ATX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 158,
+      "radiator_sizes_mm": [
+        "240"
+      ]
+    }
+  },
+  {
+    "id": "pv-case-231100492",
+    "sku": "PV-231100492",
+    "name": "Case máy tính Nzxt H6 Flow All Black Đen",
+    "brand": "Nzxt",
+    "category": "case",
+    "price": 2490000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-231100492.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/thung-may-case-nzxt-h6-flow-all-black-cc-h61fb-01--s231100492\nPart-number: CC-H61FB-01\nBảo hành: 24 tháng\nMàu sắc: Đen\nLoại case: Mid Tower\nKích thước: 43.5 x 28.7 x 41.5 cm - 9.4kg\nKích thước radiator tối đa: Trước 360mm / Sau 120mm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "ATX",
+        "Micro ATX",
+        "Mini ITX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 163,
+      "radiator_sizes_mm": [
+        "360",
+        "120"
+      ]
+    },
+    "old": 2790000
+  },
+  {
+    "id": "pv-case-260302631",
+    "sku": "PV-260302631",
+    "name": "Case máy tính Xigmatek Cloud M DGT Đen",
+    "brand": "Xigmatek",
+    "category": "case",
+    "price": 790000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-260302631.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/thung-may-case-xigmatek-cloud-m-dgt-den-en49859--s260302631\nPart-number: EN49859\nBảo hành: 12 tháng\nMàu sắc: Đen\nLoại case: Micro Tower\nKích thước: 420 x 285 x 382mm\nKích thước radiator tối đa: 360 mm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Micro ATX",
+        "Mini ITX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 175,
+      "radiator_sizes_mm": [
+        "360"
+      ]
+    },
+    "old": 849000
+  },
+  {
+    "id": "pv-case-260602189",
+    "sku": "PV-260602189",
+    "name": "Case máy tính DarkFlash K430 Đen",
+    "brand": "DarkFlash",
+    "category": "case",
+    "price": 1890000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-260602189.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/vo-may-tinh-case-darkflash-k430-den--s260602189\nBảo hành: 12 tháng\nMàu sắc: Đen\nLoại case: Mid Tower\nKích thước: 430 x 238 x 465 mm\nKích thước radiator tối đa: Trước 360mm / Sau 140mm / Hông 360mm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "ATX",
+        "Micro ATX",
+        "Mini ITX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 175,
+      "radiator_sizes_mm": [
+        "360",
+        "140"
+      ]
+    }
+  },
+  {
+    "id": "pv-case-260302486",
+    "sku": "PV-260302486",
+    "name": "Case máy tính Jonsbo C6 Max Đen",
+    "brand": "Jonsbo",
+    "category": "case",
+    "price": 990000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-260302486.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/thung-may-case-jonsbo-c6-max-black-m-atx--s260302486\nBảo hành: 12 tháng\nMàu sắc: Đen\nLoại case: Micro Tower\nKích thước: 202 x 349 x 295 mm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Mini ITX",
+        "Micro ATX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 170
+    },
+    "old": 1190000
+  },
+  {
+    "id": "pv-case-260302499",
+    "sku": "PV-260302499",
+    "name": "Case máy tính Jonsbo D32 STD Đen",
+    "brand": "Jonsbo",
+    "category": "case",
+    "price": 990000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-260302499.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/thung-may-case-jonsbo-d32-std-black-m-atx--s260302499\nBảo hành: 12 tháng\nMàu sắc: Đen\nLoại case: Mini Tower\nKích thước: 395 x 207 x 314 mm\nKích thước radiator tối đa: 240 mm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Mini ITX",
+        "Micro ATX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 163,
+      "radiator_sizes_mm": [
+        "240"
+      ]
+    },
+    "old": 1190000
+  },
+  {
+    "id": "pv-case-231103624",
+    "sku": "PV-231103624",
+    "name": "Case máy tính Xigmatek NYX Air II 3F Đen",
+    "brand": "Xigmatek",
+    "category": "case",
+    "price": 590000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-231103624.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/vo-may-tinh-case-xigmatek-nyx-air-ii-3f-den-en41952--s231103624\nPart-number: EN41952\nBảo hành: 12 tháng\nMàu sắc: Đen\nLoại case: Mid Tower\nKích thước: 38.6 x 20 x 41.1 cm\nKích thước radiator tối đa: Trước 240mm / Sau 120mm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Micro ATX",
+        "Mini ITX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 160,
+      "radiator_sizes_mm": [
+        "240",
+        "120"
+      ]
+    }
+  },
+  {
+    "id": "pv-case-230200079",
+    "sku": "PV-230200079",
+    "name": "Case máy tính Msi MPG VELOX 100R Đen",
+    "brand": "Msi",
+    "category": "case",
+    "price": 3290000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-230200079.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/thung-may-case-msi-mpg-velox-100r--s230200079\nBảo hành: 12 tháng\nMàu sắc: Đen\nLoại case: Mid Tower\nKích thước: 474 x 231 x 490 mm\nKích thước radiator tối đa: Trước 360mm / Sau 120mm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Micro ATX",
+        "Mini ITX",
+        "ATX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 175,
+      "radiator_sizes_mm": [
+        "360",
+        "120"
+      ]
+    },
+    "old": 3999000
+  },
+  {
+    "id": "pv-case-230200080",
+    "sku": "PV-230200080",
+    "name": "Case máy tính Msi MPG VELOX 100P AIRFLOW Đen",
+    "brand": "Msi",
+    "category": "case",
+    "price": 3290000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-230200080.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/thung-may-case-msi-mpg-velox-100p-airflow--s230200080\nBảo hành: 12 tháng\nMàu sắc: Đen\nLoại case: Mid Tower\nKích thước: 474 x 231 x 490 mm\nKích thước radiator tối đa: Trước 360mm / Sau 120mm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Mini ITX",
+        "Micro ATX",
+        "ATX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 175,
+      "radiator_sizes_mm": [
+        "360",
+        "120"
+      ]
+    },
+    "old": 3899000
+  },
+  {
+    "id": "pv-case-221201190",
+    "sku": "PV-221201190",
+    "name": "Case máy tính DeepCool Macube 110 Green Xanh",
+    "brand": "DeepCool",
+    "category": "case",
+    "price": 989000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-221201190.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/thung-may-case-deepcool-macube-110-green-m-atx--s221201190\nPart-number: R-MACUBE110-GBNGM1N-A-1\nBảo hành: 12 tháng\nMàu sắc: Xanh\nLoại case: Mid Tower\nKích thước: 400 × 225 × 431 mm\nKích thước radiator tối đa: Trước 280mm / Sau 120mm\nSố lượng quạt tặng kèm: 1 x 120 mm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Mini ITX",
+        "Micro ATX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 165,
+      "radiator_sizes_mm": [
+        "280",
+        "120"
+      ]
+    },
+    "old": 1190000
+  },
+  {
+    "id": "pv-case-221002909",
+    "sku": "PV-221002909",
+    "name": "Case máy tính Thermaltake S100 TG Đen",
+    "brand": "Thermaltake",
+    "category": "case",
+    "price": 1190000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-221002909.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/thung-may-case-thermaltake-s100-tg-den-ca-1q9-00s1wn-00--s221002909\nPart-number: CA-1Q9-00S1WN-00\nBảo hành: 12 tháng\nMàu sắc: Đen\nLoại case: Mid Tower\nKích thước: 44.1 x 22.0 x 41.1 Cm\nKích thước radiator tối đa: Trước 280mm / Sau 120mm / Trên 280mm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Mini ITX",
+        "Micro ATX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 165,
+      "radiator_sizes_mm": [
+        "280",
+        "120"
+      ]
+    }
+  },
+  {
+    "id": "pv-case-221002913",
+    "sku": "PV-221002913",
+    "name": "Case máy tính Thermaltake Core P5 V2 TG Đen",
+    "brand": "Thermaltake",
+    "category": "case",
+    "price": 4039000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-221002913.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/thung-may-case-thermaltake-core-p5-v2-tg-den-ca-1e7-00m1wn-05--s221002913\nPart-number: CA-1E7-00M1WN-05\nBảo hành: 12 tháng\nMàu sắc: Đen\nLoại case: Mid Tower\nKích thước: 60.8 x 33.3 x 57.0 Cm\nKích thước radiator tối đa: 480mm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Mini ITX",
+        "Micro ATX",
+        "ATX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 180,
+      "radiator_sizes_mm": [
+        "480"
+      ]
+    },
+    "old": 4290000
+  },
+  {
+    "id": "pv-case-221002914",
+    "sku": "PV-221002914",
+    "name": "Case máy tính Thermaltake V250 TG ARGB Đen",
+    "brand": "Thermaltake",
+    "category": "case",
+    "price": 1890000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-221002914.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/thung-may-case-thermaltake-v250-tg-argb-den-ca-1q5-00m1wn-00--s221002914\nPart-number: CA-1Q5-00M1WN-00\nBảo hành: 12 tháng\nMàu sắc: Đen\nLoại case: Mid Tower\nKích thước: 47.7 x 21.65x 43.0 cm\nKích thước radiator tối đa: Trước 360mm / Sau 120mm / Trên 240mm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Mini ITX",
+        "Micro ATX",
+        "ATX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 160,
+      "radiator_sizes_mm": [
+        "360",
+        "120",
+        "240"
+      ]
+    }
+  },
+  {
+    "id": "pv-case-220909035",
+    "sku": "PV-220909035",
+    "name": "Case máy tính Msi MAG FORCE M100A Đen",
+    "brand": "Msi",
+    "category": "case",
+    "price": 829000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-220909035.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/case-msi-mag-force-m100a--s220909035\nBảo hành: 12 tháng\nMàu sắc: Đen\nLoại case: Mid Tower\nKích thước: 38.8 x 20.0 x 42.3 cm\nKích thước radiator tối đa: Trước 240mm / Sau 120mm\nSố lượng quạt tặng kèm: 1 x 120 mm RGB, 3 x 120 mm RGB\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Mini ITX",
+        "Micro ATX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 160,
+      "radiator_sizes_mm": [
+        "240",
+        "120"
+      ]
+    },
+    "old": 990000
+  },
+  {
+    "id": "pv-case-220610017",
+    "sku": "PV-220610017",
+    "name": "Case máy tính Asus PRIME AP201 MESH White Trắng",
+    "brand": "Asus",
+    "category": "case",
+    "price": 1850000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-220610017.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/case-asus-prime-ap201-mesh-white--s220610017\nBảo hành: 24 tháng\nMàu sắc: Trắng\nLoại case: Mini Tower\nKích thước: 20.5 x 35 x 46 Cm\nKích thước radiator tối đa: 360 mm\nSố lượng quạt tặng kèm: 1 x 120 mm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Micro ATX",
+        "Mini ITX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 170,
+      "radiator_sizes_mm": [
+        "360"
+      ]
+    }
+  },
+  {
+    "id": "pv-case-220610406",
+    "sku": "PV-220610406",
+    "name": "Case máy tính Msi MPG GUNGNIR 110R WHITE Trắng",
+    "brand": "Msi",
+    "category": "case",
+    "price": 2630000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-220610406.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/case-msi-mpg-gungnir-110r-white-306-7g10w21-w57--s220610406\nPart-number: 306-7G10W21-W57\nBảo hành: 12 tháng\nMàu sắc: Trắng\nLoại case: Mid Tower\nKích thước: 43.0 x 21.5 x 45.0 cm\nKích thước radiator tối đa: 120 mm\nSố lượng quạt tặng kèm: 1 x 120 mm aRGB, 3 x 120mm aRGB\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Mini ITX",
+        "Micro ATX",
+        "ATX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 170,
+      "radiator_sizes_mm": [
+        "120"
+      ]
+    }
+  },
+  {
+    "id": "pv-case-220609659",
+    "sku": "PV-220609659",
+    "name": "Case máy tính Nzxt H7 FLOW ALL BLACK Đen",
+    "brand": "Nzxt",
+    "category": "case",
+    "price": 2889000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-220609659.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/case-nzxt-h7-flow-all-black--s220609659\nBảo hành: 24 tháng\nMàu sắc: Đen\nLoại case: Mid Tower\nKích thước: 50.5 x 23 x 48 Cm\nKích thước radiator tối đa: Trước 360mm / Sau 140mm / Trên 360mm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Mini ITX",
+        "Micro ATX",
+        "ATX",
+        "E-ATX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 185,
+      "radiator_sizes_mm": [
+        "360",
+        "140"
+      ]
+    },
+    "old": 3490000
+  },
+  {
+    "id": "pv-case-220609660",
+    "sku": "PV-220609660",
+    "name": "Case máy tính Nzxt H7 FLOW ALL WHITE Trắng",
+    "brand": "Nzxt",
+    "category": "case",
+    "price": 2599000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-220609660.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/case-nzxt-h7-flow-all-white--s220609660\nBảo hành: 24 tháng\nMàu sắc: Trắng\nLoại case: Mid Tower\nKích thước: 50.5 x 23.0 x 48 Cm\nKích thước radiator tối đa: Trước 360mm / Sau 140mm / Trên 360mm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Mini ITX",
+        "Micro ATX",
+        "ATX",
+        "E-ATX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 185,
+      "radiator_sizes_mm": [
+        "360",
+        "140"
+      ]
+    },
+    "old": 3490000
+  },
+  {
+    "id": "pv-case-220609661",
+    "sku": "PV-220609661",
+    "name": "Case máy tính Nzxt H7 FLOW BLACK & WHITE Đen, Trắng",
+    "brand": "Nzxt",
+    "category": "case",
+    "price": 2899000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-220609661.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/case-nzxt-h7-flow-black-and-white--s220609661\nBảo hành: 24 tháng\nMàu sắc: Đen, Trắng\nLoại case: Mid Tower\nKích thước: 50.5 x 23.0 x 48.0 cm\nKích thước radiator tối đa: Trước 360mm / Sau 140mm / Trên 360mm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Mini ITX",
+        "Micro ATX",
+        "ATX",
+        "E-ATX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 185,
+      "radiator_sizes_mm": [
+        "360",
+        "140"
+      ]
+    },
+    "old": 3299000
+  },
+  {
+    "id": "pv-case-220610015",
+    "sku": "PV-220610015",
+    "name": "Case máy tính Asus TUF Gaming GT501 White Edition Trắng, Đen",
+    "brand": "Asus",
+    "category": "case",
+    "price": 3940000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-220610015.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/case-asus-tuf-gaming-gt501-white-edition-sp005268--s220610015\nPart-number: SP005268\nBảo hành: 24 tháng\nMàu sắc: Trắng, Đen\nLoại case: Mid Tower\nKích thước: 55.2 x 25.1 x 54.5 cm\nKích thước radiator tối đa: 360 mm\nSố lượng quạt tặng kèm: 1 x 140 mm, 3 x 120 mm RGB\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Micro ATX",
+        "ATX",
+        "E-ATX",
+        "Mini ITX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 180,
+      "radiator_sizes_mm": [
+        "360"
+      ]
+    }
+  },
+  {
+    "id": "pv-case-220609653",
+    "sku": "PV-220609653",
+    "name": "Case máy tính Nzxt H210 BLACK Đen",
+    "brand": "Nzxt",
+    "category": "case",
+    "price": 2039000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-220609653.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/case-nzxt-h210-black--s220609653\nPart-number: CA-H210B-B1\nBảo hành: 24 tháng\nMàu sắc: Đen\nLoại case: Mid Tower\nKích thước: 34.9 x 21 x 37.2 cm\nKích thước radiator tối đa: 140 mm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Mini ITX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 165,
+      "radiator_sizes_mm": [
+        "140"
+      ]
+    },
+    "old": 2190000
+  },
+  {
+    "id": "pv-case-220609654",
+    "sku": "PV-220609654",
+    "name": "Case máy tính Nzxt H210 WHITE Trắng",
+    "brand": "Nzxt",
+    "category": "case",
+    "price": 2039000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-220609654.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/case-nzxt-h210-white--s220609654\nPart-number: CA-H210B-W1\nBảo hành: 24 tháng\nMàu sắc: Trắng\nLoại case: Mid Tower\nKích thước: 34.9 x 21 x 37.2 cm\nKích thước radiator tối đa: Trước 240mm / Sau 120mm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Mini ITX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 165,
+      "radiator_sizes_mm": [
+        "240",
+        "120"
+      ]
+    },
+    "old": 2190000
+  },
+  {
+    "id": "pv-case-220609657",
+    "sku": "PV-220609657",
+    "name": "Case máy tính Nzxt H7 ELITE ALL BLACK Đen",
+    "brand": "Nzxt",
+    "category": "case",
+    "price": 4449000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-220609657.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/case-nzxt-h7-elite-all-black--s220609657\nBảo hành: 24 tháng\nMàu sắc: Đen\nLoại case: Mid Tower\nKích thước: 50.5 x 23 x 48 Cm\nKích thước radiator tối đa: Trước 360mm / Sau 140mm / Trên 360mm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Mini ITX",
+        "Micro ATX",
+        "ATX",
+        "E-ATX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 185,
+      "radiator_sizes_mm": [
+        "360",
+        "140"
+      ]
+    },
+    "old": 4890000
+  },
+  {
+    "id": "pv-case-220609468",
+    "sku": "PV-220609468",
+    "name": "Case máy tính Cooler Master MasterCase HAF 500 Đen",
+    "brand": "Cooler Master",
+    "category": "case",
+    "price": 3599000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-220609468.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/case-cm-mastercase-haf-500--s220609468\nPart-number: H500-KGNN-S00\nBảo hành: 12 tháng\nMàu sắc: Đen\nLoại case: Mid Tower\nKích thước: 51.6 x 22.4 x 51 cm\nKích thước radiator tối đa: 360 mm\nSố lượng quạt tặng kèm: 2 x 120 mm, 2 x 200mm ARGB\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Micro ATX",
+        "ATX",
+        "E-ATX",
+        "Mini ITX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 167,
+      "radiator_sizes_mm": [
+        "360"
+      ]
+    },
+    "old": 4190000
+  },
+  {
+    "id": "pv-case-220609469",
+    "sku": "PV-220609469",
+    "name": "Case máy tính Cooler Master MasterCase HAF 500 Trắng",
+    "brand": "Cooler Master",
+    "category": "case",
+    "price": 3899000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-220609469.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/case-cm-mastercase-haf-500-white--s220609469\nPart-number: H500-WGNN-S00\nBảo hành: 12 tháng\nMàu sắc: Trắng\nLoại case: Mid Tower\nKích thước: 51.6 x 22.4 x 51 cm\nSố lượng quạt tặng kèm: 2 x 120 mm, 2 x 200mm ARGB\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Micro ATX",
+        "ATX",
+        "E-ATX",
+        "Mini ITX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": null
+    },
+    "old": 4190000
+  },
+  {
+    "id": "pv-case-220609651",
+    "sku": "PV-220609651",
+    "name": "Case máy tính Nzxt H1 Version2 2022 Đen",
+    "brand": "Nzxt",
+    "category": "case",
+    "price": 8539000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-220609651.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/case-nzxt-h1-version2-2022-black--s220609651\nPart-number: CS-H11BB-EU\nBảo hành: 36 tháng\nMàu sắc: Đen\nLoại case: Mid Tower\nKích thước: 40.5 x 19.6 x 19.6 cm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Mini ITX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": null
+    },
+    "old": 9390000
+  },
+  {
+    "id": "pv-case-220609652",
+    "sku": "PV-220609652",
+    "name": "Case máy tính Nzxt H1 Version2 2022 White Trắng",
+    "brand": "Nzxt",
+    "category": "case",
+    "price": 8539000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-220609652.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/case-nzxt-h1-version2-2022-white--s220609652\nPart-number: CS-H11BW-EU\nBảo hành: 36 tháng\nMàu sắc: Trắng\nLoại case: Mid Tower\nKích thước: 40.5 x 19.6 x 19.6 cm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Mini ITX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": null
+    },
+    "old": 9390000
+  },
+  {
+    "id": "pv-case-220600595",
+    "sku": "PV-220600595",
+    "name": "Case máy tính Msi MAG SHIELD 110R Đen",
+    "brand": "Msi",
+    "category": "case",
+    "price": 1790000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-220600595.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/case-msi-mag-shield-110r--s220600595\nBảo hành: 12 tháng\nMàu sắc: Đen\nLoại case: Mid Tower\nKích thước: 39 x 20.5 x 45.7 cm\nSố lượng quạt tặng kèm: 2 x 120 mm RGB\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "ATX",
+        "Micro ATX",
+        "Mini ITX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 160
+    }
+  },
+  {
+    "id": "pv-case-220609340",
+    "sku": "PV-220609340",
+    "name": "Case máy tính Cooler Master HAF700 EVO Đen",
+    "brand": "Cooler Master",
+    "category": "case",
+    "price": 12800000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-220609340.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/case-cooler-master-mastercase-haf700-evo--s220609340\nPart-number: H700E-IGNN-S00\nBảo hành: 12 tháng\nMàu sắc: Đen\nLoại case: Full Tower\nKích thước: 55.6 x 27.9 x 54.0 cm\nKích thước radiator tối đa: 480mm\nSố lượng quạt tặng kèm: 2 x 200 mm, 1 x 120 mm aRGB, 2 x 120mm aRGB\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Mini ITX",
+        "Micro ATX",
+        "ATX",
+        "E-ATX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 166,
+      "radiator_sizes_mm": [
+        "480"
+      ]
+    }
+  },
+  {
+    "id": "pv-case-220609466",
+    "sku": "PV-220609466",
+    "name": "Case máy tính Cooler Master MasterBox MB600L Đen",
+    "brand": "Cooler Master",
+    "category": "case",
+    "price": 840000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-220609466.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/case-cm-masterbox-mb600l--s220609466\nPart-number: MCB-B600L-KANN-S02\nBảo hành: 12 tháng\nMàu sắc: Đen\nLoại case: Mid Tower\nKích thước: 46.4 x 21.2 x 45.45 cm\nKích thước radiator tối đa: 280 mm\nSố lượng quạt tặng kèm: 1 x 120 mm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Mini ITX",
+        "Micro ATX",
+        "ATX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 163,
+      "radiator_sizes_mm": [
+        "280"
+      ]
+    }
+  },
+  {
+    "id": "pv-case-220501973",
+    "sku": "PV-220501973",
+    "name": "Case máy tính Xigmatek Gemini II Queen 3FB Hồng",
+    "brand": "Xigmatek",
+    "category": "case",
+    "price": 1059000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-220501973.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/vo-case-xigmatek-gemini-ii-org-3fb--s220501973\nBảo hành: 12 tháng\nMàu sắc: Hồng\nLoại case: Mini Tower\nKích thước: 39,0 x 21,0 x 42,0 cm\nKích thước radiator tối đa: 360 mm\nSố lượng quạt tặng kèm: 3 x 120 mm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Mini ITX",
+        "Micro ATX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 160,
+      "radiator_sizes_mm": [
+        "360"
+      ]
+    }
+  },
+  {
+    "id": "pv-case-220502671",
+    "sku": "PV-220502671",
+    "name": "Case máy tính Segotep Gank 6 Đen",
+    "brand": "Segotep",
+    "category": "case",
+    "price": 1139000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-220502671.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/case-segotep-gank-6-black--s220502671\nBảo hành: 12 tháng\nMàu sắc: Đen\nLoại case: Mid Tower\nKích thước: 426 x 215 x 493mm\nKích thước radiator tối đa: 240 mm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Mini ITX",
+        "Micro ATX",
+        "ATX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 162,
+      "radiator_sizes_mm": [
+        "240"
+      ]
+    }
+  },
+  {
+    "id": "pv-case-220502672",
+    "sku": "PV-220502672",
+    "name": "Case máy tính Segotep Gank 6 Trắng",
+    "brand": "Segotep",
+    "category": "case",
+    "price": 1239000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-220502672.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/case-segotep-gank-6-white--s220502672\nBảo hành: 12 tháng\nMàu sắc: Trắng\nLoại case: Mid Tower\nKích thước: 426 x 215 x 493mm\nKích thước radiator tối đa: 240 mm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Mini ITX",
+        "Micro ATX",
+        "ATX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 162,
+      "radiator_sizes_mm": [
+        "240"
+      ]
+    }
+  },
+  {
+    "id": "pv-case-220502673",
+    "sku": "PV-220502673",
+    "name": "Case máy tính Segotep Gank 360 Đen",
+    "brand": "Segotep",
+    "category": "case",
+    "price": 1790000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-220502673.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/case-segotep-gank-360-black--s220502673\nBảo hành: 12 tháng\nMàu sắc: Đen\nLoại case: Full Tower\nKích thước: 461 x 221 x 488mm\nKích thước radiator tối đa: 360 mm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Mini ITX",
+        "Micro ATX",
+        "ATX",
+        "E-ATX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 175,
+      "radiator_sizes_mm": [
+        "360"
+      ]
+    }
+  },
+  {
+    "id": "pv-case-220502674",
+    "sku": "PV-220502674",
+    "name": "Case máy tính Segotep Gank 360 Trắng",
+    "brand": "Segotep",
+    "category": "case",
+    "price": 1890000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-220502674.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/case-segotep-gank-360-white--s220502674\nBảo hành: 12 tháng\nMàu sắc: Trắng\nLoại case: Full Tower\nKích thước: 461 x 221 x 488mm\nKích thước radiator tối đa: 360 mm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Mini ITX",
+        "Micro ATX",
+        "ATX",
+        "E-ATX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 175,
+      "radiator_sizes_mm": [
+        "360"
+      ]
+    }
+  },
+  {
+    "id": "pv-case-220103047",
+    "sku": "PV-220103047",
+    "name": "Case máy tính Xigmatek X7 Trắng",
+    "brand": "Xigmatek",
+    "category": "case",
+    "price": 2990000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-220103047.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/thung-may-case-xigmatek-x7-white-en46225-premium-gaming-e-atx--s220103047\nPart-number: EN46225\nBảo hành: 12 tháng\nMàu sắc: Trắng\nLoại case: Full Tower\nKích thước: 62.6 x 28.8 x 58 cm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "E-ATX",
+        "ATX",
+        "Micro ATX",
+        "Mini ITX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": null
+    }
+  },
+  {
+    "id": "pv-case-220103049",
+    "sku": "PV-220103049",
+    "name": "Case máy tính Xigmatek XA-24 Đen",
+    "brand": "Xigmatek",
+    "category": "case",
+    "price": 390000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-220103049.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/case-may-tinh-xigmatek-xa-24-en48359-atx--s220103049\nBảo hành: 12 tháng\nMàu sắc: Đen\nLoại case: Mid Tower\nKích thước: 37.3 x 18.8 x 41.3 cm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Mini ITX",
+        "Micro ATX",
+        "ATX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 155
+    }
+  },
+  {
+    "id": "pv-case-220101735",
+    "sku": "PV-220101735",
+    "name": "Case máy tính Xigmatek FADIL 1F Đen",
+    "brand": "Xigmatek",
+    "category": "case",
+    "price": 790000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-220101735.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/thung-may-case-xigmatek-fadil-1f-1-fan-x20f-en47970--s220101735\nPart-number: EN47970\nBảo hành: 12 tháng\nMàu sắc: Đen\nLoại case: Mini Tower\nKích thước: 34.5 x 20 x 39 cm\nKích thước radiator tối đa: 160 mm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Mini ITX",
+        "Micro ATX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 160
+    }
+  },
+  {
+    "id": "pv-case-220101736",
+    "sku": "PV-220101736",
+    "name": "Case máy tính Xigmatek FADIL ARTIC 1F Trắng",
+    "brand": "Xigmatek",
+    "category": "case",
+    "price": 850000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-220101736.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/thung-may-case-xigmatek-fadil-artic-1f-1-fan-x20f-en48083--s220101736\nPart-number: EN48083\nBảo hành: 12 tháng\nMàu sắc: Trắng\nLoại case: Mini Tower\nKích thước: 34.5 x 20 x 39 cm\nKích thước radiator tối đa: 160 mm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Mini ITX",
+        "Micro ATX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": null
+    }
+  },
+  {
+    "id": "pv-case-220101738",
+    "sku": "PV-220101738",
+    "name": "Case máy tính Xigmatek LUX A SHADOW Xám, Đen",
+    "brand": "Xigmatek",
+    "category": "case",
+    "price": 1050000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-220101738.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/thung-may-case-xigmatek-lux-a-shadow-en47826--s220101738\nPart-number: EN47826\nBảo hành: 12 tháng\nMàu sắc: Xám, Đen\nKích thước: 38 x 21 x 48.5 cm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "ATX",
+        "Micro ATX",
+        "Mini ITX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 160
+    }
+  },
+  {
+    "id": "pv-case-220101742",
+    "sku": "PV-220101742",
+    "name": "Case máy tính Xigmatek LUX S 3FX Đen",
+    "brand": "Xigmatek",
+    "category": "case",
+    "price": 990000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-220101742.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/case-may-tinh-xigmatek-lux-s-3fx-argb-en47840--s220101742\nPart-number: EN47840\nBảo hành: 12 tháng\nMàu sắc: Đen\nLoại case: Mid Tower\nKích thước: 38.8 x 21 x 48.5 cm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "ATX",
+        "Micro ATX",
+        "Mini ITX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 160
+    },
+    "old": 1390000
+  },
+  {
+    "id": "pv-case-220101743",
+    "sku": "PV-220101743",
+    "name": "Case máy tính Xigmatek LUX S ARTIC 3FX Trắng",
+    "brand": "Xigmatek",
+    "category": "case",
+    "price": 1450000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-220101743.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/case-may-tinh-xigmatek-lux-s-artic-3fx-argb-en47840--s220101743\nPart-number: EN47857\nBảo hành: 12 tháng\nMàu sắc: Trắng\nLoại case: Mid Tower\nKích thước: 38.8 x 21 x 48.5\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Mini ITX",
+        "Micro ATX",
+        "ATX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 160
+    }
+  },
+  {
+    "id": "pv-case-220101412",
+    "sku": "PV-220101412",
+    "name": "Case máy tính DeepCool CG560 Đen",
+    "brand": "DeepCool",
+    "category": "case",
+    "price": 1490000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-220101412.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/thung-may-case-deepcool-cg560-black-3-fan-argb-1-fan-black--s220101412\nBảo hành: 12 tháng\nMàu sắc: Đen\nLoại case: Mid Tower\nKích thước: 45.2 × 23 × 47 cm\nKích thước radiator tối đa: 360 mm\nSố lượng quạt tặng kèm: 1 x 140 mm, 3 x 120 mm RGB\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Mini ITX",
+        "Micro ATX",
+        "ATX",
+        "E-ATX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 175,
+      "radiator_sizes_mm": [
+        "360"
+      ]
+    },
+    "old": 1690000
+  },
+  {
+    "id": "pv-case-220101413",
+    "sku": "PV-220101413",
+    "name": "Case máy tính DeepCool CK500 Trắng",
+    "brand": "DeepCool",
+    "category": "case",
+    "price": 1559000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-220101413.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/thung-may-case-deepcool-ck500-wh-3-fan-argb-1-fan-black--s220101413\nBảo hành: 12 tháng\nMàu sắc: Trắng\nLoại case: Mid Tower\nKích thước: 45.6 × 23.0 × 47.1 cm\nKích thước radiator tối đa: 360 mm\nSố lượng quạt tặng kèm: 1 x 120 mm, 1 x 140 mm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Mini ITX",
+        "Micro ATX",
+        "ATX",
+        "E-ATX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 175,
+      "radiator_sizes_mm": [
+        "360"
+      ]
+    },
+    "old": 1590000
+  },
+  {
+    "id": "pv-case-220101414",
+    "sku": "PV-220101414",
+    "name": "Case máy tính DeepCool CK500 Đen",
+    "brand": "DeepCool",
+    "category": "case",
+    "price": 1559000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-220101414.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/thung-may-case-deepcool-ck500-black-3-fan-argb-1-fan-black--s220101414\nBảo hành: 12 tháng\nMàu sắc: Đen\nLoại case: Mid Tower\nKích thước: 45.6 × 23.0× 47.1 cm\nKích thước radiator tối đa: 360 mm\nSố lượng quạt tặng kèm: 1 x 120 mm, 1 x 140 mm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Mini ITX",
+        "Micro ATX",
+        "ATX",
+        "E-ATX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 175,
+      "radiator_sizes_mm": [
+        "360"
+      ]
+    },
+    "old": 1590000
+  },
+  {
+    "id": "pv-case-220101415",
+    "sku": "PV-220101415",
+    "name": "Case máy tính DeepCool CK560 Trắng",
+    "brand": "DeepCool",
+    "category": "case",
+    "price": 1990000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-220101415.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/thung-may-case-deepcool-ck560-wh-3-fan-argb-1-fan-black--s220101415\nBảo hành: 12 tháng\nMàu sắc: Trắng\nLoại case: Mid Tower\nKích thước: 45.6 × 23.0 × 47.1 cm\nKích thước radiator tối đa: 360 mm\nSố lượng quạt tặng kèm: 3 x 120 mm, 1 x 140 mm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Mini ITX",
+        "Micro ATX",
+        "ATX",
+        "E-ATX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 175,
+      "radiator_sizes_mm": [
+        "360"
+      ]
+    },
+    "old": 2290000
+  },
+  {
+    "id": "pv-case-220101416",
+    "sku": "PV-220101416",
+    "name": "Case máy tính DeepCool CK560 Đen",
+    "brand": "DeepCool",
+    "category": "case",
+    "price": 1990000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-220101416.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/thung-may-case-deepcool-ck560-black-3-fan-argb-1-fan-black--s220101416\nBảo hành: 12 tháng\nMàu sắc: Đen\nLoại case: Mid Tower\nKích thước: 45.6 × 23.0 × 47.1 cm\nKích thước radiator tối đa: 360 mm\nSố lượng quạt tặng kèm: 3 x 120 mm, 1 x 140 mm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Mini ITX",
+        "Micro ATX",
+        "ATX",
+        "E-ATX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 175,
+      "radiator_sizes_mm": [
+        "360"
+      ]
+    },
+    "old": 2290000
+  },
+  {
+    "id": "pv-case-211000719",
+    "sku": "PV-211000719",
+    "name": "Case máy tính Corsair 5000D Airflow TG Black Đen",
+    "brand": "Corsair",
+    "category": "case",
+    "price": 3790000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-211000719.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/vo-may-tinh-case-corsair-5000d-airflow-tg-black-cc-9011210-ww--s211000719\nPart-number: CC-9011210-WW\nBảo hành: 24 tháng\nMàu sắc: Đen\nLoại case: Mid Tower\nKích thước: 52 x 52 x 24.5 cm\nKích thước radiator tối đa: 360 mm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "ATX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 170,
+      "radiator_sizes_mm": [
+        "360"
+      ]
+    }
+  },
+  {
+    "id": "pv-case-210300245",
+    "sku": "PV-210300245",
+    "name": "Case máy tính Cooler Master MB511 TG Đỏ",
+    "brand": "Cooler Master",
+    "category": "case",
+    "price": 1590000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-210300245.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/thung-may-case-cm-masterbox-mb511-tg-red-trim-mcb-b511d-kgnn-s00--s210300245\nPart-number: MCB-B511D-KGNN-S00\nBảo hành: 12 tháng\nMàu sắc: Đỏ\nLoại case: Mid Tower\nKích thước: 46.8 x 49.6 x 21.7 cm\nKích thước radiator tối đa: 360 mm\nSố lượng quạt tặng kèm: 1 x 120 mm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Mini ITX",
+        "Micro ATX",
+        "ATX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 165,
+      "radiator_sizes_mm": [
+        "360"
+      ]
+    }
+  },
+  {
+    "id": "pv-case-210301516",
+    "sku": "PV-210301516",
+    "name": "Case máy tính Gigabyte AORUS C700 GLASS Đen",
+    "brand": "Gigabyte",
+    "category": "case",
+    "price": 9199000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-210301516.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/thung-may-case-gigabyte-aorus-c700-glass-full-tower-gb-ac700g--s210301516\nPart-number: GB-AC700G\nBảo hành: 12 tháng\nMàu sắc: Đen\nLoại case: Full Tower\nKích thước: 77.3 x 40.6 x 82 cm\nKích thước radiator tối đa: 360 mm\nSố lượng quạt tặng kèm: 3 x 120 mm, 2 x 120mm aRGB\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Mini ITX",
+        "Micro ATX",
+        "ATX",
+        "E-ATX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": null,
+      "radiator_sizes_mm": [
+        "360"
+      ]
+    },
+    "old": 11990000
+  },
+  {
+    "id": "pv-case-201100829",
+    "sku": "PV-201100829",
+    "name": "Case máy tính Asus ROG Z11 GR101 Đen",
+    "brand": "Asus",
+    "category": "case",
+    "price": 6990000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-201100829.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/thung-may-case-asus-rog-z11-gr101-90dc00b0-b30020--s201100829\nPart-number: 90DC00B0-B30020\nBảo hành: 24 tháng\nMàu sắc: Đen\nLoại case: Mini Tower\nKích thước: 53.1 x 19.4 x 38.6 cm\nKích thước radiator tối đa: 140 mm\nSố lượng quạt tặng kèm: 2 x 140 mm, 1 x 140 mm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Mini ITX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 130,
+      "radiator_sizes_mm": [
+        "140"
+      ]
+    },
+    "old": 7190000
+  },
+  {
+    "id": "pv-case-201104546",
+    "sku": "PV-201104546",
+    "name": "Case máy tính Msi MAG VAMPIRIC 100L Đen",
+    "brand": "Msi",
+    "category": "case",
+    "price": 1099000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-201104546.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/thung-may-case-msi-mag-vampiric-100l-atx-rgb-strip-306-7g07l21-809--s201104546\nBảo hành: 12 tháng\nMàu sắc: Đen\nLoại case: Mid Tower\nKích thước: 45.7 x 39 x 20.5 cm\nKích thước radiator tối đa: 240 mm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Mini ITX",
+        "Micro ATX",
+        "ATX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 140,
+      "radiator_sizes_mm": [
+        "240"
+      ]
+    },
+    "old": 1290000
+  },
+  {
+    "id": "pv-case-210101763",
+    "sku": "PV-210101763",
+    "name": "Case máy tính DeepCool Macube 110 Đen",
+    "brand": "DeepCool",
+    "category": "case",
+    "price": 989000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-210101763.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/thung-may-case-deepcool-macube-110-black-m-atx--s210101763\nBảo hành: 36 tháng\nMàu sắc: Đen\nLoại case: Mid Tower\nKích thước: 47 x 47 x 28.5 cm\nKích thước radiator tối đa: 280 mm\nSố lượng quạt tặng kèm: 1 x 120 mm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Micro ATX",
+        "Mini ITX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 165,
+      "radiator_sizes_mm": [
+        "280"
+      ]
+    },
+    "old": 1190000
+  },
+  {
+    "id": "pv-case-210101764",
+    "sku": "PV-210101764",
+    "name": "Case máy tính DeepCool Macube 110 Trắng",
+    "brand": "DeepCool",
+    "category": "case",
+    "price": 989000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-210101764.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/thung-may-case-deepcool-macube-110-white-m-atx--s210101764\nBảo hành: 36 tháng\nMàu sắc: Trắng\nLoại case: Mid Tower\nKích thước: 47 x 47 x 28.5 cm\nKích thước radiator tối đa: 280 mm\nSố lượng quạt tặng kèm: 1 x 120 mm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Micro ATX",
+        "Mini ITX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 165,
+      "radiator_sizes_mm": [
+        "280"
+      ]
+    },
+    "old": 1190000
+  },
+  {
+    "id": "pv-case-200900709",
+    "sku": "PV-200900709",
+    "name": "Case máy tính Xigmatek OMG Aqua Xanh",
+    "brand": "Xigmatek",
+    "category": "case",
+    "price": 799000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-200900709.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/thung-may-case-xigmatek-omg-aqua-en45808-no-fan--s200900709\nPart-number: EN45808\nBảo hành: 12 tháng\nMàu sắc: Xanh\nLoại case: Mini Tower\nKích thước: 39.5 x 36.6 x 21 cm\nKích thước radiator tối đa: 240 mm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Mini ITX",
+        "Micro ATX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 170,
+      "radiator_sizes_mm": [
+        "240"
+      ]
+    }
+  },
+  {
+    "id": "pv-case-201001265",
+    "sku": "PV-201001265",
+    "name": "Case máy tính Corsair 4000D Airflow TG Black Đen",
+    "brand": "Corsair",
+    "category": "case",
+    "price": 1990000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-201001265.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/thung-may-case-corsair-4000d-airflow-tg-black-cc-9011200-ww--s201001265\nPart-number: CC-9011200-WW\nBảo hành: 24 tháng\nMàu sắc: Đen\nLoại case: Mid Tower\nKích thước: 46.9 x 49.6 x 21.7 cm\nKích thước radiator tối đa: 360 mm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "ATX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 170,
+      "radiator_sizes_mm": [
+        "360"
+      ]
+    },
+    "old": 2090000
+  },
+  {
+    "id": "pv-case-200900240",
+    "sku": "PV-200900240",
+    "name": "Case máy tính Golden Field N27W Trắng",
+    "brand": "Golden Field",
+    "category": "case",
+    "price": 690000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-200900240.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/thung-may-case-golden-field-n27w-1-fan-120mm-led--s200900240\nBảo hành: 1 tháng\nMàu sắc: Trắng\nLoại case: Mid Tower\nKích thước: 41.8 x 40.4 x 20 cm\nKích thước radiator tối đa: 240 mm\nSố lượng quạt tặng kèm: 1 x 120 mm LED\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Micro ATX",
+        "ATX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 160,
+      "radiator_sizes_mm": [
+        "240"
+      ]
+    }
+  },
+  {
+    "id": "pv-case-200900242",
+    "sku": "PV-200900242",
+    "name": "Case máy tính Golden Field P31b Đen",
+    "brand": "Golden Field",
+    "category": "case",
+    "price": 849000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-200900242.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/thung-may-case-golden-field-p31b-2-fan-20cm-argb--s200900242\nBảo hành: 1 tháng\nMàu sắc: Đen\nLoại case: Mid Tower\nKích thước: 45.5 x 38 x 21 cm\nKích thước radiator tối đa: 240 mm\nSố lượng quạt tặng kèm: 2 x 200mm ARGB\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Micro ATX",
+        "ATX",
+        "Mini ITX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 165,
+      "radiator_sizes_mm": [
+        "240"
+      ]
+    },
+    "old": 990000
+  },
+  {
+    "id": "pv-case-200900423",
+    "sku": "PV-200900423",
+    "name": "Case máy tính Msi MAG VAMPIRIC 100R Đen",
+    "brand": "Msi",
+    "category": "case",
+    "price": 1290000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-200900423.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/thung-may-case-msi-mag-vampiric-100r--s200900423\nPart-number: MAG-VAMPIRIC-100R\nBảo hành: 24 tháng\nMàu sắc: Đen\nLoại case: Mid Tower\nKích thước: 45.7 x 39 x 20.5 cm\nKích thước radiator tối đa: 240 mm\nSố lượng quạt tặng kèm: 1 x 120 mm, 1 x 120 mm RGB\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Mini ITX",
+        "Micro ATX",
+        "ATX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 160,
+      "radiator_sizes_mm": [
+        "240"
+      ]
+    },
+    "old": 1350000
+  },
+  {
+    "id": "pv-case-200400782",
+    "sku": "PV-200400782",
+    "name": "Case máy tính Antec DP501 Đen",
+    "brand": "Antec",
+    "category": "case",
+    "price": 1290000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-200400782.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/thung-may-case-antec-dp501-tempered-glass--s200400782\nBảo hành: 12 tháng\nMàu sắc: Đen\nLoại case: Mid Tower\nKích thước: 44.3 x 48.4 x 21 cm\nKích thước radiator tối đa: 360 mm\nSố lượng quạt tặng kèm: 1 x 120 mm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Micro ATX",
+        "ATX",
+        "Mini ITX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 160,
+      "radiator_sizes_mm": [
+        "360"
+      ]
+    },
+    "old": 1390000
+  },
+  {
+    "id": "pv-case-200500965",
+    "sku": "PV-200500965",
+    "name": "Case máy tính Cooler Master MasterBox TD500 Mesh Đen",
+    "brand": "Cooler Master",
+    "category": "case",
+    "price": 2199000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-200500965.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/thung-may-case-cm-masterbox-td500-tg-mesh-argb--s200500965\nBảo hành: 12 tháng\nMàu sắc: Đen\nLoại case: Mid Tower\nKích thước: 46.9 x 21.7 x 49.3 cm\nKích thước radiator tối đa: 360 mm\nSố lượng quạt tặng kèm: 3 x 120 mm RGB\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Mini ITX",
+        "Micro ATX",
+        "ATX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 165,
+      "radiator_sizes_mm": [
+        "360"
+      ]
+    },
+    "old": 2490000
+  },
+  {
+    "id": "pv-case-200700332",
+    "sku": "PV-200700332",
+    "name": "Case máy tính DeepCool MACUBE 550 Trắng",
+    "brand": "DeepCool",
+    "category": "case",
+    "price": 2490000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-200700332.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/thung-may-case-deepcool-macube-550-white--s200700332\nPart-number: GS-ATX-MACUBE550-WHG0P\nBảo hành: 12 tháng\nMàu sắc: Trắng\nLoại case: Mid Tower\nKích thước: 52 x 52.6 x 24.1 cm\nKích thước radiator tối đa: 360 mm\nSố lượng quạt tặng kèm: 1 x 120 mm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Mini ITX",
+        "Micro ATX",
+        "ATX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 186,
+      "radiator_sizes_mm": [
+        "360"
+      ]
+    }
+  },
+  {
+    "id": "pv-case-200800208",
+    "sku": "PV-200800208",
+    "name": "Case máy tính Asus ROG Strix Helios GX601 (White Edition) Trắng, Bạc",
+    "brand": "Asus",
+    "category": "case",
+    "price": 7890000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-200800208.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/thung-may-case-asus-rog-strix-helios-gx601-white-edition--s200800208\nPart-number: ROG-Strix-Helios-White-Edition\nBảo hành: 24 tháng\nMàu sắc: Trắng, Bạc\nLoại case: Mid Tower\nKích thước: 59.1 x 25 x 56.5 cm\nKích thước radiator tối đa: 360 mm\nSố lượng quạt tặng kèm: 4 x 140 mm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "ATX",
+        "Micro ATX",
+        "Mini ITX",
+        "E-ATX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 120,
+      "radiator_sizes_mm": [
+        "360"
+      ]
+    },
+    "old": 9990000
+  },
+  {
+    "id": "pv-case-200301728",
+    "sku": "PV-200301728",
+    "name": "Case máy tính Cooler Master MB511 TG ARGB Đen",
+    "brand": "Cooler Master",
+    "category": "case",
+    "price": 1899000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-200301728.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/thung-may-case-cm-masterbox-mb511-tg-argb--s200301728\nBảo hành: 12 tháng\nMàu sắc: Đen\nLoại case: Mid Tower\nKích thước: 46.9 x 49.6 x 21.7 cm\nKích thước radiator tối đa: 360 mm\nSố lượng quạt tặng kèm: 3 x 120 mm RGB\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Mini ITX",
+        "Micro ATX",
+        "ATX",
+        "E-ATX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 165,
+      "radiator_sizes_mm": [
+        "360"
+      ]
+    },
+    "old": 2290000
+  },
+  {
+    "id": "pv-case-200301729",
+    "sku": "PV-200301729",
+    "name": "Case máy tính Cooler Master MB520 ARGB Đen",
+    "brand": "Cooler Master",
+    "category": "case",
+    "price": 1999000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-200301729.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/thung-may-case-cm-masterbox-mb520-tg-argb--s200301729\nBảo hành: 12 tháng\nMàu sắc: Đen\nLoại case: Mid Tower\nKích thước: 46.8 x 49.6 x 21.8 cm\nKích thước radiator tối đa: 360 mm\nSố lượng quạt tặng kèm: 1 x 120 mm, 3 x 120 mm RGB\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Mini ITX",
+        "Micro ATX",
+        "ATX",
+        "E-ATX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 165,
+      "radiator_sizes_mm": [
+        "360"
+      ]
+    },
+    "old": 2350000
+  },
+  {
+    "id": "pv-case-200400780",
+    "sku": "PV-200400780",
+    "name": "Case máy tính Antec NX400 Đen",
+    "brand": "Antec",
+    "category": "case",
+    "price": 990000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-200400780.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/thung-may-case-antec-nx400-tempered-glass--s200400780\nBảo hành: 12 tháng\nMàu sắc: Đen\nLoại case: Mid Tower\nKích thước: 42.5 x 46.5 x 23 cm\nKích thước radiator tối đa: 360 mm\nSố lượng quạt tặng kèm: 1 x 120 mm RGB\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Micro ATX",
+        "ATX",
+        "Mini ITX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": null,
+      "radiator_sizes_mm": [
+        "360"
+      ]
+    }
+  },
+  {
+    "id": "pv-case-191007142",
+    "sku": "PV-191007142",
+    "name": "Case máy tính Xigmatek Aquarius Plus Đen",
+    "brand": "Xigmatek",
+    "category": "case",
+    "price": 1999000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-191007142.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/thung-may--case-xigmatek-aquarius-plus-black-no-fan-en43330--s191007142\nBảo hành: 12 tháng\nMàu sắc: Đen\nLoại case: Mid Tower\nKích thước: 415 x 280 x 427 mm\nKích thước radiator tối đa: 360 mm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Mini ITX",
+        "Micro ATX",
+        "ATX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 158,
+      "radiator_sizes_mm": [
+        "360"
+      ]
+    }
+  },
+  {
+    "id": "pv-case-200301725",
+    "sku": "PV-200301725",
+    "name": "Case máy tính Cooler Master MasterCase H500P TG Trắng",
+    "brand": "Cooler Master",
+    "category": "case",
+    "price": 4099000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-200301725.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/thung-may-case-cm-mastercase-h500p-tg-mesh-white-argb--s200301725\nBảo hành: 12 tháng\nMàu sắc: Trắng\nLoại case: Mid Tower\nKích thước: 54.2 x 54.4 x 24.2 cm\nKích thước radiator tối đa: 360 mm\nSố lượng quạt tặng kèm: 1 x 140 mm, 2 x 200mm ARGB\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "ATX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 190,
+      "radiator_sizes_mm": [
+        "360"
+      ]
+    },
+    "old": 4790000
+  },
+  {
+    "id": "pv-case-200301726",
+    "sku": "PV-200301726",
+    "name": "Case máy tính Cooler Master CM MasterBox MB500 Đen",
+    "brand": "Cooler Master",
+    "category": "case",
+    "price": 1890000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-200301726.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/thung-may-case-cm-masterbox-mb500-argb--s200301726\nBảo hành: 12 tháng\nMàu sắc: Đen\nLoại case: Mid Tower\nKích thước: 47.5 x 49.4 x 21.1 cm\nKích thước radiator tối đa: 360 mm\nSố lượng quạt tặng kèm: 1 x 120 mm RGB, 2 x 120 mm RGB\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Mini ITX",
+        "Micro ATX",
+        "ATX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 163,
+      "radiator_sizes_mm": [
+        "360"
+      ]
+    },
+    "old": 2190000
+  },
+  {
+    "id": "pv-case-190800352",
+    "sku": "PV-190800352",
+    "name": "Case máy tính Golden Field N17 Plus Đen",
+    "brand": "Golden Field",
+    "category": "case",
+    "price": 709000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-190800352.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/thung-may-case-golden-field-n17-plus-3-fans-golden-field-led-rainbow--s190800352\nBảo hành: 12 tháng\nMàu sắc: Đen\nLoại case: Mid Tower\nKích thước: 348 x 192 x 438 mm\nKích thước radiator tối đa: 240 mm\nSố lượng quạt tặng kèm: 3 x 120mm LED\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Micro ATX",
+        "ATX",
+        "Mini ITX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 158,
+      "radiator_sizes_mm": [
+        "240"
+      ]
+    },
+    "old": 850000
+  },
+  {
+    "id": "pv-case-190900045",
+    "sku": "PV-190900045",
+    "name": "Case máy tính Asus ROG Strix Helios GX601 Đen",
+    "brand": "Asus",
+    "category": "case",
+    "price": 6490000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-190900045.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/thung-may-case-asus-rog-strix-helios-gx601--s190900045\nBảo hành: 24 tháng\nMàu sắc: Đen\nLoại case: Mid Tower\nKích thước: 56.5 x 25 x 59.1 cm\nKích thước radiator tối đa: 420 mm\nSố lượng quạt tặng kèm: 4 x 140 mm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Mini ITX",
+        "Micro ATX",
+        "ATX",
+        "E-ATX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 190,
+      "radiator_sizes_mm": [
+        "420"
+      ]
+    },
+    "old": 13990000
+  },
+  {
+    "id": "pv-case-190900197",
+    "sku": "PV-190900197",
+    "name": "Case máy tính Gigabyte C200G Đen",
+    "brand": "Gigabyte",
+    "category": "case",
+    "price": 1200000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-190900197.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/thung-may-case-gigabyte-c200g--s190900197\nBảo hành: 24 tháng\nMàu sắc: Đen\nLoại case: Mid Tower\nKích thước: 480 x 210 x 435 mm\nKích thước radiator tối đa: 280 mm\nSố lượng quạt tặng kèm: 1 x 120 mm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Mini ITX",
+        "Micro ATX",
+        "ATX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 165,
+      "radiator_sizes_mm": [
+        "280"
+      ]
+    }
+  },
+  {
+    "id": "pv-case-19070012",
+    "sku": "PV-19070012",
+    "name": "Case máy tính Cooler Master NR600",
+    "brand": "Cooler Master",
+    "category": "case",
+    "price": 1790000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-19070012.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/thung-may-case-cm-masterbox-nr600--s19070012\nBảo hành: 0 tháng\nMàu sắc: Đen\nLoại case: Mid Tower\nKích thước: 47.8 x 20.9 x 47.3 cm\nKích thước radiator tối đa: 360 mm\nSố lượng quạt tặng kèm: 2 x 120 mm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Mini ITX",
+        "Micro ATX",
+        "ATX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 166,
+      "radiator_sizes_mm": [
+        "360"
+      ]
+    }
+  },
+  {
+    "id": "pv-case-19070013",
+    "sku": "PV-19070013",
+    "name": "Case máy tính Cooler Master MasterCase H500",
+    "brand": "Cooler Master",
+    "category": "case",
+    "price": 2790000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-19070013.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/thung-may-case-cm-mastercase-h500--s19070013\nBảo hành: 0 tháng\nMàu sắc: Đen\nLoại case: Mid Tower\nKích thước: 450 x 220 x 445 mm\nKích thước radiator tối đa: 360 mm\nSố lượng quạt tặng kèm: 1 x 120 mm, 2 x 200 mm LED\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Mini ITX",
+        "Micro ATX",
+        "ATX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 167,
+      "radiator_sizes_mm": [
+        "360"
+      ]
+    }
+  },
+  {
+    "id": "pv-case-19070009",
+    "sku": "PV-19070009",
+    "name": "Case máy tính Cooler Master Masterbox MB520 Red Trim",
+    "brand": "Cooler Master",
+    "category": "case",
+    "price": 1699000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-19070009.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/thung-may-case-cm-masterbox-mb520-red-trim--s19070009\nBảo hành: 0 tháng\nMàu sắc: Đen\nLoại case: Mid Tower\nKích thước: 496 x 217 x 468 mm\nKích thước radiator tối đa: 360 mm\nSố lượng quạt tặng kèm: 1 x 120 mm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Mini ITX",
+        "Micro ATX",
+        "ATX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 165,
+      "radiator_sizes_mm": [
+        "360"
+      ]
+    },
+    "old": 1890000
+  },
+  {
+    "id": "pv-case-19030035",
+    "sku": "PV-19030035",
+    "name": "Case máy tính Gigabyte AORUS C300 GLASS",
+    "brand": "Gigabyte",
+    "category": "case",
+    "price": 2190000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-19030035.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/thung-may-case-gigabyte-aorus-ac300g-glass--s19030035\nPart-number: GB-AC300G\nBảo hành: 12 tháng\nMàu sắc: Đen\nLoại case: Mid Tower\nKích thước: 469 x 211x 458 mm\nKích thước radiator tối đa: 360 mm\nSố lượng quạt tặng kèm: 2 x 120 mm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Mini ITX",
+        "Micro ATX",
+        "ATX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 170,
+      "radiator_sizes_mm": [
+        "360"
+      ]
+    },
+    "old": 2790000
+  },
+  {
+    "id": "pv-case-1807625",
+    "sku": "PV-1807625",
+    "name": "Case máy tính Golden Field N55B Gaming 21+",
+    "brand": "Golden Field",
+    "category": "case",
+    "price": 699000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-1807625.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/thung-may-case-golden-field-n55b-gaming-21-3-fans-led-rainbow--s1807625\nBảo hành: 0 tháng\nMàu sắc: Đen\nLoại case: Mid Tower\nKích thước: 384 x 192 x 430mm\nSố lượng quạt tặng kèm: 3 x 120mm LED\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Micro ATX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": null
+    },
+    "old": 790000
+  },
+  {
+    "id": "pv-cpu-231204442",
+    "sku": "PV-231204442",
+    "name": "CPU Intel Core i5-14500 (14 nhân 20 luồng - Boost to 5.0 GHz - 24MB - 1700)",
+    "brand": "Intel",
+    "category": "cpu",
+    "price": 7050000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-cpu-231204442.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/cpu-intel-core-i5-14500-3-5-ghz-5-3-ghz-turbo-boost--s231204442\nBảo hành: 36 tháng\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "socket": "LGA1700",
+      "cores": 14,
+      "threads": 20,
+      "base_ghz": 2.7,
+      "boost_ghz": 5.0,
+      "tdp_w": 65,
+      "has_igpu": true,
+      "stock_cooler": null
+    },
+    "old": 9990000
+  },
+  {
+    "id": "pv-cpu-231204439",
+    "sku": "PV-231204439",
+    "name": "CPU Intel Core i3-14100F (4 nhân 8 luồng -Boost to 4.7 GHz - 12MB - 1700)",
+    "brand": "Intel",
+    "category": "cpu",
+    "price": 3090000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-cpu-231204439.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/cpu-intel-core-i3-14100f--s231204439\nBảo hành: 36 tháng\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "socket": "LGA1700",
+      "cores": 4,
+      "threads": 8,
+      "base_ghz": 3.5,
+      "boost_ghz": 4.7,
+      "tdp_w": 58,
+      "has_igpu": false,
+      "stock_cooler": null
+    },
+    "old": 3600000
+  },
+  {
+    "id": "pv-cpu-231103712",
+    "sku": "PV-231103712",
+    "name": "CPU AMD Ryzen Threadripper 7965WX (24 nhân 48 luồng - Boost to 5.3 GHz - 152MB - sTR5)",
+    "brand": "AMD",
+    "category": "cpu",
+    "price": 79990000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-cpu-231103712.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/cpu-amd-ryzen-threadripper-pro-7965wx-4-2ghz-boost-to-5-3ghz--s231103712\nBảo hành: 36 tháng\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "socket": "STR5",
+      "cores": 24,
+      "threads": 48,
+      "base_ghz": 4.2,
+      "boost_ghz": 5.3,
+      "tdp_w": 350,
+      "has_igpu": false,
+      "stock_cooler": false
+    },
+    "old": 85990000
+  },
+  {
+    "id": "pv-cpu-231103713",
+    "sku": "PV-231103713",
+    "name": "CPU AMD Ryzen Threadripper 7975WX (32 nhân 64 luồng - Boost to 5.3 GHz - 160MB - sTR5)",
+    "brand": "AMD",
+    "category": "cpu",
+    "price": 119000000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-cpu-231103713.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/cpu-amd-ryzen-threadripper-pro-7975wx-4-0ghz-boost-to-5-3ghz--s231103713\nBảo hành: 36 tháng\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "socket": "STR5",
+      "cores": 32,
+      "threads": 64,
+      "base_ghz": 4.0,
+      "boost_ghz": 5.3,
+      "tdp_w": 350,
+      "has_igpu": false,
+      "stock_cooler": false
+    },
+    "old": 129000000
+  },
+  {
+    "id": "pv-cpu-220802537",
+    "sku": "PV-220802537",
+    "name": "CPU AMD RYZEN™ Threadripper pro 5975WX (32 Core/64 Threads - 3.6 GHz Boost to 4.5 GHz - 128MB Cache - sWRX8)",
+    "brand": "AMD",
+    "category": "cpu",
+    "price": 97990000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-cpu-220802537.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/cpu-amd-ryzen-threadripper-pro-5975wx-3-6-ghz-boost-to-4-5-ghz--s220802537\nBảo hành: 36 tháng\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "socket": "SWRX8",
+      "cores": 32,
+      "threads": 64,
+      "base_ghz": 3.6,
+      "boost_ghz": 4.5,
+      "tdp_w": 280,
+      "has_igpu": false,
+      "stock_cooler": false
+    },
+    "old": 99990000
+  },
+  {
+    "id": "pv-cpu-220919567",
+    "sku": "PV-220919567",
+    "name": "CPU AMD Ryzen 9 7950X (16 nhân 32 luồng - Boost to 5.7 GHz - 64MB - AM5)",
+    "brand": "AMD",
+    "category": "cpu",
+    "price": 20990000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-cpu-220919567.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/cpu-amd-ryzen-9-7950x-4-5ghz-boost-to-5-7ghz--s220919567\nBảo hành: 36 tháng\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "socket": "AM5",
+      "cores": 16,
+      "threads": 32,
+      "base_ghz": 4.5,
+      "boost_ghz": 5.7,
+      "tdp_w": 170,
+      "has_igpu": true,
+      "stock_cooler": false
+    },
+    "old": 22990000
+  },
+  {
+    "id": "pv-cpu-220919568",
+    "sku": "PV-220919568",
+    "name": "CPU AMD Ryzen 9 7900X (12 nhân 24 luồng - Boost to 5.6 GHz - 64MB - AM5)",
+    "brand": "AMD",
+    "category": "cpu",
+    "price": 11690000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-cpu-220919568.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/cpu-amd-ryzen-9-7900x-4-7ghz-boost-to-5-6ghz--s220919568\nBảo hành: 36 tháng\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "socket": "AM5",
+      "cores": 12,
+      "threads": 24,
+      "base_ghz": 4.7,
+      "boost_ghz": 5.6,
+      "tdp_w": 170,
+      "has_igpu": true,
+      "stock_cooler": false
+    },
+    "old": 12790000
+  },
+  {
+    "id": "pv-cpu-220919569",
+    "sku": "PV-220919569",
+    "name": "CPU AMD Ryzen 7 7700X (8 nhân 16 luồng - Boost to 5.4 GHz - 32MB - AM5)",
+    "brand": "AMD",
+    "category": "cpu",
+    "price": 9790000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-cpu-220919569.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/cpu-amd-ryzen-7-7700x-4-5ghz-boost-to-5-4ghz--s220919569\nBảo hành: 36 tháng\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "socket": "AM5",
+      "cores": 8,
+      "threads": 16,
+      "base_ghz": 4.5,
+      "boost_ghz": 5.4,
+      "tdp_w": 105,
+      "has_igpu": true,
+      "stock_cooler": false
+    },
+    "old": 9990000
+  },
+  {
+    "id": "pv-cpu-220919570",
+    "sku": "PV-220919570",
+    "name": "CPU AMD Ryzen 5 7600X (6 nhân 12 luồng - Boost to 5.3 GHz - 32MB - AM5)",
+    "brand": "AMD",
+    "category": "cpu",
+    "price": 6649000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-cpu-220919570.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/cpu-amd-ryzen-5-7600x-4-7ghz-boost-to-5-3ghz--s220919570\nBảo hành: 36 tháng\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "socket": "AM5",
+      "cores": 6,
+      "threads": 12,
+      "base_ghz": 4.7,
+      "boost_ghz": 5.3,
+      "tdp_w": 105,
+      "has_igpu": true,
+      "stock_cooler": false
+    },
+    "old": 7190000
+  },
+  {
+    "id": "pv-cpu-220800022",
+    "sku": "PV-220800022",
+    "name": "CPU AMD RYZEN™ 3 4100 BOX (4 Core/8 Threads - 3.8 GHz Boost to 4.0 GHz - 4MB Cache - AM4)",
+    "brand": "AMD",
+    "category": "cpu",
+    "price": 1990000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-cpu-220800022.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/cpu-amd-ryzen-3-4100-box-3-8-ghz-boost-to-4-0-ghz--s220800022\nBảo hành: 36 tháng\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "socket": "AM4",
+      "cores": 4,
+      "threads": 8,
+      "base_ghz": 3.8,
+      "boost_ghz": 4.0,
+      "tdp_w": 65,
+      "has_igpu": false,
+      "stock_cooler": true
+    },
+    "old": 3190000
+  },
+  {
+    "id": "pv-cpu-220800023",
+    "sku": "PV-220800023",
+    "name": "CPU AMD RYZEN™ 5 5600 (6 Core/12 Threads - 3.5 GHz Boost to 4.4 GHz - 32MB Cache - AM4)",
+    "brand": "AMD",
+    "category": "cpu",
+    "price": 3729000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-cpu-220800023.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/cpu-amd-ryzen-5-5600-3-5-ghz-boost-to-4-4-ghz--s220800023\nBảo hành: 36 tháng\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "socket": "AM4",
+      "cores": 6,
+      "threads": 12,
+      "base_ghz": 3.5,
+      "boost_ghz": 4.4,
+      "tdp_w": 65,
+      "has_igpu": false,
+      "stock_cooler": null
+    },
+    "old": 4290000
+  },
+  {
+    "id": "pv-cpu-220801965",
+    "sku": "PV-220801965",
+    "name": "CPU AMD RYZEN™ Threadripper pro 5995WX (64 Core/128 Threads - 2.7 GHz Boost to 4.5 GHz - 256MB Cache - sWRX8)",
+    "brand": "AMD",
+    "category": "cpu",
+    "price": 177909000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-cpu-220801965.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/cpu-amd-ryzen-threadripper-pro-5995wx-2-7-ghz-boost-to-4-5-ghz--s220801965\nBảo hành: 36 tháng\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "socket": "SWRX8",
+      "cores": 64,
+      "threads": 128,
+      "base_ghz": 2.7,
+      "boost_ghz": 4.5,
+      "tdp_w": 280,
+      "has_igpu": false,
+      "stock_cooler": false
+    },
+    "old": 179990000
+  },
+  {
+    "id": "pv-cpu-220801966",
+    "sku": "PV-220801966",
+    "name": "CPU AMD RYZEN™ Threadripper pro 5965WX (24 Core/48 Threads - 3.8 GHz Boost to 4.5 GHz - 128MB Cache - sWRX8)",
+    "brand": "AMD",
+    "category": "cpu",
+    "price": 65259000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-cpu-220801966.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/cpu-amd-ryzen-threadripper-pro-5965wx-3-8-ghz-boost-to-4-5-ghz--s220801966\nBảo hành: 36 tháng\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "socket": "SWRX8",
+      "cores": 24,
+      "threads": 48,
+      "base_ghz": 3.8,
+      "boost_ghz": 4.5,
+      "tdp_w": 280,
+      "has_igpu": false,
+      "stock_cooler": false
+    },
+    "old": 65990000
+  },
+  {
+    "id": "pv-cpu-211208135",
+    "sku": "PV-211208135",
+    "name": "CPU Intel Core i7-12700F (12 nhân 20 luồng - Boost tối đa 4.9 GHz - 25MB - 1700)",
+    "brand": "Intel",
+    "category": "cpu",
+    "price": 8390000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-cpu-211208135.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/cpu-intel-core-i7-12700f-12-nhan-20-luong-boost-toi-da-4-9-ghz-25mb-1700--s211208135\nBảo hành: 36 tháng\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "socket": "LGA1700",
+      "cores": 12,
+      "threads": 20,
+      "base_ghz": 2.1,
+      "boost_ghz": 4.9,
+      "tdp_w": 65,
+      "has_igpu": false,
+      "stock_cooler": null
+    },
+    "old": 11490000
+  },
+  {
+    "id": "pv-cpu-220800019",
+    "sku": "PV-220800019",
+    "name": "CPU AMD RYZEN™ 7 5800X3D (8 Core/16 Threads - 3.4GHz Boost to 4.5GHz - 96MB Cache - AM4)",
+    "brand": "AMD",
+    "category": "cpu",
+    "price": 9559000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-cpu-220800019.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/cpu-amd-ryzen-7-5800x3d-3-4ghz-boost-to-4-5ghz--s220800019\nBảo hành: 36 tháng\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "socket": "AM4",
+      "cores": 8,
+      "threads": 16,
+      "base_ghz": 3.4,
+      "boost_ghz": 4.5,
+      "tdp_w": 105,
+      "has_igpu": false,
+      "stock_cooler": false
+    },
+    "old": 9790000
+  },
+  {
+    "id": "pv-cpu-220800021",
+    "sku": "PV-220800021",
+    "name": "CPU AMD RYZEN™ 5 4500 (6 Core/12 Threads - 3.6 GHz Boost to 4.1 GHz - 8MB Cache - AM4)",
+    "brand": "AMD",
+    "category": "cpu",
+    "price": 2249000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-cpu-220800021.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/cpu-amd-ryzen-5-4500-3-6-ghz-boost-to-4-1-ghz--s220800021\nBảo hành: 36 tháng\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "socket": "AM4",
+      "cores": 6,
+      "threads": 12,
+      "base_ghz": 3.6,
+      "boost_ghz": 4.1,
+      "tdp_w": 65,
+      "has_igpu": false,
+      "stock_cooler": null
+    },
+    "old": 2790000
+  },
+  {
+    "id": "pv-cpu-211012373",
+    "sku": "PV-211012373",
+    "name": "CPU Intel Core i9-12900K (16 nhân 24 luồng - Boost tối đa 5.2 GHz - 30MB - 1700)",
+    "brand": "Intel",
+    "category": "cpu",
+    "price": 13290000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-cpu-211012373.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/cpu-intel-core-i9-12900k-16-nhan-24-luong-boost-toi-da-5-2-ghz-30mb-1700--s211012373\nBảo hành: 36 tháng\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "socket": "LGA1700",
+      "cores": 16,
+      "threads": 24,
+      "base_ghz": 3.2,
+      "boost_ghz": 5.2,
+      "tdp_w": 125,
+      "has_igpu": true,
+      "stock_cooler": false
+    },
+    "old": 18269000
+  },
+  {
+    "id": "pv-cpu-211208126",
+    "sku": "PV-211208126",
+    "name": "CPU Intel Pentium Gold G7400 (3.7 GHz / 2 nhân 4 luồng / 6MB / 1700)",
+    "brand": "Intel",
+    "category": "cpu",
+    "price": 3090000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-cpu-211208126.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/bo-vi-xu-ly-cpu-intel-pentium-g7400-2-cores-4-threads-3-7-ghz-alder-lake-12th-gen-lga-1700--s211208126\nBảo hành: 36 tháng\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "socket": "LGA1700",
+      "cores": 2,
+      "threads": 4,
+      "base_ghz": 3.7,
+      "boost_ghz": 3.7,
+      "tdp_w": 46,
+      "has_igpu": true,
+      "stock_cooler": null
+    },
+    "old": 3290000
+  },
+  {
+    "id": "pv-cpu-211208128",
+    "sku": "PV-211208128",
+    "name": "CPU Intel Core i3 12100 (4 nhân 8 luồng - Boost tối đa 4.3 GHz - 12MB - 1700)",
+    "brand": "Intel",
+    "category": "cpu",
+    "price": 3790000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-cpu-211208128.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/cpu-intel-core-i3-12100-4-nhan-8-luong-boost-toi-da-4-3-ghz-12mb-1700--s211208128\nBảo hành: 36 tháng\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "socket": "LGA1700",
+      "cores": 4,
+      "threads": 8,
+      "base_ghz": 3.3,
+      "boost_ghz": 4.3,
+      "tdp_w": 60,
+      "has_igpu": true,
+      "stock_cooler": null
+    },
+    "old": 5490000
+  },
+  {
+    "id": "pv-cpu-210800165",
+    "sku": "PV-210800165",
+    "name": "CPU AMD RYZEN™ 5 5600G (6 Core/12 Threads - 3.9 GHz Boost to 4.4 GHz - 3MB Cache - AM4)",
+    "brand": "AMD",
+    "category": "cpu",
+    "price": 4290000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-cpu-210800165.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/cpu-amd-ryzen-5-5600g-3-9-ghz-boost-to-4-4-ghz--s210800165\nBảo hành: 36 tháng\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "socket": "AM4",
+      "cores": 6,
+      "threads": 12,
+      "base_ghz": 3.9,
+      "boost_ghz": 4.4,
+      "tdp_w": 65,
+      "has_igpu": true,
+      "stock_cooler": null
+    },
+    "old": 4590000
+  },
+  {
+    "id": "pv-cpu-211007831",
+    "sku": "PV-211007831",
+    "name": "CPU Intel i7-11700F (2.5 GHz - 4.9 GHz / 8 nhân 16 luồng / 16MB / 1200)",
+    "brand": "Intel",
+    "category": "cpu",
+    "price": 6299000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-cpu-211007831.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/bo-vi-xu-ly-cpu-intel-core-i7-11700f-2-50-up-to-4-90ghz-16m-8-cores-16-threads-bx8070811700fsrknr--s211007831\nBảo hành: 36 tháng\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "socket": "LGA1200",
+      "cores": 8,
+      "threads": 16,
+      "base_ghz": 2.5,
+      "boost_ghz": 4.9,
+      "tdp_w": 65,
+      "has_igpu": false,
+      "stock_cooler": null
+    },
+    "old": 9590000
+  },
+  {
+    "id": "pv-cpu-201100013",
+    "sku": "PV-201100013",
+    "name": "CPU AMD RYZEN™ 7 5800X (8 Core/16 Threads - 3.80 GHz Boost to 4.70 GHz - 32MB Cache - AM4)",
+    "brand": "AMD",
+    "category": "cpu",
+    "price": 6300000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-cpu-201100013.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/cpu-amd-ryzen-7-5800x-3-80-ghz-boost-to-4-70-ghz--s201100013\nBảo hành: 36 tháng\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "socket": "AM4",
+      "cores": 8,
+      "threads": 16,
+      "base_ghz": 3.8,
+      "boost_ghz": 4.7,
+      "tdp_w": 105,
+      "has_igpu": false,
+      "stock_cooler": false
+    },
+    "old": 7290000
+  },
+  {
+    "id": "pv-cpu-210300857",
+    "sku": "PV-210300857",
+    "name": "CPU Intel Pentium Gold G6405 (4.10 GHz / 2 nhân 4 luồng / 4MB / 1200)",
+    "brand": "Intel",
+    "category": "cpu",
+    "price": 2590000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-cpu-210300857.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/cpu-intel-pentium-gold-g6405--s210300857\nBảo hành: 36 tháng\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "socket": "LGA1200",
+      "cores": 2,
+      "threads": 4,
+      "base_ghz": 4.1,
+      "boost_ghz": 4.1,
+      "tdp_w": 58,
+      "has_igpu": true,
+      "stock_cooler": null
+    },
+    "old": 2790000
+  },
+  {
+    "id": "pv-cpu-210300864",
+    "sku": "PV-210300864",
+    "name": "CPU Intel i9-11900K (3.5 GHz - 5.3 GHz / 8 nhân 16 luồng / 16MB / 1200)",
+    "brand": "Intel",
+    "category": "cpu",
+    "price": 11599000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-cpu-210300864.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/bo-vi-xu-ly-cpu-intel-core-i9-11900k-8-cores-16-threads-up-to-5-3-ghz-11th-gen-lga-1200--s210300864\nBảo hành: 36 tháng\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "socket": "LGA1200",
+      "cores": 8,
+      "threads": 16,
+      "base_ghz": 3.5,
+      "boost_ghz": 5.3,
+      "tdp_w": 125,
+      "has_igpu": true,
+      "stock_cooler": false
+    },
+    "old": 19000000
+  },
+  {
+    "id": "pv-cpu-200500549",
+    "sku": "PV-200500549",
+    "name": "CPU Intel® Core™ i5-10400 Comet Lake (2.90 GHz up to 4.30 GHz/6 Nhân 12 Luồng/12MB/LGA1200)",
+    "brand": "Intel",
+    "category": "cpu",
+    "price": 4790000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-cpu-200500549.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/cpu-intel-core-i5-10400-comet-lake--s200500549\nBảo hành: 36 tháng\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "socket": "LGA1200",
+      "cores": 6,
+      "threads": 12,
+      "base_ghz": 2.9,
+      "boost_ghz": 4.3,
+      "tdp_w": 65,
+      "has_igpu": true,
+      "stock_cooler": null
+    },
+    "old": 4949000
+  },
+  {
+    "id": "pv-cpu-201100012",
+    "sku": "PV-201100012",
+    "name": "CPU AMD RYZEN™ 9 5900X (12 Core/24 Threads - 3.70 GHz Boost to 4.80 GHz - 64MB Cache - AM4)",
+    "brand": "AMD",
+    "category": "cpu",
+    "price": 8600000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-cpu-201100012.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/cpu-amd-ryzen-9-5900x-3-70-ghz-boost-to-4-80-ghz--s201100012\nBảo hành: 36 tháng\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "socket": "AM4",
+      "cores": 12,
+      "threads": 24,
+      "base_ghz": 3.7,
+      "boost_ghz": 4.8,
+      "tdp_w": 105,
+      "has_igpu": false,
+      "stock_cooler": false
+    },
+    "old": 10490000
+  },
+  {
+    "id": "pv-ram-220706827",
+    "sku": "PV-220706827",
+    "name": "RAM PC Apacer NOX RGB AURA 2 16GB (1 x 16GB) DDR4 3200MHz",
+    "brand": "Apacer",
+    "category": "ram",
+    "price": 2440000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-ram-220706827.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/ram-desktop-apacer-ddr4-16g-3200-oc-nox-rgb-white-aura-2-ah4u16g32c28ynwaa-1--s220706827\nPhong Vũ không niêm yết giá hiện tại. Giá tham khảo trung bình 17/12/2026:\n1890000 VND — https://www.vietitpro.vn/san-pham/bo-nho-ram-desktop-apacer-ddr4-16g-3200-oc-nox-rgb-white-aura-2-ah4u16g32c28ynwaa-1\n2990000 VND — https://tawin.vn/san-pham/ram-apacer-ddr4-16g-3200-oc-nox-rgb-white/\nPart-number: AH4U16G32C28YNWAA-1\nBảo hành: 36 tháng\nMàu sắc: Trắng\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "ram_type": "DDR4",
+      "modules": 1,
+      "capacity_gb": 16,
+      "speed_mhz": 3200,
+      "ram_form_factor": "DIMM",
+      "cas_latency": 38
+    }
+  },
+  {
+    "id": "pv-ram-211109619",
+    "sku": "PV-211109619",
+    "name": "RAM PC Kingston FURY Beast 16GB (1 x 16GB) DDR5 4800MHz",
+    "brand": "Kingston",
+    "category": "ram",
+    "price": 1674000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-ram-211109619.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/ram-pc-kingston-fury-beast-16gb-ddr5-4800mhz-kf548c38bb-16--s211109619\nPhong Vũ không niêm yết giá hiện tại. Giá tham khảo trung bình 17/12/2026:\n1549000 VND — https://phongvu.vn/ram-pc-kingston-fury-beast-16gb-ddr5-4800mhz-kf548c38bb-16--s211109619\n1799000 VND — https://dgc.com.vn/ram-desktop-kingston-fury-beast-kf548c38bb-16-16gb-1x16gb-ddr5-4800mhz/\nPart-number: KF548C38BB-16\nBảo hành: 36 tháng\nMàu sắc: Đen\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "ram_type": "DDR5",
+      "modules": 1,
+      "capacity_gb": 16,
+      "speed_mhz": 4800,
+      "ram_form_factor": "DIMM"
+    }
+  },
+  {
+    "id": "pv-ram-211006321",
+    "sku": "PV-211006321",
+    "name": "RAM PC Corsair Vengeance RGB RS 16GB (1 x 16GB) DDR4 3200MHz",
+    "brand": "Corsair",
+    "category": "ram",
+    "price": 3690000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-ram-211006321.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/ram-pc-corsair-vengeance-rgb-rs-16gb-black-ddr4-3200mhz-cmg16gx4m1e3200c16--s211006321\nPhong Vũ không niêm yết giá hiện tại. Giá tham khảo trung bình 17/12/2026:\n3790000 VND — https://www.ankhang.vn/ram-corsair-vengeance-rgb-rs-16gb-ddr4-3200mhz-cmg16gx4m1e3200c16.html\n3590000 VND — https://hanoinew.vn/ram-corsair-vengeance-rgb-rs-16gb-1x16gb-ddr4-3200mhz\nPart-number: CMG16GX4M1E3200C16\nBảo hành: 36 tháng\nMàu sắc: Đen\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "ram_type": "DDR4",
+      "modules": 1,
+      "capacity_gb": 16,
+      "speed_mhz": 3200,
+      "ram_form_factor": "DIMM",
+      "cas_latency": 16
+    }
+  },
+  {
+    "id": "pv-case-220609467",
+    "sku": "PV-220609467",
+    "name": "Case máy tính Cooler Master MasterBox MB600L V2 Đen",
+    "brand": "Cooler Master",
+    "category": "case",
+    "price": 1185000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-220609467.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/case-cm-masterbox-mb600l-v2-w-o-odd-tg--s220609467\nPhong Vũ không niêm yết giá hiện tại. Giá tham khảo trung bình 17/12/2026:\n1320000 VND — https://www.anhphuong.com.vn/case-coolermaster-masterbox-mb600l-v2.html\n1050000 VND — https://songphuong.vn/product/case-cooler-master-masterbox-mb600l-v2/\nPart-number: MB600L2-KGNN-S00\nBảo hành: 12 tháng\nMàu sắc: Đen\nLoại case: Mid Tower\nKích thước: 40.55 x 20.4 x 45.53 cm\nKích thước radiator tối đa: 280 mm\nSố lượng quạt tặng kèm: 1 x 120 mm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Mini ITX",
+        "Micro ATX",
+        "ATX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 161,
+      "radiator_sizes_mm": [
+        "280"
+      ]
+    }
+  },
+  {
+    "id": "pv-case-201100369",
+    "sku": "PV-201100369",
+    "name": "Case máy tính Xigmatek XA-20 Đen",
+    "brand": "Xigmatek",
+    "category": "case",
+    "price": 339500,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-201100369.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/thung-may-case-xigmatek-xa-20-atx-en46072--s201100369\nPhong Vũ không niêm yết giá hiện tại. Giá tham khảo trung bình 17/12/2026:\n330000 VND — https://fuller.com.vn/vo-case-xigmatek-xa-20-z\n349000 VND — https://hacom.vn/vo-case-xigmatek-xa-20-csxm0211\nBảo hành: 12 tháng\nMàu sắc: Đen\nLoại case: Mid Tower\nKích thước: 37 x 18.8 x 41.3 cm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Mini ITX",
+        "Micro ATX",
+        "ATX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 155
+    }
+  },
+  {
+    "id": "pv-case-1404064",
+    "sku": "PV-1404064",
+    "name": "Case máy tính Sama S5 Đen",
+    "brand": "Sama",
+    "category": "case",
+    "price": 452500,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-1404064.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/case-sama-s5--s1404064\nPhong Vũ không niêm yết giá hiện tại. Giá tham khảo trung bình 17/12/2026:\n435000 VND — https://www.vitinhchicuong.vn/san-pham/chi-tiet/2157/case-sama-s5\n470000 VND — https://alphaco.com.vn/case-sama/CASE-SAMA-S5.html\nBảo hành: 0 tháng\nMàu sắc: Đen\nLoại case: Mid Tower\nKích thước: 41 x 17.5 x 41 cm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Micro ATX",
+        "ATX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": null
+    }
+  },
+  {
+    "id": "pv-cpu-231102997",
+    "sku": "PV-231102997",
+    "name": "CPU AMD RYZEN™ 3 4300G (4 Core/8 Threads - 3.8GHz Boost to 4.0GHz - 4MB Cache - AM4)",
+    "brand": "AMD",
+    "category": "cpu",
+    "price": 2450000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-cpu-231102997.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/cpu-amd-ryzen-3-4300g-3-8ghz-boost-to-4-0ghz--s231102997\nPhong Vũ không niêm yết giá hiện tại. Giá tham khảo trung bình 17/12/2026:\n2390000 VND — https://cellphones.com.vn/cpu-amd-ryzen-3-4300g.html\n2510000 VND — https://kccshop.vn/cpu-amd-ryzen-3-4300g/\nBảo hành: 36 tháng\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "socket": "AM4",
+      "cores": 4,
+      "threads": 8,
+      "base_ghz": 3.8,
+      "boost_ghz": 4.0,
+      "tdp_w": 65,
+      "has_igpu": true,
+      "stock_cooler": null
+    }
+  },
+  {
+    "id": "pv-cpu-261101676",
+    "sku": "PV-261101676",
+    "name": "CPU AMD Ryzen 5 5600GT MPK (3.6 GHz - 4.6 GHz / 6 nhân 12 luồng / 16MB / AM4)",
+    "brand": "AMD",
+    "category": "cpu",
+    "price": 4090000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-cpu-261101676.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/bo-vi-xu-ly-cpu-amd-ryzen-5-5600gt-mpk-6-core-12-thread-3-6ghz-base-clock-up-to-4-6ghz-boost-clock-16mb-cache-am4-kem-tan-nhiet--s261101676\nBảo hành: 36 tháng\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "socket": "AM4",
+      "cores": 6,
+      "threads": 12,
+      "base_ghz": 3.6,
+      "boost_ghz": 4.6,
+      "tdp_w": 65,
+      "has_igpu": true,
+      "stock_cooler": null
+    },
+    "old": 4590000
+  },
+  {
+    "id": "pv-cpu-261100129",
+    "sku": "PV-261100129",
+    "name": "CPU Intel i5-14400F Tray (2.5 GHz - 4.7 GHz / 10 nhân 16 luồng / 20MB / 1700)",
+    "brand": "Intel",
+    "category": "cpu",
+    "price": 4190000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-cpu-261100129.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/bo-vi-xu-ly-cpu-intel-core-i5-14400f-tray--s261100129\nBảo hành: 36 tháng\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "socket": "LGA1700",
+      "cores": 10,
+      "threads": 16,
+      "base_ghz": 2.5,
+      "boost_ghz": 4.7,
+      "tdp_w": 65,
+      "has_igpu": false,
+      "stock_cooler": false
+    },
+    "old": 4990000
+  },
+  {
+    "id": "pv-case-261001974",
+    "sku": "PV-261001974",
+    "name": "Case máy tính Corsair 3200D RS ARGB Smoke Đen",
+    "brand": "Corsair",
+    "category": "case",
+    "price": 2290000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-261001974.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/vo-may-tinh-corsair-3200d-rs-argb-smoke-cc-9011346-ww--s261001974\nPart-number: CC-9011346-WW\nBảo hành: 24 tháng\nMàu sắc: Đen\nLoại case: Mid Tower\nKích thước: 458 x 219 x 495 mm\nKích thước radiator tối đa: 360 mm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Mini ITX",
+        "Micro ATX",
+        "ATX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 165,
+      "radiator_sizes_mm": [
+        "360"
+      ]
+    }
+  },
+  {
+    "id": "pv-case-261001942",
+    "sku": "PV-261001942",
+    "name": "Case máy tính Corsair 3200D RS Đen",
+    "brand": "Corsair",
+    "category": "case",
+    "price": 2090000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-261001942.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/vo-may-tinh-corsair-3200d-rs-black-cc-9011334-ww--s261001942\nPart-number: CC-9011335-WW\nBảo hành: 24 tháng\nMàu sắc: Đen\nLoại case: Mid Tower\nKích thước: 458 x 219 x 495 mm\nKích thước radiator tối đa: 360 mm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Mini ITX",
+        "Micro ATX",
+        "ATX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 165,
+      "radiator_sizes_mm": [
+        "360"
+      ]
+    }
+  },
+  {
+    "id": "pv-case-261001949",
+    "sku": "PV-261001949",
+    "name": "Case máy tính Corsair 3200D RS Trắng",
+    "brand": "Corsair",
+    "category": "case",
+    "price": 2090000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-261001949.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/vo-may-tinh-corsair-3200d-rs-white-cc-9011335-ww--s261001949\nPart-number: CC-9011335-WW\nBảo hành: 24 tháng\nMàu sắc: Trắng\nLoại case: Mid Tower\nKích thước: 458 x 219 x 495 mm\nKích thước radiator tối đa: 360 mm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Mini ITX",
+        "Micro ATX",
+        "ATX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 165,
+      "radiator_sizes_mm": [
+        "360"
+      ]
+    }
+  },
+  {
+    "id": "pv-case-261001955",
+    "sku": "PV-261001955",
+    "name": "Case máy tính Corsair 3200D RS Smoke Đen",
+    "brand": "Corsair",
+    "category": "case",
+    "price": 2090000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-261001955.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/vo-may-tinh-corsair-3200d-rs-smoke-cc-9011336-ww--s261001955\nPart-number: CC-9011336-WW\nBảo hành: 24 tháng\nMàu sắc: Đen\nLoại case: Mid Tower\nKích thước: 458 x 219 x 495 mm\nKích thước radiator tối đa: 360 mm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Mini ITX",
+        "Micro ATX",
+        "ATX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 165,
+      "radiator_sizes_mm": [
+        "360"
+      ]
+    }
+  },
+  {
+    "id": "pv-case-261001961",
+    "sku": "PV-261001961",
+    "name": "Case máy tính Corsair 3200D RS ARGB Đen",
+    "brand": "Corsair",
+    "category": "case",
+    "price": 2290000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-261001961.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/vo-may-tinh-corsair-3200d-rs-argb-black-cc-9011344-ww--s261001961\nPart-number: CC-9011345-WW\nBảo hành: 24 tháng\nMàu sắc: Đen\nLoại case: Mid Tower\nKích thước: 458 x 219 x 495 mm\nKích thước radiator tối đa: 360 mm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Mini ITX",
+        "Micro ATX",
+        "ATX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 165,
+      "radiator_sizes_mm": [
+        "360"
+      ]
+    }
+  },
+  {
+    "id": "pv-case-261001968",
+    "sku": "PV-261001968",
+    "name": "Case máy tính Corsair 3200D RS ARGB Trắng",
+    "brand": "Corsair",
+    "category": "case",
+    "price": 2290000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-261001968.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/vo-may-tinh-corsair-3200d-rs-argb-white-cc-9011345-ww--s261001968\nPart-number: CC-9011345-WW\nBảo hành: 24 tháng\nMàu sắc: Trắng\nLoại case: Mid Tower\nKích thước: 458 x 219 x 495 mm\nKích thước radiator tối đa: 360 mm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Mini ITX",
+        "Micro ATX",
+        "ATX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 165,
+      "radiator_sizes_mm": [
+        "360"
+      ]
+    }
+  },
+  {
+    "id": "pv-case-261001928",
+    "sku": "PV-261001928",
+    "name": "Case máy tính Corsair 3500X LX-R RGB iCUE LINK Tempered Glass Mid-Tower Đen",
+    "brand": "Corsair",
+    "category": "case",
+    "price": 4790000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-261001928.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/vo-may-tinh-corsair-3500x-lx-r-rgb-icue-link-tempered-glass-mid-tower-black-cc-9011324-ww--s261001928\nPart-number: CC-9011324-WW\nBảo hành: 24 tháng\nMàu sắc: Đen\nLoại case: Mid Tower\nKích thước: 460 x 240 x 506 mm\nKích thước radiator tối đa: 360 mm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Mini ITX",
+        "Micro ATX",
+        "ATX",
+        "E-ATX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 170,
+      "radiator_sizes_mm": [
+        "360"
+      ]
+    }
+  },
+  {
+    "id": "pv-case-261001935",
+    "sku": "PV-261001935",
+    "name": "Case máy tính Corsair 3500X LX-R RGB iCUE LINK Tempered Glass Mid-Tower, Trắng",
+    "brand": "Corsair",
+    "category": "case",
+    "price": 4790000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-261001935.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/vo-may-tinh-corsair-3500x-lx-r-rgb-icue-link-tempered-glass-mid-tower-white-cc-9011325-ww--s261001935\nPart-number: CC-9011325-WW\nBảo hành: 24 tháng\nMàu sắc: Trắng\nLoại case: Mid Tower\nKích thước: 460 x 240 x 506 mm\nKích thước radiator tối đa: 360 mm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Mini ITX",
+        "Micro ATX",
+        "ATX",
+        "E-ATX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 170,
+      "radiator_sizes_mm": [
+        "360"
+      ]
+    }
+  },
+  {
+    "id": "pv-case-261001914",
+    "sku": "PV-261001914",
+    "name": "Case máy tính Corsair 3500X RS-R ARGB Tempered Glass Đen",
+    "brand": "Corsair",
+    "category": "case",
+    "price": 2990000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-261001914.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/vo-may-tinh-corsair-3500x-rs-r-argb-tempered-glass-mid-tower-black-cc-9011322-ww--s261001914\nPart-number: CC-9011323-WW\nBảo hành: 24 tháng\nMàu sắc: Đen\nLoại case: Mid Tower\nKích thước: 460 x 240 x 506 mm\nKích thước radiator tối đa: 360 mm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Mini ITX",
+        "Micro ATX",
+        "ATX",
+        "E-ATX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 170,
+      "radiator_sizes_mm": [
+        "360"
+      ]
+    }
+  },
+  {
+    "id": "pv-case-261001921",
+    "sku": "PV-261001921",
+    "name": "Case máy tính Corsair 3500X RS-R ARGB Tempered Glass Trắng",
+    "brand": "Corsair",
+    "category": "case",
+    "price": 2990000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-261001921.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/vo-may-tinh-corsair-3500x-rs-r-argb-tempered-glass-mid-tower-white-cc-9011323-ww--s261001921\nPart-number: CC-9011323-WW\nBảo hành: 24 tháng\nMàu sắc: Trắng\nLoại case: Mid Tower\nKích thước: 460 x 240 x 506 mm\nKích thước radiator tối đa: 360 mm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Mini ITX",
+        "Micro ATX",
+        "ATX",
+        "E-ATX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 170,
+      "radiator_sizes_mm": [
+        "360"
+      ]
+    }
+  },
+  {
+    "id": "pv-cpu-231204446",
+    "sku": "PV-231204446",
+    "name": "CPU Intel Core i9-14900F (24 nhân 32 luồng - Boost to 5.8 GHz - 36MB - 1700)",
+    "brand": "Intel",
+    "category": "cpu",
+    "price": 16490000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-cpu-231204446.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/cpu-intel-core-i9-14900f--s231204446\nBảo hành: 36 tháng\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "socket": "LGA1700",
+      "cores": 24,
+      "threads": 32,
+      "base_ghz": 2.0,
+      "boost_ghz": 5.8,
+      "tdp_w": 65,
+      "has_igpu": false,
+      "stock_cooler": null
+    },
+    "old": 17000000
+  },
+  {
+    "id": "pv-ram-260803531",
+    "sku": "PV-260803531",
+    "name": "RAM PC G.skill Ripjaws M5 Neo RGB 32GB (2 x 16GB) DDR5 6000MHz",
+    "brand": "G.skill",
+    "category": "ram",
+    "price": 18990000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-ram-260803531.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/bo-nho-trong-ram-g-skill-f5-6000j3636f16gx2-rm5nrk--s260803531\nPart-number: F5-6000J3636F16GX2-RM5NRK\nBảo hành: 36 tháng\nMàu sắc: Đen\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "ram_type": "DDR5",
+      "modules": 2,
+      "capacity_gb": 32,
+      "speed_mhz": 6000,
+      "ram_form_factor": "DIMM",
+      "cas_latency": 36
+    }
+  },
+  {
+    "id": "pv-ram-260803542",
+    "sku": "PV-260803542",
+    "name": "RAM PC G.skill Ripjaws M5 RGB 32GB (2 x 16GB) DDR5 6000MHz",
+    "brand": "G.skill",
+    "category": "ram",
+    "price": 18990000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-ram-260803542.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/bo-nho-trong-ram-g-skill-f5-6000j3636f16gx2-rm5rk--s260803542\nPart-number: F5-6000J3636F16GX2-RM5RK\nBảo hành: 36 tháng\nMàu sắc: Đen\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "ram_type": "DDR5",
+      "modules": 2,
+      "capacity_gb": 32,
+      "speed_mhz": 6000,
+      "ram_form_factor": "DIMM",
+      "cas_latency": 36
+    }
+  },
+  {
+    "id": "pv-ram-260803601",
+    "sku": "PV-260803601",
+    "name": "RAM PC G.skill Trident Z5 RGB 32GB (2 x 16GB) DDR5 6000MHz",
+    "brand": "G.skill",
+    "category": "ram",
+    "price": 18990000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-ram-260803601.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/bo-nho-trong-ram-g-skill-f5-6000j3636f16gx2-tz5rk--s260803601\nPart-number: F5-6000J3636F16GX2-TZ5RK\nBảo hành: 36 tháng\nMàu sắc: Đen\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "ram_type": "DDR5",
+      "modules": 2,
+      "capacity_gb": 32,
+      "speed_mhz": 6000,
+      "ram_form_factor": "DIMM",
+      "cas_latency": 36
+    }
+  },
+  {
+    "id": "pv-ram-260803518",
+    "sku": "PV-260803518",
+    "name": "RAM PC G.skill Trident Z5 Neo RGB 16GB (2 x 16GB) DDR5 6000MHz",
+    "brand": "G.skill",
+    "category": "ram",
+    "price": 18990000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-ram-260803518.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/bo-nho-trong-ram-g-skill-trident-z5-neo-rgb-2x16gb-6000mhz-ddr5-f5-6000j3636f16gx2-tz5nr--s260803518\nPart-number: F5-6000J3636F16GX2-TZ5NR\nBảo hành: 36 tháng\nMàu sắc: Đen\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "ram_type": "DDR5",
+      "modules": 2,
+      "capacity_gb": 32,
+      "speed_mhz": 6000,
+      "ram_form_factor": "DIMM",
+      "cas_latency": 36
+    }
+  },
+  {
+    "id": "pv-ram-260803525",
+    "sku": "PV-260803525",
+    "name": "RAM PC G.skill Ripjaws M5 Neo RGB 64GB (2 x 32GB) DDR5 6000MHz",
+    "brand": "G.skill",
+    "category": "ram",
+    "price": 32990000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-ram-260803525.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/bo-nho-trong-ram-g-skill-ripjaws-m5-neo-rgb-2x32gb-6000mhz-ddr5-f5-6000j3636f32gx2-rm5nrk--s260803525\nPart-number: F5-6000J3636F32GX2-RM5NRK\nBảo hành: 36 tháng\nMàu sắc: Đen\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "ram_type": "DDR5",
+      "modules": 2,
+      "capacity_gb": 64,
+      "speed_mhz": 6000,
+      "ram_form_factor": "DIMM",
+      "cas_latency": 36
+    }
+  },
+  {
+    "id": "pv-case-260501478",
+    "sku": "PV-260501478",
+    "name": "Case máy tính Xigmatek Xigmatek Moon ML DGT Arctic Trắng",
+    "brand": "Xigmatek",
+    "category": "case",
+    "price": 1090000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-260501478.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/vo-may-tinh-case-xigmatek-moon-ml-dgt-arctic-trang-en49705--s260501478\nPart-number: EN49705\nBảo hành: 12 tháng\nMàu sắc: Trắng\nLoại case: Mini Tower\nKích thước: 495 x 225 x 445mm\nKích thước radiator tối đa: Trên 360mm / Sau 120mm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Micro ATX",
+        "Mini ITX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 175,
+      "radiator_sizes_mm": [
+        "360",
+        "120"
+      ]
+    }
+  },
+  {
+    "id": "pv-case-260302638",
+    "sku": "PV-260302638",
+    "name": "Case máy tính Xigmatek Cloud M DGT Arctic Trắng",
+    "brand": "Xigmatek",
+    "category": "case",
+    "price": 890000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-260302638.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/thung-may-case-xigmatek-cloud-m-dgt-arctic-trang-en49866--s260302638\nPart-number: EN49866\nBảo hành: 12 tháng\nMàu sắc: Trắng\nLoại case: Micro Tower\nKích thước: 420 x 285 x 382mm\nKích thước radiator tối đa: 360 mm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Micro ATX",
+        "Mini ITX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 175,
+      "radiator_sizes_mm": [
+        "360"
+      ]
+    }
+  },
+  {
+    "id": "pv-case-260501463",
+    "sku": "PV-260501463",
+    "name": "Case máy tính Xigmatek Xigmatek Heaven Arctic Trắng",
+    "brand": "Xigmatek",
+    "category": "case",
+    "price": 2190000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-260501463.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/vo-may-tinh-case-xigmatek-heaven-arctic-trang-en49880--s260501463\nPart-number: EN49880\nBảo hành: 12 tháng\nMàu sắc: Trắng\nLoại case: Full Tower\nKích thước: 445 x 285 x 486mm\nKích thước radiator tối đa: Hông 360mm / sau 120mm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "E-ATX",
+        "ATX",
+        "Micro ATX",
+        "Mini ITX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 165,
+      "radiator_sizes_mm": [
+        "360",
+        "120"
+      ]
+    }
+  },
+  {
+    "id": "pv-case-231103625",
+    "sku": "PV-231103625",
+    "name": "Case máy tính Xigmatek Sky 3F Đen",
+    "brand": "Xigmatek",
+    "category": "case",
+    "price": 650000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-231103625.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/vo-may-tinh-case-xigmatek-sky-3f-den-en42157--s231103625\nPart-number: EN42157\nBảo hành: 12 tháng\nMàu sắc: Đen\nLoại case: Mid Tower\nKích thước: 35.8 x 19.5 x 44.8 cm\nKích thước radiator tối đa: Trước 240mm / Sau 120mm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "ATX",
+        "Micro ATX",
+        "Mini ITX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 160,
+      "radiator_sizes_mm": [
+        "240",
+        "120"
+      ]
+    }
+  },
+  {
+    "id": "pv-case-231103626",
+    "sku": "PV-231103626",
+    "name": "Case máy tính Xigmatek Endorphin Air Đen",
+    "brand": "Xigmatek",
+    "category": "case",
+    "price": 1090000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-231103626.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/vo-may-tinh-case-xigmatek-endorphin-air-den-en41785--s231103626\nPart-number: EN41785\nBảo hành: 12 tháng\nMàu sắc: Đen\nLoại case: Mid Tower\nKích thước: 43.5 x 21.8 x 45.6 cm\nKích thước radiator tối đa: Trước 360mm / Sau 120mm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "E-ATX",
+        "ATX",
+        "Micro ATX",
+        "Mini ITX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 170,
+      "radiator_sizes_mm": [
+        "360",
+        "120"
+      ]
+    }
+  },
+  {
+    "id": "pv-case-231103627",
+    "sku": "PV-231103627",
+    "name": "Case máy tính Xigmatek Endorphin Air Arctic Trắng",
+    "brand": "Xigmatek",
+    "category": "case",
+    "price": 1190000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-231103627.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/vo-may-tinh-case-xigmatek-endorphin-air-arctic-trang-en41792--s231103627\nPart-number: EN41792\nBảo hành: 12 tháng\nMàu sắc: Trắng\nLoại case: Mid Tower\nKích thước: 43.5 x 21.8 x 45.6 cm\nKích thước radiator tối đa: Trước 360mm / Sau 120mm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "E-ATX",
+        "ATX",
+        "Micro ATX",
+        "Mini ITX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 170,
+      "radiator_sizes_mm": [
+        "360",
+        "120"
+      ]
+    }
+  },
+  {
+    "id": "pv-case-231103628",
+    "sku": "PV-231103628",
+    "name": "Case máy tính Xigmatek CUBI Đen",
+    "brand": "Xigmatek",
+    "category": "case",
+    "price": 2390000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-231103628.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/vo-may-tinh-case-xigmatek-cubi-den-bk-eatx-usb3-0x1-type-c-3pcs-tempered-glass-no-fan-en41921--s231103628\nPart-number: EN41921\nBảo hành: 12 tháng\nMàu sắc: Đen\nLoại case: Mid Tower\nKích thước: 428 x 31 x 47.3 mm\nKích thước radiator tối đa: Trước 360mm / Sau 120mm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "E-ATX",
+        "ATX",
+        "Micro ATX",
+        "Mini ITX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 180,
+      "radiator_sizes_mm": [
+        "360",
+        "120"
+      ]
+    }
+  },
+  {
+    "id": "pv-case-231103629",
+    "sku": "PV-231103629",
+    "name": "Case máy tính Xigmatek CUBI Arctic Trắng",
+    "brand": "Xigmatek",
+    "category": "case",
+    "price": 2390000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-231103629.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/vo-may-tinh-case-xigmatek-cubi-arctic-trang-wh-eatx-usb3-0x1-type-c-3pcs-tempered-glass-no-fan-en41976--s231103629\nPart-number: EN41976\nBảo hành: 12 tháng\nMàu sắc: Trắng\nLoại case: Mid Tower\nKích thước: 428 x 31 x 47.3 mm\nKích thước radiator tối đa: Trước 360mm / Sau 120mm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "E-ATX",
+        "ATX",
+        "Micro ATX",
+        "Mini ITX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 180,
+      "radiator_sizes_mm": [
+        "360",
+        "120"
+      ]
+    }
+  },
+  {
+    "id": "pv-case-231103621",
+    "sku": "PV-231103621",
+    "name": "Case máy tính Xigmatek XAS-33 Đen",
+    "brand": "Xigmatek",
+    "category": "case",
+    "price": 290000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-231103621.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/vo-may-tinh-case-xigmatek-xas-33-den-en42003--s231103621\nPart-number: EN42003\nBảo hành: 12 tháng\nMàu sắc: Đen\nLoại case: Mid Tower\nKích thước: 29.7 x 18.8 x 41.3 cm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "ATX",
+        "Micro ATX",
+        "Mini ITX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 160
+    }
+  },
+  {
+    "id": "pv-case-231103622",
+    "sku": "PV-231103622",
+    "name": "Case máy tính Xigmatek XS-29 Đen",
+    "brand": "Xigmatek",
+    "category": "case",
+    "price": 239000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-231103622.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/vo-may-tinh-case-xigmatek-xs-29-den-en42010--s231103622\nPart-number: EN42010\nBảo hành: 12 tháng\nMàu sắc: Đen\nLoại case: Mid Tower\nKích thước: 30.6 x 18.5 x 35.3 cm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Micro ATX",
+        "Mini ITX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 160
+    },
+    "old": 250000
+  },
+  {
+    "id": "pv-case-231103623",
+    "sku": "PV-231103623",
+    "name": "Case máy tính Xigmatek NYX II 3F Đen",
+    "brand": "Xigmatek",
+    "category": "case",
+    "price": 650000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-case-231103623.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/vo-may-tinh-case-xigmatek-nyx-ii-3f-den-en42188--s231103623\nPart-number: EN42188\nBảo hành: 12 tháng\nMàu sắc: Đen\nLoại case: Mid Tower\nKích thước: 38.6 x 20 x 41.1 cm\nKích thước radiator tối đa: Trước 240mm / Sau 120mm\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Micro ATX",
+        "Mini ITX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 160,
+      "radiator_sizes_mm": [
+        "240",
+        "120"
+      ]
+    }
+  },
+  {
+    "id": "pv-cpu-240300696",
+    "sku": "PV-240300696",
+    "name": "CPU Intel Core i9-14900KS (24 nhân 32 luồng - Boost tối đa 6.2 GHz - 36MB - 1700)",
+    "brand": "Intel",
+    "category": "cpu",
+    "price": 18490000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-cpu-240300696.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/cpu-intel-core-i9-14900ks-24-nhan-32-luong-boost-toi-da-6-2-ghz-36mb-1700--s240300696\nBảo hành: 36 tháng\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "socket": "LGA1700",
+      "cores": 24,
+      "threads": 32,
+      "base_ghz": 3.2,
+      "boost_ghz": 6.2,
+      "tdp_w": 150,
+      "has_igpu": true,
+      "stock_cooler": false
+    },
+    "old": 19990000
+  },
+  {
+    "id": "pv-cpu-231103714",
+    "sku": "PV-231103714",
+    "name": "CPU AMD Ryzen Threadripper 7985WX (64 nhân 128 luồng - Boost to 5.1 GHz - 320MB - sTR5)",
+    "brand": "AMD",
+    "category": "cpu",
+    "price": 209179000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-cpu-231103714.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/cpu-amd-ryzen-threadripper-pro-7985wx-3-2ghz-boost-to-5-1ghz--s231103714\nBảo hành: 36 tháng\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "socket": "STR5",
+      "cores": 64,
+      "threads": 128,
+      "base_ghz": 3.2,
+      "boost_ghz": 5.1,
+      "tdp_w": 350,
+      "has_igpu": false,
+      "stock_cooler": false
+    },
+    "old": 225990000
+  },
+  {
+    "id": "pv-cpu-231103715",
+    "sku": "PV-231103715",
+    "name": "CPU AMD Ryzen Threadripper 7995WX (96 nhân 192 luồng - Boost to 5.1 GHz - 480MB - sTR5)",
+    "brand": "AMD",
+    "category": "cpu",
+    "price": 288380000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-cpu-231103715.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/cpu-amd-ryzen-threadripper-pro-7995wx-2-5ghz-boost-to-5-1ghz--s231103715\nBảo hành: 36 tháng\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "socket": "STR5",
+      "cores": 96,
+      "threads": 192,
+      "base_ghz": 2.5,
+      "boost_ghz": 5.1,
+      "tdp_w": 350,
+      "has_igpu": false,
+      "stock_cooler": false
+    },
+    "old": 311490000
+  },
+  {
+    "id": "pv-cpu-231103637",
+    "sku": "PV-231103637",
+    "name": "CPU AMD Ryzen Threadripper 7960X (24 nhân 48 luồng - Boost to 5.3 GHz - 152MB - sTR5)",
+    "brand": "AMD",
+    "category": "cpu",
+    "price": 44990000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-cpu-231103637.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/cpu-amd-ryzen-threadripper-7960x-4-2ghz-boost-to-5-3ghz--s231103637\nBảo hành: 36 tháng\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "socket": "STR5",
+      "cores": 24,
+      "threads": 48,
+      "base_ghz": 4.2,
+      "boost_ghz": 5.3,
+      "tdp_w": 350,
+      "has_igpu": false,
+      "stock_cooler": false
+    },
+    "old": 45190000
+  },
+  {
+    "id": "pv-cpu-231103710",
+    "sku": "PV-231103710",
+    "name": "CPU AMD Ryzen Threadripper 7970X (32 nhân 64 luồng - Boost to 5.3 GHz - 160MB - sTR5)",
+    "brand": "AMD",
+    "category": "cpu",
+    "price": 75290000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-cpu-231103710.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/cpu-amd-ryzen-threadripper-7970x-4-0ghz-boost-to-5-3ghz--s231103710\nBảo hành: 36 tháng\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "socket": "STR5",
+      "cores": 32,
+      "threads": 64,
+      "base_ghz": 4.0,
+      "boost_ghz": 5.3,
+      "tdp_w": 350,
+      "has_igpu": false,
+      "stock_cooler": false
+    },
+    "old": 75890000
+  },
+  {
+    "id": "pv-cpu-231103711",
+    "sku": "PV-231103711",
+    "name": "CPU AMD Ryzen Threadripper 7980X (64 nhân 128 luồng - Boost to 5.1 GHz - 320MB - sTR5)",
+    "brand": "AMD",
+    "category": "cpu",
+    "price": 150390000,
+    "stock": 1,
+    "img": "/images/pv-student/pv-cpu-231103711.webp",
+    "description": "Phong Vũ · Học sinh - Sinh viên\nhttps://phongvu.vn/cpu-amd-ryzen-threadripper-7980x-3-2ghz-boost-to-5-1ghz--s231103711\nBảo hành: 36 tháng\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "socket": "STR5",
+      "cores": 64,
+      "threads": 128,
+      "base_ghz": 3.2,
+      "boost_ghz": 5.1,
+      "tdp_w": 350,
+      "has_igpu": false,
+      "stock_cooler": false
+    },
+    "old": 151690000
+  }
+]

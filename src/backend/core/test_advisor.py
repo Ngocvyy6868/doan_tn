@@ -32,6 +32,14 @@ SHEET = {'ngan_sach': 25000000, 'muc_dich': 'gaming', 'hang_cpu': 'tuy_shop',
 
 
 class AdvisorRuleTests(SimpleTestCase):
+    def test_laptop_ram_requires_matching_slots(self):
+        products = fixture()
+        specs = {p['cat']: p['specs'] for p in products}
+        specs['ram']['ram_form_factor'] = 'SO-DIMM'
+        self.assertTrue(blocked(check_build(products)))
+        specs['mainboard']['ram_form_factor'] = 'SODIMM'
+        self.assertFalse(blocked(check_build(products)))
+
     def test_complete_compatible_configuration(self):
         checks = check_build(fixture())
         self.assertEqual({c['code'] for c in checks}, {f'R{i}' for i in range(1, 15)})
@@ -104,6 +112,28 @@ class AdvisorRuleTests(SimpleTestCase):
 
 
 class RequirementTests(SimpleTestCase):
+    @override_settings(ADVISOR_HYDE=False)
+    @patch('core.advisor.pipeline.hybrid_search', return_value=([], {}))
+    def test_local_ai_quote_uses_invoice_total(self, search):
+        catalog = fixture()
+        next(p for p in catalog if p['cat'] == 'gpu')['specs'].pop('length_mm')
+        result, _ = respond('toi muon mot bo may tinh 500tr dung de build AI local', [], catalog,
+                            [], {}, lambda *a, **kw: {'ngan_sach': 50000000, 'muc_dich': 'ai'})
+        self.assertEqual(result['budget'], 500000000)
+        self.assertIn('800.000 ₫', result['answer'])
+        self.assertIn('Chiều dài GPU', result['answer'])
+
+    def test_budget_conversion_for_local_ai(self):
+        message = 'toi muon mot bo may tinh 500tr dung de build AI local'
+        extracted = {'ngan_sach': 50_000_000, 'muc_dich': 'ai'}
+        self.assertEqual(drop_unmentioned(extracted, message),
+                         {'ngan_sach': 500_000_000, 'muc_dich': 'ai'})
+        for text, expected in [('500 TRIỆU', 500_000_000), ('25,5tr', 25_500_000),
+                               ('40-60tr', 50_000_000), ('tăng thêm 5tr', 50_000_000),
+                               ('50tr gồm màn 5tr', 50_000_000)]:
+            self.assertEqual(drop_unmentioned(extracted, text)['ngan_sach'], expected)
+        self.assertIsNone(drop_unmentioned({'ngan_sach': None}, 'GPU 10tr')['ngan_sach'])
+
     def test_merge_only_explicit_updates(self):
         self.assertEqual(merge_sheet({'ngan_sach': 100}, {'ngan_sach': None, 'muc_dich': 'gaming'})['ngan_sach'], 100)
         for bad in ({'ngan_sach': True}, {'ngan_sach': -1}, {'muc_dich': 'other'}, {'gom_ban_quyen': 'no'}):
@@ -146,6 +176,16 @@ class RequirementTests(SimpleTestCase):
 
 
 class AssemblyTests(SimpleTestCase):
+    def test_local_ai_prioritizes_vram_over_retrieval_and_price(self):
+        catalog = fixture()
+        gpu = next(p for p in catalog if p['cat'] == 'gpu')
+        for gb, price in [(72, 315990000), (24, 350000000)]:
+            catalog.append({**gpu, 'id': str(gb), 'price': price,
+                            'specs': {**gpu['specs'], 'vram_gb': gb}})
+        result = assemble({**SHEET, 'ngan_sach': 500000000, 'muc_dich': 'ai'}, catalog, ['gpu'])
+        self.assertIn('72', [p['id'] for p in result['products']])
+        self.assertLessEqual(result['total'], 500000000)
+
     def test_budget_stock_and_compatibility(self):
         result = assemble(SHEET, fixture())
         self.assertTrue(result['can_add_to_cart'])
@@ -284,6 +324,16 @@ class AssemblyTests(SimpleTestCase):
         self.assertEqual(next(c for c in checks if c['code'] == 'R11')['status'], 'unknown')
         self.assertTrue(blocked(checks))
 
+    def test_aio_uses_supported_radiator_sizes_instead_of_air_cooler_height(self):
+        products = fixture()
+        cooler = next(p for p in products if p['cat'] == 'cooler')
+        case = next(p for p in products if p['cat'] == 'case')
+        cooler['specs'].update(cooler_type='liquid', height_mm=None, radiator_mm=360)
+        case['specs']['radiator_sizes_mm'] = ['240', '360', '420']
+        self.assertEqual(next(c for c in check_build(products) if c['code'] == 'R11')['status'], 'pass')
+        cooler['specs']['radiator_mm'] = 280
+        self.assertEqual(next(c for c in check_build(products) if c['code'] == 'R11')['status'], 'fail')
+
     def test_incompatible_candidate_is_replaced(self):
         catalog = fixture()
         bad = deepcopy(next(p for p in catalog if p['cat'] == 'mainboard'))
@@ -372,6 +422,54 @@ class ExperimentTests(SimpleTestCase):
 
 
 class PipelineIntegrationTests(SimpleTestCase):
+    def test_brand_replacement_preserves_ram_capacity_slots_speed_and_stock(self):
+        from .advisor.requested_build import quote_requested_build
+        board = fixture()[1]
+        kingston = {'id': 'kit', 'name': 'Kingston 64GB', 'brand': 'Kingston', 'cat': 'ram',
+                    'price': 3400000, 'stock': 2,
+                    'specs': {'capacity_gb': 64, 'modules': 2, 'speed_mhz': 6000, 'ram_type': 'DDR5'}}
+        parts = [('mainboard', board['id']), ('ram', 'Corsair 4 x 32GB DDR5 6000MHz')]
+        result = quote_requested_build(parts, [board, kingston], {})
+        [suggestion] = result['replacement_suggestions']
+        self.assertEqual((suggestion['product']['id'], suggestion['quantity'], suggestion['total']),
+                         ('kit', 2, 6800000))
+        self.assertEqual(result['products'], [board])
+        for catalog in ([board, {**kingston, 'stock': 1}],
+                        [{**board, 'specs': {**board['specs'], 'ram_slots': 2}}, kingston],
+                        [board, {**kingston, 'specs': {**kingston['specs'], 'speed_mhz': 5600}}]):
+            self.assertEqual(quote_requested_build(parts, catalog, {})['replacement_suggestions'], [])
+
+    def test_unlimited_named_build_does_not_reuse_budget_or_substitute_parts(self):
+        catalog = fixture()
+        catalog[0].update(name='AMD Ryzen 9 9950X', price=20000000)
+        catalog[3].update(name='ASUS GeForce RTX 5080 16GB')
+        message = 'CPU AMD Ryzen 9 9950X\\\nVGA ASUS GeForce RTX 5090 32GB\nKhông lo về ngân sách'
+        with patch('core.advisor.pipeline.hybrid_search') as search:
+            result, state = respond(message, [], catalog, [], {'sheet': {**SHEET, 'ngan_sach': 15000000}},
+                                    lambda *args, **kwargs: self.fail('A named build uses catalog matches'))
+        search.assert_not_called()
+        self.assertIsNone(state['sheet']['ngan_sach'])
+        self.assertTrue(state['sheet']['khong_gioi_han_ngan_sach'])
+        self.assertEqual([p['id'] for p in result['products']], ['cpu'])
+        self.assertEqual(result['over_budget'], 0)
+        self.assertEqual(
+            result['errors'],
+            ['ASUS GeForce RTX 5090 32GB hiện tại đã hết hàng, mong quý khách thông cảm.'],
+        )
+        self.assertFalse(result['can_add_to_cart'])
+        self.assertNotIn('khong_gioi_han_ngan_sach', merge_sheet(state['sheet'], {'ngan_sach': 30000000}))
+
+    @override_settings(ADVISOR_HYDE=False, ADVISOR_RETRIEVAL='lexical')
+    def test_uncapped_budget_allows_regular_recommendation(self):
+        generate = iter([{'ngan_sach': 15000000, 'intent': 'lookup'}, 'Đây là cấu hình đề xuất.'])
+        result, state = respond('Không giới hạn ngân sách', [], fixture(), [],
+                                {'sheet': SHEET, 'recommended': True}, lambda *args, **kwargs: next(generate))
+        self.assertEqual(result['stage'], 'recommendation')
+        self.assertIsNone(result['budget'])
+        self.assertIsNone(state['sheet']['ngan_sach'])
+        self.assertFalse(result['budget_warning'])
+        self.assertTrue(result['can_add_to_cart'])
+
     @override_settings(ADVISOR_HYDE=False)
     @patch('core.advisor.pipeline.hybrid_search')
     def test_lookup_with_known_core_needs(self, retrieval):

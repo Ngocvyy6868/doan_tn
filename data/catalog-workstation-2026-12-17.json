@@ -1,0 +1,506 @@
+[
+  {
+    "id": "gvn-mainboard-ws-trx50-sage-wifi-d5",
+    "sku": "GVN-WS-TRX50-SAGE-WIFI-D5",
+    "name": "Bo mạch chủ ASUS Pro WS TRX50-SAGE WIFI (DDR5 ECC RDIMM, CEB)",
+    "brand": "ASUS",
+    "category": "mainboard",
+    "price": 24990000,
+    "stock": 1,
+    "img": "https://product.hstatic.net/200000722513/product/fwebp_ebd7f31788de45378a56347135aa93a6.png",
+    "description": "Nguồn sản phẩm: https://gearvn.com/products/bo-mach-chu-asus-pro-ws-trx50-sage-wifi-ddr5\nGiá bán trong HTML đã lưu.\nChuẩn CEB 305 × 280 mm. Yêu cầu DDR5 ECC RDIMM. Cần xác minh case hỗ trợ CEB.\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "socket": "sTR5",
+      "chipset": "TRX50",
+      "form_factor": null,
+      "board_format": "CEB",
+      "ram_type": "DDR5",
+      "memory_type": "ECC RDIMM",
+      "ram_slots": 4,
+      "max_ram_gb": 1024,
+      "m2_slots": 3
+    }
+  },
+  {
+    "id": "pv-cpu-250803186",
+    "sku": "PV-250803186",
+    "name": "CPU AMD Ryzen Threadripper 9960X (24C/48T, 4.2 GHz - 5.4 GHz, 128MB)",
+    "brand": "AMD",
+    "category": "cpu",
+    "price": 45990000,
+    "stock": 1,
+    "img": "https://lh3.googleusercontent.com/w0jfS8ESj3QT0iHpnryPKvF8JR0OJ7wNWySERdulOgVDlxvT-meTBcFXmS-XIjgJBT2yq2zFlc2xGCrWdY5JVRzXP1wpRTPbjw",
+    "description": "Nguồn sản phẩm: https://phongvu.vn/bo-vi-xu-ly-cpu-amd-ryzen-threadripper-9960x-100-100001595wof--s250803186\nGiá bán trong HTML đã lưu.\n\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "socket": "sTR5",
+      "cores": 24,
+      "threads": 48,
+      "base_ghz": 4.2,
+      "boost_ghz": 5.4,
+      "tdp_w": 350,
+      "has_igpu": false,
+      "stock_cooler": false
+    }
+  },
+  {
+    "id": "kcc-hdd-961",
+    "sku": "KCC-961",
+    "name": "HDD Seagate IronWolf Pro 12TB ST12000NE0008 3.5 inch SATA 7200RPM",
+    "brand": "Seagate",
+    "category": "hdd",
+    "price": 11359500,
+    "stock": 1,
+    "img": "https://kccshop.vn/media/product/961-51407_hdd_nas_seagate_ironwolf_pro_12tb.jpg",
+    "description": "Nguồn sản phẩm: https://kccshop.vn/nas-seagate-ironwolf-pro-12tb/\nGiá tham khảo ngày 17/12/2026, trung bình cộng các giá niêm yết, làm tròn đến đồng.\n11499000 VND https://www.cpu.vn/o-cung-hdd/o-cung-hdd-seagate-ironwolf-pro-12tb-35-inch-7200rpm-sata-256mb-cache-st12000ne0008/\n11220000 VND https://hugotech.vn/o-cung-hdd-nas-seagate-ironwolf-pro-12tb-st12000ne0008/\n\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "interface": "sata",
+      "capacity_gb": 12000,
+      "rpm": 7200
+    }
+  },
+  {
+    "id": "kcc-hdd-10930",
+    "sku": "KCC-10930",
+    "name": "HDD Seagate IronWolf 12TB ST12000VN0008 3.5 inch SATA 7200RPM",
+    "brand": "Seagate",
+    "category": "hdd",
+    "price": 12985000,
+    "stock": 1,
+    "img": "https://kccshop.vn/media/product/10930-----c---ng-hdd-seagate-ironwolf-12tb-3-5-inch--7200rpm--sata3--256mb-cache--st12000vn0008-_0_main.jpeg",
+    "description": "Nguồn sản phẩm: https://kccshop.vn/o-cung-hdd-seagate-ironwolf-12tb-3-5-inch-7200rpm-sata3-256mb-cache-st12000vn0008/\nGiá tham khảo ngày 17/12/2026, trung bình cộng các giá niêm yết, làm tròn đến đồng.\n16080000 VND https://lephung.vn/san-pham/hdd-seagate-12tb-ironwolf-st12000vn0008\n9890000 VND https://www.ankhang.vn/o-cung-hdd-seagate-ironwolf-12tb-7200rpm-256cache-st12000vn0008-pc.html\n\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "interface": "sata",
+      "capacity_gb": 12000,
+      "rpm": 7200
+    }
+  },
+  {
+    "id": "kcc-hdd-950",
+    "sku": "KCC-950",
+    "name": "HDD WD Red Pro 8TB WD8003FFBX 3.5 inch SATA 7200RPM",
+    "brand": "WD",
+    "category": "hdd",
+    "price": 8260000,
+    "stock": 1,
+    "img": "https://kccshop.vn/media/product/950-54498_____c___ng_hdd_wd_red_pro_8tb_3_5_inch_7200rpm__sata3_6gbs.jpg",
+    "description": "Nguồn sản phẩm: https://kccshop.vn/o-cung-hdd-wd-red-pro-8tb/\nGiá tham khảo ngày 17/12/2026, trung bình cộng các giá niêm yết, làm tròn đến đồng.\n6290000 VND https://www.ankhang.vn/o-cung-hdd-wd-red-pro-8tb-7200rpm-wd8003ffbx.html\n9590000 VND https://www.tnc.com.vn/o-cung-hdd-8tb-western-digital-red-pro-wd8003ffbx.html\n8900000 VND https://mscshop.vn/danh-muc/o-luu-tru-hdd-ssd-nvme/page/8/?orderby=price\n\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "interface": "sata",
+      "capacity_gb": 8000,
+      "rpm": 7200
+    }
+  },
+  {
+    "id": "kcc-gpu-15113",
+    "sku": "KCC-15113",
+    "name": "VGA Gigabyte AORUS RTX 5090 INFINITY 32GB GDDR7",
+    "brand": "Gigabyte",
+    "category": "gpu",
+    "price": 219000000,
+    "stock": 1,
+    "img": "https://kccshop.vn/media/product/15113-aorus-if-32gd-_20261008100905_4_78941593-kcc0912k.jpg",
+    "description": "Nguồn sản phẩm: https://kccshop.vn/vga-gigabyte-aorus-geforce-rtx-5090-infinity-32g-gv-n5090aorus-if-32gd/\nGiá bán trong HTML đã lưu.\n\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "chip": "GeForce RTX 5090",
+      "vram_gb": 32,
+      "tdp_w": 575,
+      "length_mm": 330
+    }
+  },
+  {
+    "id": "kcc-gpu-11153",
+    "sku": "KCC-11153",
+    "name": "VGA MSI RTX 5090 VENTUS 3X OC 32GB GDDR7",
+    "brand": "MSI",
+    "category": "gpu",
+    "price": 212500000,
+    "stock": 1,
+    "img": "https://kccshop.vn/media/product/11153-msi-geforce-rtx-5090-32g-ventus-3x-oc_0-kcc0912k.jpg",
+    "description": "Nguồn sản phẩm: https://kccshop.vn/vga-msi-geforce-rtx-5090-32g-ventus-3x-oc/\nGiá bán trong HTML đã lưu.\nGiá tại mục bán hàng thay cho giá cũ trong tiêu đề.\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "chip": "GeForce RTX 5090",
+      "vram_gb": 32,
+      "tdp_w": 575,
+      "length_mm": 325
+    }
+  },
+  {
+    "id": "kcc-gpu-11122",
+    "sku": "KCC-11122",
+    "name": "VGA ASUS ROG Astral GeForce RTX 5090 (ROG-ASTRAL-RTX5090-32G-GAMING) 32GB GDDR7",
+    "brand": "ASUS",
+    "category": "gpu",
+    "price": 230990000,
+    "stock": 1,
+    "img": "https://kccshop.vn/media/product/11122-11122-hang-1-kcc0912h.jpg",
+    "description": "Nguồn sản phẩm: https://kccshop.vn/vga-asus-rog-astral-geforce-rtx-5090-32gb-gddr7/\nGiá bán trong HTML đã lưu.\n\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "chip": "GeForce RTX 5090",
+      "vram_gb": 32,
+      "tdp_w": 575,
+      "length_mm": 358
+    }
+  },
+  {
+    "id": "kcc-gpu-11082",
+    "sku": "KCC-11082",
+    "name": "VGA Gigabyte AORUS GeForce RTX 5090 MASTER 32GB GDDR7",
+    "brand": "Gigabyte",
+    "category": "gpu",
+    "price": 218990000,
+    "stock": 1,
+    "img": "https://kccshop.vn/media/product/11082-11082-hang-5-kcc0912h.jpg",
+    "description": "Nguồn sản phẩm: https://kccshop.vn/vga-gigabyte-aorus-geforce-rtx-5090-master-32g-gv-n5090aorus-m-32gd/\nGiá bán trong HTML đã lưu.\n\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "chip": "GeForce RTX 5090",
+      "vram_gb": 32,
+      "tdp_w": 575,
+      "length_mm": 360
+    }
+  },
+  {
+    "id": "kcc-gpu-11155",
+    "sku": "KCC-11155",
+    "name": "VGA MSI GeForce RTX 5090 GAMING TRIO OC 32GB GDDR7",
+    "brand": "MSI",
+    "category": "gpu",
+    "price": 218990000,
+    "stock": 1,
+    "img": "https://kccshop.vn/media/product/11155-force-rtx-5090-32g-gaming-trio-oc_2_main-kcc0912k.jpg",
+    "description": "Nguồn sản phẩm: https://kccshop.vn/vga-msi-geforce-rtx-5090-32g-gaming-trio-oc/\nGiá bán trong HTML đã lưu.\n\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "chip": "GeForce RTX 5090",
+      "vram_gb": 32,
+      "tdp_w": 575,
+      "length_mm": 359
+    }
+  },
+  {
+    "id": "pv-psu-250906230",
+    "sku": "PV-250906230",
+    "name": "Nguồn máy tính ASUS ROG Thor 1600W Titanium III 80 Plus Titanium",
+    "brand": "ASUS",
+    "category": "psu",
+    "price": 23790000,
+    "stock": 1,
+    "img": "https://lh3.googleusercontent.com/16csWsxAuYyBe32LQGZ-BJWx0vgf7m_LJ3TGUq9GCDkepZSr3Itrh_pSIN9vUJZaYskCz5IWIwF5ozIcGisJtE2mBtjcdQ9D",
+    "description": "Nguồn sản phẩm: https://phongvu.vn/nguon-psu-asus-80plus-titan-1600w-rog-thor-1600t3-gaming-90ye00v1-b0na00--s250906230\nGiá bán trong HTML đã lưu.\n\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "watt": 1600,
+      "efficiency": "80 Plus Titanium",
+      "modular": true
+    }
+  },
+  {
+    "id": "pv-psu-260507131",
+    "sku": "PV-260507131",
+    "name": "Nguồn máy tính Cooler Master MWE Gold 1250 V2 ATX 3.1 Full Modular 80 Plus Gold",
+    "brand": "Cooler Master",
+    "category": "psu",
+    "price": 4990000,
+    "stock": 1,
+    "img": "https://lh3.googleusercontent.com/2MTRjOnEdY3IuZb1ohLvZOkOV-WnSr2tzn4X1De75PqsNSQDF83XhJ9Xxe2dYaX8vY2LlT404AbyD3MvDxJokemyj7Ej1fxF",
+    "description": "Nguồn sản phẩm: https://phongvu.vn/nguon-may-tinh-cooler-master-mwe-gold-1250-v2-atx-3-1-full-modular-mpe-c501-afcag-3eeu--s260507131\nGiá bán trong HTML đã lưu.\n\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "watt": 1250,
+      "efficiency": "80 Plus Gold",
+      "modular": true
+    }
+  },
+  {
+    "id": "pv-psu-250637345",
+    "sku": "PV-250637345",
+    "name": "Nguồn máy tính Cooler Master V Platinum 1600 V2 80 Plus Platinum",
+    "brand": "Cooler Master",
+    "category": "psu",
+    "price": 7590000,
+    "stock": 1,
+    "img": "https://lh3.googleusercontent.com/KGGioP7OmsPWQFzg0pR5fQNeqt-Si2fCYGS_HwIG7yHf2lcJIWI46s7MKlZe_TqGW0h8v3tTA7E-z256sroxJLcp_oaDHrhM",
+    "description": "Nguồn sản phẩm: https://phongvu.vn/nguon-may-tinh-coolermaster-v-platinum-1600-v2-a-eu-cord--s250637345\nGiá bán trong HTML đã lưu.\n\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "watt": 1600,
+      "efficiency": "80 Plus Platinum",
+      "modular": true
+    }
+  },
+  {
+    "id": "pv-psu-260508574",
+    "sku": "PV-260508574",
+    "name": "Nguồn máy tính Corsair SF850 SFX 80 Plus Platinum",
+    "brand": "Corsair",
+    "category": "psu",
+    "price": 4890000,
+    "stock": 1,
+    "img": "https://lh3.googleusercontent.com/feLcjrv3tuLpqUCn9jI97b5AKF2SoiI3KFqtz9gL7_GhWpINvJOdvI6ERTOkTaqJBLegGR7y4hFoZU3txZMP7UbpWo_zZXU",
+    "description": "Nguồn sản phẩm: https://phongvu.vn/nguon-may-tinh-psu-corsair-sf850-atx-3-1-cp-9020256-na--s260508574\nGiá bán trong HTML đã lưu.\n\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "watt": 850,
+      "efficiency": "80 Plus Platinum",
+      "modular": true
+    }
+  },
+  {
+    "id": "kcc-ram-288",
+    "sku": "KCC-288",
+    "name": "RAM G.Skill Trident Z RGB F4-360018Q2-256GTZN 256GB (8x32GB) DDR4 3600MHz",
+    "brand": "G.Skill",
+    "category": "ram",
+    "price": 32945000,
+    "stock": 1,
+    "img": "https://kccshop.vn/media/product/288-483a4a0863b4e4196dc66314bed7eaaf.jpg",
+    "description": "Nguồn sản phẩm: https://kccshop.vn/ram-g-skill-trident-z-rgb-f4-360018q2-256gtzn-256gb/\nGiá tham khảo ngày 17/12/2026, trung bình cộng các giá niêm yết, làm tròn đến đồng.\n33390000 VND https://phongvu.vn/ram-desktop-g-skill-trident-z-neo-8x32gb-3600mhz-f4-3600c18q2-256gtzn--s220800721\n32500000 VND https://memoryzone.com.vn/ram-pc-g-skill-trident-z-neo-256gb-3600mhz-ddr4-8x32gb-f4-3600c18q2-256gtzn\nMã trong tệp thiếu chữ C. Giá tham chiếu F4-3600C18Q2-256GTZN (Trident Z Neo), cần xác minh mã.\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "ram_type": "DDR4",
+      "capacity_gb": 256,
+      "modules": 8,
+      "speed_mhz": 3600,
+      "cas_latency": 18
+    }
+  },
+  {
+    "id": "ap-ram-rakt0227",
+    "sku": "AP-RAKT0227",
+    "name": "RAM Kingston Fury Beast KF556C40BBK2-32WP 32GB (2x16GB) DDR5 5600MHz",
+    "brand": "Kingston",
+    "category": "ram",
+    "price": 14599000,
+    "stock": 1,
+    "img": "https://anphat.com.vn/media/product/53942_",
+    "description": "Nguồn sản phẩm: https://www.anphatpc.com.vn/ram-pc-kingston-fury-beast-32gb-2x16gb-ddr5-5600mhz-kf556c40bbk2-32wp.html\nGiá bán trong HTML đã lưu.\n\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "ram_type": "DDR5",
+      "capacity_gb": 32,
+      "modules": 2,
+      "speed_mhz": 5600,
+      "cas_latency": 40
+    }
+  },
+  {
+    "id": "kcc-ram-15221",
+    "sku": "KCC-15221",
+    "name": "RAM TeamGroup T-Create Expert Black CTCED5128G6000HC40FDC01 128GB (2x64GB) DDR5 6000MHz",
+    "brand": "TeamGroup",
+    "category": "ram",
+    "price": 57240000,
+    "stock": 1,
+    "img": "https://kccshop.vn/media/product/15221-15221-hang-1-kcc0912h.jpg",
+    "description": "Nguồn sản phẩm: https://kccshop.vn/ram-teamgroup-t-create-expert-128gb-2x64gb-cl40-ddr5-6000mhz-black-ctced5128g6000hc40fdc01/\nGiá bán trong HTML đã lưu.\n\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "ram_type": "DDR5",
+      "capacity_gb": 128,
+      "modules": 2,
+      "speed_mhz": 6000,
+      "cas_latency": 40
+    }
+  },
+  {
+    "id": "kcc-ram-15584",
+    "sku": "KCC-15584",
+    "name": "RAM TeamGroup T-Create Expert Black CTCED5128G6400HC42CDC01 128GB (2x64GB) DDR5 6400MHz",
+    "brand": "TeamGroup",
+    "category": "ram",
+    "price": 59850000,
+    "stock": 1,
+    "img": "https://kccshop.vn/media/product/15584-15584-hang-0-kcc0912h.jpg",
+    "description": "Nguồn sản phẩm: https://kccshop.vn/ram-ddr5-teamgroup-t-create-expert-128gb-6400mhz-2x64gb-black-ctced5128g6400hc42cdc01/\nGiá bán trong HTML đã lưu.\n\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "ram_type": "DDR5",
+      "capacity_gb": 128,
+      "modules": 2,
+      "speed_mhz": 6400,
+      "cas_latency": 42
+    }
+  },
+  {
+    "id": "kcc-case-4284",
+    "sku": "KCC-4284",
+    "name": "Vỏ case Cooler Master Cosmos C700M White",
+    "brand": "Cooler Master",
+    "category": "case",
+    "price": 9090000,
+    "stock": 1,
+    "img": "https://kccshop.vn/media/product/4284-r-master-cosmos-c700m-white-mid-tower-_2-kcc0912k.jpg",
+    "description": "Nguồn sản phẩm: https://kccshop.vn/vo-case-cooler-master-cosmos-c700m-white-mid-tower/\nGiá bán trong HTML đã lưu.\nGPU tối đa 320 mm khi gắn khay HDD 3.5 inch, 490 mm khi tháo khay.\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "ATX",
+        "Micro ATX",
+        "Mini ITX",
+        "E-ATX"
+      ],
+      "max_gpu_length_mm": 490,
+      "max_cooler_height_mm": 198,
+      "radiator_sizes_mm": [
+        "120",
+        "140",
+        "240",
+        "280",
+        "360",
+        "420"
+      ]
+    }
+  },
+  {
+    "id": "kcc-case-12750",
+    "sku": "KCC-12750",
+    "name": "Vỏ case HYTE Y70 Strawberry Milk CS-HYTE-Y70-SM",
+    "brand": "HYTE",
+    "category": "case",
+    "price": 6040000,
+    "stock": 1,
+    "img": "https://kccshop.vn/media/product/12750-12750-hang-0-kcc0912h.jpg",
+    "description": "Nguồn sản phẩm: https://kccshop.vn/vo-case-hyte-y70-strawberry-milk-cs-hyte-y70-sm/\nGiá bán trong HTML đã lưu.\n\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "ATX",
+        "Micro ATX",
+        "Mini ITX",
+        "E-ATX"
+      ],
+      "max_gpu_length_mm": 422,
+      "max_cooler_height_mm": 180,
+      "radiator_sizes_mm": [
+        "120",
+        "240",
+        "280",
+        "360"
+      ]
+    }
+  },
+  {
+    "id": "kcc-case-8853",
+    "sku": "KCC-8853",
+    "name": "Vỏ case HYTE Y70 Touch Infinity Pitch Black",
+    "brand": "HYTE",
+    "category": "case",
+    "price": 12460000,
+    "stock": 1,
+    "img": "https://kccshop.vn/media/product/8853-e-hyte-y70-touch-infinity-pitch-black-01-kcc0912k.jpg",
+    "description": "Nguồn sản phẩm: https://kccshop.vn/vo-case-hyte-y70-touch-infinity-pitch-black/\nGiá bán trong HTML đã lưu.\n\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "ATX",
+        "Micro ATX",
+        "Mini ITX",
+        "E-ATX"
+      ],
+      "max_gpu_length_mm": 422,
+      "max_cooler_height_mm": 180,
+      "radiator_sizes_mm": [
+        "120",
+        "240",
+        "280",
+        "360"
+      ]
+    }
+  },
+  {
+    "id": "kcc-case-8855",
+    "sku": "KCC-8855",
+    "name": "Vỏ case HYTE Y70 Touch Infinity Snow White",
+    "brand": "HYTE",
+    "category": "case",
+    "price": 12460000,
+    "stock": 1,
+    "img": "https://kccshop.vn/media/product/8855-8855-hang-0-kcc0912h.jpg",
+    "description": "Nguồn sản phẩm: https://kccshop.vn/vo-case-hyte-y70-touch-infinity-snow-white/\nGiá bán trong HTML đã lưu.\n\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "ATX",
+        "Micro ATX",
+        "Mini ITX",
+        "E-ATX"
+      ],
+      "max_gpu_length_mm": 422,
+      "max_cooler_height_mm": 180,
+      "radiator_sizes_mm": [
+        "120",
+        "240",
+        "280",
+        "360"
+      ]
+    }
+  },
+  {
+    "id": "kcc-case-13061",
+    "sku": "KCC-13061",
+    "name": "Vỏ case Jonsbo BO400 Black",
+    "brand": "Jonsbo",
+    "category": "case",
+    "price": 5750000,
+    "stock": 1,
+    "img": "https://kccshop.vn/media/product/13061-jonsbo-bo400-black-atxmid-tower-_1_main-kcc0912k.jpg",
+    "description": "Nguồn sản phẩm: https://kccshop.vn/vo-case-jonsbo-bo400-black-atx-mid-tower/\nGiá bán trong HTML đã lưu.\n\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "ATX",
+        "Micro ATX",
+        "Mini ITX"
+      ],
+      "max_gpu_length_mm": 435,
+      "max_cooler_height_mm": 173,
+      "radiator_sizes_mm": [
+        "240",
+        "280",
+        "360"
+      ]
+    }
+  },
+  {
+    "id": "kcc-case-13318",
+    "sku": "KCC-13318",
+    "name": "Vỏ case NZXT H9 Flow RGB+ 2025 All White CM-H92FW-P1",
+    "brand": "NZXT",
+    "category": "case",
+    "price": 5940000,
+    "stock": 1,
+    "img": "https://kccshop.vn/media/product/13318-13318-hang-0-kcc0912h.jpg",
+    "description": "Nguồn sản phẩm: https://kccshop.vn/vo-case-nzxt-h9-flow-rgb-2025-all-white-cm-h92fw-p1/\nGiá bán trong HTML đã lưu.\n\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "ATX",
+        "Micro ATX",
+        "Mini ITX"
+      ],
+      "max_gpu_length_mm": 413,
+      "max_cooler_height_mm": 165,
+      "radiator_sizes_mm": [
+        "240",
+        "280",
+        "360"
+      ]
+    }
+  },
+  {
+    "id": "kcc-ssd-10312",
+    "sku": "KCC-10312",
+    "name": "SSD Gigabyte AORUS Gen5 14000 M.2 NVMe 2TB AG514K2TB",
+    "brand": "Gigabyte",
+    "category": "ssd",
+    "price": 15985449,
+    "stock": 1,
+    "img": "https://kccshop.vn/media/product/10312-----c---ng-ssd-gigabyte-aorus-gen5-14000-m-2-nvme-2tb--ag514k2tb-_0_main.jpeg",
+    "description": "Nguồn sản phẩm: https://kccshop.vn/o-cung-ssd-gigabyte-aorus-gen5-14000-m-2-nvme-2tb-ag514k2tb/\nGiá tham khảo ngày 17/12/2026, trung bình cộng các giá niêm yết, làm tròn đến đồng.\n25990000 VND https://mygear.com.vn/o-cung-ssd-gigabyte-aorus-gen5-14000-2tb-pcie-gen-5-0-x4-nvme-v-nand-m-2-2280-ag514k2tb\nComputeruniverse 384.66 EUR https://www.guenstiger.de/Produkt/GIGABYTE/AORUS_Gen5_14000_2TB_AG514K2TB.html\nCyberport 384.66 EUR https://www.guenstiger.de/Produkt/GIGABYTE/AORUS_Gen5_14000_2TB_AG514K2TB.html\nQuy đổi 1 EUR = 28.552,94 VND theo https://gia.ai.vn/ty-gia-vietcombank. Giá châu Âu chưa tính phí vận chuyển và nhập khẩu.\n\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "interface": "nvme",
+      "pcie_gen": 5,
+      "capacity_gb": 2000
+    }
+  },
+  {
+    "id": "kcc-ssd-10311",
+    "sku": "KCC-10311",
+    "name": "SSD Gigabyte AORUS Gen5 14000 M.2 NVMe 4TB AG514K4TB",
+    "brand": "Gigabyte",
+    "category": "ssd",
+    "price": 19746785,
+    "stock": 1,
+    "img": "https://kccshop.vn/media/product/10311-----c---ng-ssd-gigabyte-aorus-gen5-14000-m-2-nvme-4tb--ag514k4tb-_0_main.jpeg",
+    "description": "Nguồn sản phẩm: https://kccshop.vn/o-cung-ssd-gigabyte-aorus-gen5-14000-m-2-nvme-4tb-ag514k4tb/\nGiá tham khảo ngày 17/12/2026, trung bình cộng các giá niêm yết, làm tròn đến đồng.\n689.3 EUR https://preisvergleich.heise.de/gigabyte-aorus-gen5-14000-ssd-4tb-ag514k4tb-a3367222.html\n693.87 EUR https://preisvergleich.heise.de/gigabyte-aorus-gen5-14000-ssd-4tb-ag514k4tb-a3367222.html\nQuy đổi 1 EUR = 28.552,94 VND theo https://gia.ai.vn/ty-gia-vietcombank. Giá châu Âu chưa tính phí vận chuyển và nhập khẩu.\n\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "interface": "nvme",
+      "pcie_gen": 5,
+      "capacity_gb": 4000
+    }
+  }
+]

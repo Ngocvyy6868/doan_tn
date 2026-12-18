@@ -1,0 +1,55 @@
+[
+  {
+    "id": "pv-case-260804545",
+    "sku": "PV-260804545",
+    "name": "Case máy tính Aigo C218M 3F RGB Đen",
+    "brand": "Aigo",
+    "category": "case",
+    "price": 990000,
+    "stock": 1,
+    "img": "/images/phongvu/pv-case-260804545.webp",
+    "description": "Nguồn giá và thông số: bản HTML lưu từ Phong Vũ. https://phongvu.vn/vo-may-tinh-case-aigo-c218m-3f-rgb--s260804545\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Micro ATX",
+        "Mini ITX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 170
+    }
+  },
+  {
+    "id": "pv-psu-230904117",
+    "sku": "PV-230904117",
+    "name": "Nguồn máy tính MIK C650B 650W 80 Plus Bronze Non Modular",
+    "brand": "MIK",
+    "category": "psu",
+    "price": 950000,
+    "old": 1390000,
+    "stock": 1,
+    "img": "/images/phongvu/pv-psu-230904117.webp",
+    "description": "Nguồn giá và thông số: bản HTML lưu từ Phong Vũ. https://phongvu.vn/nguon-may-tinh-mik-c650b-sp006078--s230904117\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "watt": 650,
+      "efficiency": "80 Plus Bronze",
+      "modular": false
+    }
+  },
+  {
+    "id": "pv-ssd-260102057",
+    "sku": "PV-260102057",
+    "name": "Ổ cứng SSD Patriot P320 512GB M.2 NVMe (P320P512GM28)",
+    "brand": "Patriot",
+    "category": "ssd",
+    "price": 2890000,
+    "old": 3490000,
+    "stock": 1,
+    "img": "/images/phongvu/pv-ssd-260102057.webp",
+    "description": "Nguồn giá và thông số: bản HTML lưu từ Phong Vũ. https://phongvu.vn/o-cung-ssd-patriot-p320-512gb-nvme-m-2-pcie-p320p512gm28--s260102057\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "interface": "nvme",
+      "capacity_gb": 512,
+      "pcie_gen": 3
+    }
+  }
+]

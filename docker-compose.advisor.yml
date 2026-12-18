@@ -13,11 +13,11 @@ services:
     restart: unless-stopped
 
   backend:
-    build:
+    build: &advisor_backend_build
       context: .
       dockerfile: docker/advisor/Dockerfile
       target: backend
-    environment:
+    environment: &advisor_backend_environment
       DJANGO_SECRET_KEY: ${DJANGO_SECRET_KEY:?Set DJANGO_SECRET_KEY in .env}
       DJANGO_DEBUG: "false"
       DJANGO_ALLOWED_HOSTS: ${DJANGO_ALLOWED_HOSTS:-localhost,127.0.0.1,backend}
@@ -52,6 +52,19 @@ services:
       timeout: 5s
       start_period: 90s
       retries: 5
+    restart: unless-stopped
+
+  catalog-indexer:
+    build: *advisor_backend_build
+    environment:
+      <<: *advisor_backend_environment
+      ADVISOR_WARMUP: "false"
+    volumes:
+      - advisor_models:/models:ro
+    depends_on:
+      backend:
+        condition: service_healthy
+    command: ["sh", "-c", "while :; do python manage.py index_advisor_catalog --verbosity 0; sleep 60; done"]
     restart: unless-stopped
 
   postgres:

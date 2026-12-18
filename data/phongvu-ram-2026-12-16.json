@@ -1,0 +1,80 @@
+[
+  {
+    "id": "pv-ram-250633614",
+    "sku": "PV-250633614",
+    "name": "ADATA XPG Lancer Blade RGB Black 16GB DDR5-6000 CL36 (AX5U6000C3616G-SLABRBK)",
+    "brand": "ADATA",
+    "category": "ram",
+    "price": 6890000,
+    "old": 9190000,
+    "stock": 1,
+    "img": "/images/phongvu/pv-ram-250633614.webp",
+    "description": "Nguồn giá: bản HTML Phong Vũ. https://phongvu.vn/ram-pc-adata-xpg-lancer-blade-black-rgb-16gb-1x16gb-ddr5-6000mhz--s250633614\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "ram_type": "DDR5",
+      "capacity_gb": 16,
+      "modules": 1,
+      "speed_mhz": 6000,
+      "cas_latency": 36
+    }
+  },
+  {
+    "id": "pv-ram-260901783",
+    "sku": "PV-260901783",
+    "name": "Corsair VENGEANCE RGB RS Grey 64GB (2 × 32GB) DDR5-6000 CL40 (CMG64GX5M2D6000Z40)",
+    "brand": "Corsair",
+    "category": "ram",
+    "price": 26990000,
+    "old": 33990000,
+    "stock": 1,
+    "img": "/images/phongvu/pv-ram-260901783.webp",
+    "description": "Nguồn giá: bản HTML Phong Vũ. https://phongvu.vn/bo-nho-trong-ram-corsair-vengeance-rgb-rs-ddr5-64gb-2-x-32gb-ddr5-6000-cl40-grey-cmg64gx5m2d6000z40--s260901783\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "ram_type": "DDR5",
+      "capacity_gb": 64,
+      "modules": 2,
+      "speed_mhz": 6000,
+      "cas_latency": 40
+    }
+  },
+  {
+    "id": "pv-ram-261001340",
+    "sku": "PV-261001340",
+    "name": "TeamGroup T-CREATE MASTER DDR5-6000 CL30 ECC-RDIMM (CTCMD5128G6000HC30FQC01)",
+    "brand": "TeamGroup",
+    "category": "ram",
+    "price": 41990000,
+    "old": 42290000,
+    "stock": 0,
+    "active": false,
+    "img": "https://lh3.googleusercontent.com/FVt-yW9-x4kzsRhM5zEZzYRkSq7lN6UQQgiw7whRR_iYu2Uq2Rlm2YL7ttC-FrpoMz2Tp9GYnUKbL9UBiLnmQlY15TGy8vc=w230-rw",
+    "description": "Nguồn giá: bản HTML Phong Vũ. https://phongvu.vn/bo-nho-trong-ram-teamgroup-t-create-master-black-ecc-rdimm-32gb-ddr5-6000mhz-ctcmd5128g6000hc30fqc01--s261001340\nPhong Vũ ghi 1 × 32GB. Mã của hãng là kit 128GB (4 × 32GB) ECC-RDIMM cho workstation; tạm ẩn để xác minh quy cách bán và giá mỗi đơn vị. https://www.teamgroupinc.com/en/product-detail/memory/T-CREATE/master-r-dimm-ddr5-black/master-r-dimm-ddr5-black-CTCMD5128G6000HC30FQC01/",
+    "specs": {
+      "ram_type": "DDR5",
+      "capacity_gb": 128,
+      "modules": 4,
+      "speed_mhz": 6000,
+      "cas_latency": 30,
+      "module_type": "ECC-RDIMM"
+    }
+  },
+  {
+    "id": "kcc-ram-desktop-gskill-trident-z5-rgb-32gb-32gbx1-ddr5-6000mhz-f",
+    "sku": "PV-251204801",
+    "name": "G.Skill Trident Z5 RGB 32GB (1 × 32GB) DDR5-6000 (F5-6000J3636F32GX1-TZ5RK)",
+    "brand": "G.Skill",
+    "category": "ram",
+    "price": 14990000,
+    "old": 17590000,
+    "stock": 1,
+    "img": "/images/phongvu/pv-ram-251204801.webp",
+    "description": "Nguồn giá: bản HTML Phong Vũ. https://phongvu.vn/bo-nho-trong-ram-desktop-g-skill-trident-z5-rgb-32gb-32gbx1-ddr5-6000mhz-f5-6000j3636f32gx1-tz5rk--s251204801\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "ram_type": "DDR5",
+      "capacity_gb": 32,
+      "modules": 1,
+      "speed_mhz": 6000,
+      "cas_latency": 36
+    }
+  }
+]

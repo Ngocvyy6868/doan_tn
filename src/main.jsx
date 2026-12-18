@@ -1,4 +1,5 @@
 import CartCompatibility from './components/CartCompatibility.jsx';
+import Personalization, {track} from './components/Personalization.jsx';
 import ProductSpecs from './components/ProductSpecs.jsx';
 import ProductDetail from './components/ProductDetail.jsx';
 import Chatbot from './components/Chatbot.jsx';
@@ -7,7 +8,7 @@ import SiteLayout,{cats,money,categorySlug,readStore,writeStore,addToStoredCart}
 import React,{useEffect,useMemo,useState} from 'react';
 import{createRoot}from'react-dom/client';
 import{ShoppingCart,Heart,User,ChevronRight,ChevronDown,Sparkles,ShieldCheck,Truck,Headphones,Plus,Minus,X,Check,Star,ArrowRight,Menu,Box,Zap,MapPin,Pencil,Trash2,Gamepad,Monitor,Laptop,Wrench,Newspaper,Search}from'lucide-react';
-import { ConfigProvider, Steps } from 'antd';
+import { ConfigProvider, Pagination, Steps } from 'antd';
 import 'antd/dist/reset.css';
 import './style.css';
 import viVN from 'antd/locale/vi_VN';
@@ -28,6 +29,7 @@ export const products=[
 function App(){
  const[catalog]=useState(()=>{try{return JSON.parse(localStorage.getItem('techzone_products'))||products}catch{return products}});
  const[active,setActive]=useState('Tất cả');
+ useEffect(()=>{if(active!=='Tất cả')track('CATEGORY_VIEW',{category:categorySlug(active)})},[active]);
  const[wish,setWish]=useState([]);
  const filtered=useMemo(()=>catalog.filter(p=>p.active!==false&&(active==='Tất cả'||p.cat===active)),[active,catalog]);
  const toggleWish=id=>setWish(w=>w.includes(id)?w.filter(x=>x!==id):[...w,id]);
@@ -66,14 +68,40 @@ function App(){
   </main>
  }</SiteLayout>
 }
+function readCollectionPage(){
+ const value=Number(new URLSearchParams(location.search).get('page'));
+ return Number.isSafeInteger(value)&&value>0?value:1;
+}
 function CollectionPage(){
  const slug=decodeURIComponent(location.pathname.split('/').filter(Boolean)[1]||'all');
  const category=slug==='all'?'Tất cả':cats.map(([name])=>name).find(name=>categorySlug(name)===slug);
  const catalogAll=readStore('techzone_products',products).filter(p=>p.active!==false&&(category==='Tất cả'||p.cat===category));
+ const pageSize=20;
+ const [requestedPage,setPage]=useState(readCollectionPage);
+ const page=Math.min(requestedPage,Math.ceil(catalogAll.length/pageSize)||1);
+ const start=(page-1)*pageSize;
+ const visible=catalogAll.slice(start,start+pageSize);
+ useEffect(()=>{
+  const onBack=()=>setPage(readCollectionPage());
+  window.addEventListener('popstate',onBack);
+  return ()=>window.removeEventListener('popstate',onBack);
+ },[]);
+ function changePage(next){
+  const url=new URL(location.href);
+  if(next===1)url.searchParams.delete('page');
+  else url.searchParams.set('page',next);
+  history.pushState(null,'',url);
+  setPage(next);
+  window.scrollTo(0,0);
+ }
  const[added,setAdded]=useState([]);
  const add=p=>{addToStoredCart(p);setAdded(ids=>ids.includes(p.id)?ids:[...ids,p.id])};
  if(!category)return <SiteLayout products={products}><main className="collection-page"><div className="checkout-empty"><Box/><h2>Không tìm thấy danh mục</h2><a href="/">Về trang chủ</a></div></main></SiteLayout>;
- return <SiteLayout products={products}><main className="collection-page"><div className="product-breadcrumb"><a href="/">Trang chủ</a><ChevronRight/><b>{category}</b></div><div className="collection-heading"><div><span>COLLECTION</span><h1>{category==='Tất cả'?'Tất cả sản phẩm':category}</h1><p>{catalogAll.length} sản phẩm đang hiển thị</p></div><a href="/">← Về trang chủ</a></div>{catalogAll.length?<div className="product-grid collection-grid">{catalogAll.map(p=><article key={p.id} className="product-card-link" role="link" tabIndex={0} onClick={()=>location.href=`/product/${p.id}`} onKeyDown={e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();location.href=`/product/${p.id}`}}}><a className="visual product-link" href={`/product/${p.id}`}><img src={p.img} alt={p.name}/>{p.badge&&<span className={p.badge==='BÁN CHẠY'?'hot':''}>{p.badge}</span>}</a><small>{p.brand} • {p.cat}</small><h3><a className="product-name" href={`/product/${p.id}`}>{p.name}</a></h3><ProductSpecs product={p}/><div className="rating"><Star fill="currentColor"/> {p.rate||5} <span>({p.reviews||0} đánh giá)</span></div><div className="price"><b>{money(p.price)}</b>{p.old>p.price&&<del>{money(p.old)}</del>}</div><button className={`add ${added.includes(p.id)?'added':''}`} onClick={e=>{e.stopPropagation();add(p)}}>{added.includes(p.id)?<><Check/> Đã thêm vào giỏ</>:<><ShoppingCart/> Thêm vào giỏ</>}</button></article>)}</div>:<div className="collection-empty"><Box/><h2>Danh mục chưa có sản phẩm</h2><p>Sản phẩm mới sẽ sớm được cập nhật.</p></div>}</main></SiteLayout>;
+ return <SiteLayout products={products}><main className="collection-page"><div className="product-breadcrumb"><a href="/">Trang chủ</a><ChevronRight/><b>{category}</b></div><div className="collection-heading"><div><span>COLLECTION</span><h1>{category==='Tất cả'?'Tất cả sản phẩm':category}</h1><p>{catalogAll.length ? `Hiển thị ${start+1}–${start+visible.length} trong ${catalogAll.length} sản phẩm` : '0 sản phẩm'}</p></div><a href="/">← Về trang chủ</a></div>{catalogAll.length?<div className="product-grid collection-grid">{visible.map(p=><article key={p.id} className="product-card-link" role="link" tabIndex={0} onClick={()=>location.href=`/product/${p.id}`} onKeyDown={e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();location.href=`/product/${p.id}`}}}><a className="visual product-link" href={`/product/${p.id}`}><img src={p.img} alt={p.name}/>{p.badge&&<span className={p.badge==='BÁN CHẠY'?'hot':''}>{p.badge}</span>}</a><small>{p.brand} • {p.cat}</small><h3><a className="product-name" href={`/product/${p.id}`}>{p.name}</a></h3><ProductSpecs product={p}/><div className="rating"><Star fill="currentColor"/> {p.rate||5} <span>({p.reviews||0} đánh giá)</span></div><div className="price"><b>{money(p.price)}</b>{p.old>p.price&&<del>{money(p.old)}</del>}</div><button className={`add ${added.includes(p.id)?'added':''}`} onClick={e=>{e.stopPropagation();add(p)}}>{added.includes(p.id)?<><Check/> Đã thêm vào giỏ</>:<><ShoppingCart/> Thêm vào giỏ</>}</button></article>)}</div>:<div className="collection-empty"><Box/><h2>Danh mục chưa có sản phẩm</h2><p>Sản phẩm mới sẽ sớm được cập nhật.</p></div>}
+ {catalogAll.length>pageSize&&<nav aria-label="Phân trang sản phẩm" style={{display:'flex',justifyContent:'center',marginTop:32}}>
+  <Pagination current={page} total={catalogAll.length} pageSize={pageSize} showSizeChanger={false} responsive showLessItems onChange={changePage}/>
+ </nav>}
+ </main></SiteLayout>;
 }
 function ProductDetailsPage(){
  const catalog=(()=>{try{return JSON.parse(localStorage.getItem('techzone_products'))||products}catch{return products}})();
@@ -212,6 +240,7 @@ function ProfilePage(){
    {success&&<div className="profile-success">{success}</div>}
    <button className="place-order profile-save" disabled={saving} type="submit">{saving?'ĐANG LƯU...':'LƯU THAY ĐỔI'}</button>
   </section></form>}
+  <Personalization/>
  </main></ConsumerHeader>
 }
 function AddressBookPage(){
@@ -233,12 +262,14 @@ function AddressBookPage(){
 }
 function ConsumerHeader({children,showFooter=false}){return <SiteLayout products={products} showFooter={showFooter}>{children}</SiteLayout>}
 function CategoryPage({title,description,icon:Icon,filterCat}){
- const catalog=readStore('techzone_products',products).filter(p=>p.active!==false&&(filterCat?p.cat===filterCat:true));
+ const categories=Array.isArray(filterCat)?filterCat:[filterCat];
+ const catalog=readStore('techzone_products',products).filter(p=>p.active!==false&&(!filterCat||categories.includes(p.cat)));
+ if(Array.isArray(filterCat))catalog.sort((a,b)=>categories.indexOf(a.cat)-categories.indexOf(b.cat));
  const[added,setAdded]=useState([]);
  const add=p=>{addToStoredCart(p);setAdded(ids=>ids.includes(p.id)?ids:[...ids,p.id])};
  return <SiteLayout products={products}><main className="category-page"><div className="category-hero"><div className="category-hero-content"><Icon size={48}/><h1>{title}</h1><p>{description}</p><span>{catalog.length} sản phẩm</span></div></div><div className="category-products"><div className="product-grid">{catalog.map(p=><article key={p.id} className="product-card-link" role="link" tabIndex={0} onClick={()=>location.href=`/product/${p.id}`} onKeyDown={e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();location.href=`/product/${p.id}`}}}><a className="visual product-link" href={`/product/${p.id}`}><img src={p.img} alt={p.name}/>{p.badge&&<span className={p.badge==='BÁN CHẠY'?'hot':''}>{p.badge}</span>}</a><small>{p.brand} • {p.cat}</small><h3><a className="product-name" href={`/product/${p.id}`}>{p.name}</a></h3><ProductSpecs product={p}/><div className="rating"><Star fill="currentColor"/> {p.rate||5} <span>({p.reviews||0} đánh giá)</span></div><div className="price"><b>{money(p.price)}</b>{p.old>p.price&&<del>{money(p.old)}</del>}</div><button className={`add ${added.includes(p.id)?'added':''}`} onClick={e=>{e.stopPropagation();add(p)}}>{added.includes(p.id)?<><Check/> Đã thêm vào giỏ</>:<><ShoppingCart/> Thêm vào giỏ</>}</button></article>)}</div></div></main></SiteLayout>;
 }
-function PcGamingPage(){return <CategoryPage title="PC GAMING" description="Linh kiện gaming cao cấp cho trải nghiệm chơi game đỉnh cao" icon={Gamepad} filterCat="VGA"/>;}
+function PcGamingPage(){return <CategoryPage title="PC GAMING" description="PC nguyên bộ và card đồ họa chơi game" icon={Gamepad} filterCat={['PC','VGA']}/>;}
 function LaptopPage(){return <CategoryPage title="LAPTOP" description="Các dòng laptop từ văn phòng đến gaming, đáp ứng mọi nhu cầu" icon={Laptop}/>;}
 function MonitorPage(){return <CategoryPage title="MÀN HÌNH" description="Màn hình chất lượng cao cho gaming và thiết kế chuyên nghiệp" icon={Monitor}/>;}
 function AccessoriesPage(){return <CategoryPage title="PHỤ KIỆN" description="Phụ kiện và thiết bị ngoại vi hoàn thiện hệ thống của bạn" icon={Wrench}/>;}

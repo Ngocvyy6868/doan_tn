@@ -17,30 +17,33 @@ from core.advisor.catalog import category, fold
 from core.models import Category, Product
 
 SPEC_KEYS = {
+    'pc': ('CPU', 'Mainboard', 'RAM', 'SSD', 'PSU', 'Case'),
     'cpu': ('socket', 'cores', 'threads', 'boost_ghz', 'tdp_w', 'has_igpu', 'stock_cooler'),
     'mainboard': ('socket', 'chipset', 'form_factor', 'ram_type', 'ram_slots', 'max_ram_gb', 'm2_slots'),
     'ram': ('ram_type', 'capacity_gb', 'modules', 'speed_mhz'),
     'gpu': ('chip', 'vram_gb', 'tdp_w', 'length_mm'),
     'cooler': ('cooler_type', 'sockets', 'height_mm', 'tdp_w'),
     'ssd': ('interface', 'capacity_gb', 'pcie_gen'),
+    'external_drive': ('drive_type', 'capacity_gb'),
     'psu': ('watt', 'efficiency', 'modular'),
     'case': ('supported_mb', 'max_gpu_length_mm', 'max_cooler_height_mm'),
     'license': (),
     **{cat: () for cat in ('hdd', 'fan', 'monitor', 'keyboard', 'mouse', 'headphones',
                            'optical_drive', 'network_adapter', 'fan_controller', 'expansion_card')},
 }
-LABELS = {'cpu': 'CPU', 'mainboard': 'Mainboard', 'ram': 'RAM', 'gpu': 'VGA',
+LABELS = {'pc': 'PC', 'cpu': 'CPU', 'mainboard': 'Mainboard', 'ram': 'RAM', 'gpu': 'VGA',
           'cooler': 'Tản nhiệt', 'ssd': 'SSD', 'psu': 'Nguồn', 'case': 'Case', 'license': 'Bản quyền'}
 LABELS.update({cat: 'Thiết bị ngoại vi' for cat in (
     'expansion_card', 'keyboard', 'headphones', 'monitor', 'network_adapter', 'optical_drive', 'mouse')})
 LABELS.update({cat: 'Tản nhiệt' for cat in ('fan', 'fan_controller')})
+LABELS['external_drive'] = 'Ổ cứng gắn ngoài'
 
 NUMERIC = {'cores', 'threads', 'base_ghz', 'boost_ghz', 'tdp_w', 'ram_slots', 'max_ram_gb', 'm2_slots',
            'capacity_gb', 'modules', 'speed_mhz', 'cas_latency', 'vram_gb', 'length_mm', 'height_mm',
            'radiator_mm', 'pcie_gen', 'watt', 'max_gpu_length_mm', 'max_cooler_height_mm', 'airflow_cfm',
            'diameter_mm', 'pack_quantity', 'rpm', 'refresh_hz', 'diagonal_inches'}
 BOOLEAN = {'has_igpu', 'stock_cooler', 'modular'}
-LISTS = {'sockets', 'supported_mb', 'connectivity'}
+LISTS = {'sockets', 'supported_mb', 'connectivity', 'radiator_sizes_mm'}
 ALL_SPEC_KEYS = {k for keys in SPEC_KEYS.values() for k in keys} | NUMERIC | BOOLEAN | LISTS | {'resolution'}
 TRUE, FALSE = {'true', '1', 'co', 'yes', 'x'}, {'false', '0', 'khong', 'no'}
 RAM_TYPES = {'DDR3', 'DDR4', 'DDR5'}
@@ -212,6 +215,10 @@ def prepare(item, seen):
     if item.get('sku'):
         payload['sku'] = str(item['sku']).strip()
     specs = normalize_specs(cat, specs)
+    if cat == 'pc':
+        if any(not isinstance(value, str) or not value for value in specs.values()):
+            raise Invalid('Thông số PC nguyên bộ phải là chuỗi có nội dung')
+        payload['attributes'] = [{'name': name, 'value': value} for name, value in specs.items()]
     # CSV có đủ cột của mọi nhóm: bỏ cột trống không thuộc nhóm này để specs gọn.
     specs = {k: v for k, v in specs.items() if v is not None or k in SPEC_KEYS[cat]}
     if cat == 'cpu' and specs.get('tdp_w') is None:

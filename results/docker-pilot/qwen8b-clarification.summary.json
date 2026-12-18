@@ -1,0 +1,30 @@
+{
+  "model": "qwen3:8b",
+  "selector": "rules",
+  "hyde": "combined",
+  "reranker": true,
+  "embedding_model": "BAAI/bge-m3",
+  "dataset_sha256": "2b904b7cb2edc450e6cb10101ae4da809d8c4d462ce80e1abfc0f30596dbf58f",
+  "catalog_sha256": "e390c4324f1f7ecbdda767636e66f57743d510caa9aaa8c5c14737a7f6ba12d5",
+  "catalog_size": 228,
+  "label_statuses": {
+    "draft": 1
+  },
+  "cases": 1,
+  "field_f1": {
+    "gom_man_hinh_phim_chuot": null,
+    "hang_cpu": 1.0,
+    "ngan_sach": 1.0,
+    "gom_ban_quyen": null,
+    "muc_dich": null
+  },
+  "compatibility_error_rate": null,
+  "budget_within_5pct_rate": null,
+  "budget_not_exceeded_rate": null,
+  "stock_compliance_rate": null,
+  "clarification_accuracy": 1.0,
+  "retrieval_map": null,
+  "retrieval_id_recall": null,
+  "mean_latency_ms": 23110,
+  "p95_latency_ms": 23110
+}

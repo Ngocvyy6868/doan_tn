@@ -1,0 +1,52 @@
+{
+  "pc_id": "mygear-pc-10595",
+  "description": "Phương án bán lẻ tương đương cấu hình MyGear, không phải danh sách mã OEM. Đơn giá VND tại thời điểm nhập.",
+  "parts": [
+    {
+      "id": "cpu-100-100000719wof",
+      "quantity": 1,
+      "price": 21438400
+    },
+    {
+      "id": "gpu-rog-astral-rtx5080-o16g-gaming",
+      "quantity": 1,
+      "price": 48990000
+    },
+    {
+      "id": "cooler-arctic-lf-iii-pro-420",
+      "quantity": 1,
+      "price": 3990000
+    },
+    {
+      "id": "license-kw9-00632",
+      "quantity": 1,
+      "price": 3058000
+    },
+    {
+      "id": "gvn-mb-asus-rog-strix-x870-f-gaming-wifi-ddr5",
+      "quantity": 1,
+      "price": 13490000
+    },
+    {
+      "id": "pcpp-hRQcCJ",
+      "quantity": 1,
+      "price": 36399740
+    },
+    {
+      "id": "ssd-mz-v9s1t0bw",
+      "quantity": 2,
+      "price": 7690000
+    },
+    {
+      "id": "gvn-psu-msi-mag-a1000gl-pcie5-80-plus-gold-full-modular-1000w",
+      "quantity": 1,
+      "price": 3990000
+    },
+    {
+      "id": "kcc-case-4284",
+      "quantity": 1,
+      "price": 9090000
+    }
+  ],
+  "total": 155826140
+}

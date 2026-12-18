@@ -7,6 +7,8 @@ Experiments (đề cương 3.4.4):
        (và --embedding-model BAAI/bge-m3 để so cùng kho vector trong bộ nhớ)
   TN4  --selector llm
 """
+from collections import Counter
+import hashlib
 import json
 import statistics
 from pathlib import Path
@@ -55,10 +57,12 @@ class Command(BaseCommand):
         parser.add_argument('--embedding-model', help='Đổi model embedding; dùng kho vector trong bộ nhớ (TN3).')
         parser.add_argument('--selector', choices=('rules', 'llm'), default='rules')
         parser.add_argument('--limit', type=int, help='Chỉ chạy N mẫu đầu (chạy thử).')
+        parser.add_argument('--audit-labels', action='store_true', help='Đối chiếu nhãn với catalog, không gọi model.')
 
     def handle(self, *args, **options):
         try:
-            cases = [json.loads(line) for line in Path(options['dataset']).read_text(encoding='utf-8-sig').splitlines() if line.strip()]
+            dataset = Path(options['dataset']).read_bytes()
+            cases = [json.loads(line) for line in dataset.decode('utf-8-sig').splitlines() if line.strip()]
         except (ValueError, OSError) as exc:
             raise CommandError('Không đọc được dataset JSONL.') from exc
         if not cases or any(not isinstance(c.get('messages'), list) or not c['messages'] or
@@ -66,9 +70,42 @@ class Command(BaseCommand):
             raise CommandError('Mỗi mẫu cần messages là danh sách tin nhắn không rỗng.')
         if options['limit']:
             cases = cases[:options['limit']]
-        catalog = [adapt(p) for p in Product.objects.select_related('category').defer('embedding')]
+        catalog = [adapt(p) for p in Product.objects.select_related('category').defer('embedding').order_by('id')]
         catalog = [p for p in catalog if available(p)]
         by_id = {p['id']: p for p in catalog}
+        provenance = {
+            'dataset_sha256': hashlib.sha256(dataset).hexdigest(),
+            'catalog_sha256': hashlib.sha256('\n'.join(p['id'] + '\t' + context_text(p) for p in catalog).encode()).hexdigest(),
+            'catalog_size': len(catalog),
+            'label_statuses': dict(Counter(case.get('label_status', 'unknown') for case in cases)),
+        }
+        if options['audit_labels']:
+            audit = {
+                **provenance,
+                'cases_by_group': dict(Counter(case.get('group', 'unknown') for case in cases)),
+                'missing_relevance_labels': [
+                    case['id'] for case in cases
+                    if case.get('group') in ('complete', 'lookup') and not case.get('relevant_product_ids')
+                ],
+                'unavailable_reference_ids': {
+                    case['id']: missing
+                    for case in cases
+                    if (missing := sorted(set(case.get('relevant_product_ids', [])) - by_id.keys()))
+                },
+                'optional_only_clarification_cases': [
+                    case['id'] for case in cases
+                    if case.get('expect_clarification') and all(
+                        case.get('requirements', {}).get(key) is not None for key in ('ngan_sach', 'muc_dich')
+                    )
+                ],
+            }
+            output = Path(options['output'])
+            output.parent.mkdir(parents=True, exist_ok=True)
+            output.write_text(json.dumps(audit, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+            self.stdout.write(f'Label audit: {output}')
+            return
+        if not catalog:
+            raise CommandError('Catalog chưa có sản phẩm đang bán đủ giá và tồn kho để chạy thực nghiệm.')
         overrides = dict(OLLAMA_MODEL=options['model'], ADVISOR_HYDE=not options['no_hyde'],
                          ADVISOR_HYDE_MODE=options['hyde_mode'], ADVISOR_RERANK=not options['no_reranker'])
         if options['embedding_model']:
@@ -137,7 +174,7 @@ class Command(BaseCommand):
             f1[field] = 2 * tp / (2 * tp + fp + fn) if 2 * tp + fp + fn else None
         precisions = [r['retrieval_average_precision'] for r in rows if r['retrieval_average_precision'] is not None]
         recalls = [r['retrieval_id_recall'] for r in rows if r['retrieval_id_recall'] is not None]
-        summary = {**config, 'cases': len(rows), 'field_f1': f1,
+        summary = {**config, **provenance, 'cases': len(rows), 'field_f1': f1,
                    'compatibility_error_rate': rate(rows, 'has_compatibility_error'),
                    'budget_within_5pct_rate': rate(rows, 'budget_within_5pct'),
                    'budget_not_exceeded_rate': rate(rows, 'budget_not_exceeded'),

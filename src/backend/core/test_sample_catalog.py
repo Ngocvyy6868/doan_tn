@@ -55,6 +55,15 @@ class CatalogImportValidationTests(TestCase):
     def invoke(self, items, **options):
         self.invoke_file('catalog.json', json.dumps(items, ensure_ascii=False), **options)
 
+    def test_pc_is_one_product_with_cpu_attribute(self):
+        specs = dict(CPU='AMD Ryzen 9 9950X3D2', Mainboard='X870E', RAM='64GB',
+                     VGA='RTX 5090', SSD='1TB', PSU='1600W', Case='GR20')
+        self.invoke([dict(id='th024', cat='pc', name='Hera TH024', price=389000000, stock=1, specs=specs)])
+        product = Product.objects.get(external_id='th024')
+        self.assertEqual(product.category.name, 'PC')
+        self.assertEqual(adapt(product)['specs'], specs)
+        self.assertIn({'name': 'CPU', 'value': specs['CPU']}, product.payload['attributes'])
+
     def test_values_are_normalized_for_rules(self):
         self.invoke([
             dict(id='cpu', cat='cpu', name='CPU', price='2.990.000₫', stock=3, specs=self.CPU_SPECS),

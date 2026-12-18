@@ -1,0 +1,32 @@
+[
+  {
+    "id": "pv-office-a50257-261001813",
+    "retailer": "Phong Vũ",
+    "retailer_sku": "261001813",
+    "name": "PC PV Pro Office MT A50257",
+    "purpose": "van_phong",
+    "source_url": "https://phongvu.vn/pc-phong-vu-pro-office-mt-a30257-ryzen-5-3400g-16gb-ddr4-ssd-256gb-m-2-nvme--s261001813",
+    "observed_on": "2026-12-15",
+    "user_reported_price_approx_vnd": 9000000,
+    "listed_bundle_price_vnd": 9490000,
+    "availability_display": "Liên hệ",
+    "stock_quantity": null,
+    "operating_system_in_base_configuration": "Free DOS",
+    "parts": [
+      {"category": "cpu", "name": "AMD Ryzen 5 3400G", "socket": "AM4", "integrated_graphics": true},
+      {"category": "mainboard", "name": "ASUS PRIME A520M-K", "socket": "AM4"},
+      {"category": "ram", "name": "Team DDR4-3200", "capacity_gb": 16, "modules": 1, "speed_mhz": 3200},
+      {"category": "ssd", "name": "Kingmax AX4480", "capacity_gb": 256, "form_factor": "M.2 2280", "interface": "nvme", "pcie_gen": 4},
+      {"category": "psu", "name": "MIK SPOWER 500", "watt": 500},
+      {"category": "case", "name": "MIK Phong Vu Office", "form_factor": "Micro ATX"}
+    ],
+    "compatibility": {
+      "cpu_supported_since_bios": "2803",
+      "cpu_support_url": "https://www.asus.com/supportonly/prime%20a520m-k/helpdesk_cpu/",
+      "mainboard_m2_max_pcie_gen": 3,
+      "mainboard_specs_url": "https://www.asus.com/motherboards-components/motherboards/prime/prime-a520m-k/techspec/"
+    },
+    "pricing_note": "Giá ghi nhận là giá cả bộ hiển thị trên trang sản phẩm. Quà tặng và các lựa chọn khuyến mãi hiển thị riêng, cần xác nhận với nhà bán lẻ trước khi tính vào tổng chi phí.",
+    "use": "Mốc giá thị trường cho cấu hình văn phòng, lưu riêng với catalog linh kiện bán lẻ và bộ hội thoại gán nhãn."
+  }
+]

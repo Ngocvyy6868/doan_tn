@@ -87,14 +87,14 @@ def hybrid_search(query, hypothetical, catalog):
     by_id = {p['id']: p for p in catalog}
     if not by_id:
         return [], {'mode': 'empty'}
-    if connection.vendor != 'postgresql':
-        if settings.ADVISOR_RETRIEVAL != 'lexical':
-            from ..chat_service import ChatUnavailable
-            raise ChatUnavailable('Truy xuất vector cần PostgreSQL + pgvector.')
+    if settings.ADVISOR_RETRIEVAL == 'lexical':
         from .catalog import fold
         terms = set(fold(query).split())
         ranked = sorted(catalog, key=lambda p: (-len(terms & set(fold(search_text(p)).split())), p['id']))
         return [p['id'] for p in ranked[:40]], {'mode': 'lexical-test'}
+    if connection.vendor != 'postgresql':
+        from ..chat_service import ChatUnavailable
+        raise ChatUnavailable('Truy xuất vector cần PostgreSQL + pgvector.')
     vector = combined_vector(query, hypothetical)
     ceiling = max(p['price'] for p in catalog)
     if settings.ADVISOR_VECTOR_STORE == 'memory':

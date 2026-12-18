@@ -5,6 +5,7 @@ import {
   Plus, Minus, X, ShieldCheck, ArrowRight,
 } from 'lucide-react';
 import Builder from './PcBuilder.jsx';
+import {track, useShoppingActivity} from './Personalization.jsx';
 
 const apiBaseUrl = import.meta.env.VITE_API_BASE_URL || 'http://localhost:8000/api';
 
@@ -56,6 +57,7 @@ export const addToStoredCart = (product) => {
     ? cart.map((x) => (x.id === product.id ? { ...x, q: Math.min(x.q + 1, limit) } : x))
     : [...cart, { ...product, q: 1 }];
   writeStore('techzone_cart', next);
+  if (!found || found.q < limit) track('CART_ADD', {ids:[String(product.id)]});
   window.dispatchEvent(new CustomEvent('techzone:cart'));
   return next;
 };
@@ -100,6 +102,7 @@ export default function SiteLayout({ children, products = [], showFooter = true 
     }
   });
   const [accountMenu, setAccountMenu] = useState(false);
+  useShoppingActivity(account);
   const [query, setQuery] = useState('');
   const [cart, setCart] = useState(() => readStore('techzone_cart', []));
   const [drawer, setDrawer] = useState(false);
@@ -142,6 +145,8 @@ export default function SiteLayout({ children, products = [], showFooter = true 
   );
 
   const add = (p) => {
+    if ((cart.find(item => item.id === p.id)?.q || 0) < (p.stock ?? 99))
+      track('CART_ADD', {ids:[String(p.id)]});
     setCart((c) => {
       const f = c.find((x) => x.id === p.id);
       const limit = Number.isFinite(p.stock) ? p.stock : 99;
@@ -218,17 +223,22 @@ export default function SiteLayout({ children, products = [], showFooter = true 
           </b>
         </a>
         <div className="search-container">
-          <div className="search">
+          <form className="search" onSubmit={event => {
+            event.preventDefault();
+            if (!query.trim()) return;
+            if (searchResults.length) track('SEARCH', {ids:searchResults.map(p => String(p.id))});
+            location.href = '/collections/all';
+          }}>
             <Search size={20} />
             <input
               value={query}
               onChange={(e) => setQuery(e.target.value)}
               placeholder="Bạn cần tìm linh kiện gì?"
             />
-            <button type="button" onClick={() => query && (location.href = `/collections/all`)}>
+            <button type="submit">
               Tìm kiếm
             </button>
-          </div>
+          </form>
           {query.length > 0 && (
             <div className="search-dropdown">
               {searchResults.length > 0 ? (
@@ -237,6 +247,7 @@ export default function SiteLayout({ children, products = [], showFooter = true 
                     key={`${p.id}-${index}`}
                     href={`/product/${p.id}`}
                     className="search-result-item"
+                    onClick={() => track('SEARCH', {ids:[String(p.id)]})}
                   >
                     <img src={p.img} alt={p.name} />
                     <div>
@@ -275,6 +286,7 @@ export default function SiteLayout({ children, products = [], showFooter = true 
                   <User />
                   Thông tin cơ bản
                 </a>
+                <a href="/profile#personalization"><ShieldCheck/>Cá nhân hóa tư vấn</a>
                 <a href="/addresses">
                   <MapPin />
                   Sổ địa chỉ

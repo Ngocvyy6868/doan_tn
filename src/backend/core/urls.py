@@ -1,4 +1,5 @@
 from django.urls import path
+from .personalization import activity
 from .advisor_views import sessions, validate_build
 from .customer_views import customer_orders, admin_session
 from .crm_views import customer_events, customer_notes, customer_profile, customer_tasks
@@ -22,6 +23,7 @@ urlpatterns = [
     path('product-images/<int:image_id>/', product_image, name='product-image'),
     path('admin/product-attributes/<int:attribute_id>/', edit_product_attribute, name='edit-product-attribute'),
     path('chat/', chat, name='chat'),
+    path('account/personalization/', activity, name='personalization'),
     path('chat/sessions/', sessions, name='chat-sessions'),
     path('chat/sessions/<int:session_id>/', sessions, name='chat-session-detail'),
     path('advisor/validate/', validate_build, name='advisor-validate'),

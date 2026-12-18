@@ -1,0 +1,244 @@
+[
+  {
+    "id": "pv-cpu-19070059",
+    "sku": "PV-19070059",
+    "name": "AMD Ryzen 3 3200G MPK",
+    "brand": "AMD",
+    "category": "cpu",
+    "price": 1790000,
+    "stock": 1,
+    "img": "https://lh3.googleusercontent.com/6dciu6CULkxipbQVVdSszM2yMWp4TbErK60MCJcv3b1V1Yw_kse6RahHaxuU2btIob9teAvjEJmwrTesjA",
+    "description": "Nguồn giá và ảnh từ trang đã lưu: https://phongvu.vn/cpu-amd-ryzen-3-3200g-3-6-ghz-up-to-4ghz--s19070059\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "socket": "AM4",
+      "cores": 4,
+      "threads": 4,
+      "base_ghz": 3.6,
+      "boost_ghz": 4,
+      "tdp_w": 65,
+      "has_igpu": true,
+      "stock_cooler": true
+    },
+    "old": 2390000
+  },
+  {
+    "id": "pv-cpu-240602358",
+    "sku": "PV-240602358",
+    "name": "AMD Ryzen 5 5500GT MPK",
+    "brand": "AMD",
+    "category": "cpu",
+    "price": 3890000,
+    "stock": 1,
+    "img": "https://lh3.googleusercontent.com/gqw0RoQup8jA1MD3v99NcWqu3i_GIe-nOveU_kpYQF2zIsfKRgXK7nI8KB1cPKYmwxAAGfNndKTIVqjjU00jNHMQso2_lyDqKA=s0",
+    "description": "Nguồn giá và ảnh từ trang đã lưu: https://phongvu.vn/cpu-amd-ryzen-5-5500gt-3-6ghz-boost-to-4-4ghz--s240602358\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "socket": "AM4",
+      "cores": 6,
+      "threads": 12,
+      "base_ghz": 3.6,
+      "boost_ghz": 4.4,
+      "tdp_w": 65,
+      "has_igpu": true,
+      "stock_cooler": true
+    },
+    "old": 4190000
+  },
+  {
+    "id": "pv-cpu-220800024",
+    "sku": "PV-220800024",
+    "name": "AMD Ryzen 5 5500",
+    "brand": "AMD",
+    "category": "cpu",
+    "price": 2549000,
+    "stock": 1,
+    "img": "https://lh3.googleusercontent.com/03fftFx3cCo6QD_PSewhuq-2yDZcas_9E1KxVHGnPFBQkVXybls3ZNZHNXPWzFuMWEEy-cjClt3me-jsvDkYQWRT1sepU7A",
+    "description": "Nguồn giá và ảnh từ trang đã lưu: https://phongvu.vn/cpu-amd-ryzen-5-5500-3-6-ghz-boost-to-4-2-ghz--s220800024\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "socket": "AM4",
+      "cores": 6,
+      "threads": 12,
+      "base_ghz": 3.6,
+      "boost_ghz": 4.2,
+      "tdp_w": 65,
+      "has_igpu": false,
+      "stock_cooler": true
+    },
+    "old": 3290000
+  },
+  {
+    "id": "pv-cpu-260305615",
+    "sku": "PV-260305615",
+    "name": "AMD Ryzen 5 7500F Tray",
+    "brand": "AMD",
+    "category": "cpu",
+    "price": 3790000,
+    "stock": 1,
+    "img": "https://lh3.googleusercontent.com/apKlItnk5zVLHxNJDNLClzYGeMIUj4E5cxmfvallbnoQwf4vC0kKvMRU4llIqZFLpPGvggd7Q-N9LSGaNRxbFE70VMP-yR9T",
+    "description": "Nguồn giá và ảnh từ trang đã lưu: https://phongvu.vn/cpu-amd-ryzen-5-7500f-tray--s260305615\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "socket": "AM5",
+      "cores": 6,
+      "threads": 12,
+      "base_ghz": 3.7,
+      "boost_ghz": 5,
+      "tdp_w": 65,
+      "has_igpu": false,
+      "stock_cooler": false
+    },
+    "old": 4990000
+  },
+  {
+    "id": "pv-cpu-211208127",
+    "sku": "PV-211208127",
+    "name": "Intel Core i3-12100F",
+    "brand": "Intel",
+    "category": "cpu",
+    "price": 2749000,
+    "stock": 1,
+    "img": "https://lh3.googleusercontent.com/NZdYMEdMAqsThjgpo4XGHf4AkCUwJz37pOTiwINmWU5PNp-3KF9lJO_2VSHB84BZB3b60BK6YMlE-uWavk_KIe8glHdKLkNCrA",
+    "description": "Nguồn giá và ảnh từ trang đã lưu: https://phongvu.vn/cpu-intel-core-i3-12100f-4-nhan-8-luong-boost-toi-da-4-3-ghz-12mb-1700--s211208127\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "socket": "LGA1700",
+      "cores": 4,
+      "threads": 8,
+      "base_ghz": 3.3,
+      "boost_ghz": 4.3,
+      "tdp_w": 58,
+      "has_igpu": false,
+      "stock_cooler": true
+    },
+    "old": 3490000
+  },
+  {
+    "id": "pv-case-220101744",
+    "sku": "PV-220101744",
+    "name": "Xigmatek XA-22 ATX EN47567",
+    "brand": "Xigmatek",
+    "category": "case",
+    "price": 399000,
+    "stock": 1,
+    "img": "https://lh3.googleusercontent.com/Frsl-aWvH6H2x3OwiiiC0WDAk-x3_mQvn3zifMD-F9Hg4hwvgIzoOsLO2fuK3GHAprJppnmFIWZAxFtZ6KAI7j7osDSJ7PL8EQ",
+    "description": "Nguồn giá và ảnh từ trang đã lưu: https://phongvu.vn/thung-may-case-xigmatek-xa-22-atx-en47567--s220101744\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Micro ATX",
+        "Mini ITX",
+        "ATX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": null
+    },
+    "old": 499000
+  },
+  {
+    "id": "pv-case-250906233",
+    "sku": "PV-250906233",
+    "name": "Magic Cubi M Elite Black",
+    "brand": "Magic",
+    "category": "case",
+    "price": 550000,
+    "stock": 1,
+    "img": "https://lh3.googleusercontent.com/O-exFfOMF07BveArJUyd-oKQ5kqNKcyG9w2obgoHBlxORoXCUpCAahjCR4HSm27zvfMUQkew_Atfd2jz9e-2ea4ioEWo0SY54w",
+    "description": "Nguồn giá và ảnh từ trang đã lưu: https://phongvu.vn/case-may-tinh-magic-cubi-m-elite-black--s250906233\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Micro ATX",
+        "Mini ITX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": null
+    },
+    "old": 990000
+  },
+  {
+    "id": "pv-case-260501470",
+    "sku": "PV-260501470",
+    "name": "Xigmatek Moon ML DGT Đen EN49699",
+    "brand": "Xigmatek",
+    "category": "case",
+    "price": 990000,
+    "stock": 1,
+    "img": "https://lh3.googleusercontent.com/SxjYoeUyHBTvA052A_Dz37ZGa1E4nllidMk70IkpfaxlASmtxpOv5kuym-IPPvy5o3C8qVTKJ8ojixlgQIj8PQf_Os3gBhc3WQ",
+    "description": "Nguồn giá và ảnh từ trang đã lưu: https://phongvu.vn/case-may-tinh-xigmatek-moon-ml-dgt-den-en49699--s260501470\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "supported_mb": [
+        "Micro ATX",
+        "Mini ITX"
+      ],
+      "max_gpu_length_mm": null,
+      "max_cooler_height_mm": 175
+    },
+    "old": 1090000
+  },
+  {
+    "id": "pv-psu-221201191",
+    "sku": "PV-221201191",
+    "name": "DeepCool DA500 500W 80 Plus Bronze",
+    "brand": "DeepCool",
+    "category": "psu",
+    "price": 899000,
+    "stock": 1,
+    "img": "https://lh3.googleusercontent.com/nTT0SMrV19zegTSUROx1INJmQgJq42ilgebZWrJbGZhNXlxZyykbnJiF_aWQBcbxXZRPIj0Es0knTb_RDfxNaQiLg5OtGK7P3Q",
+    "description": "Nguồn giá và ảnh từ trang đã lưu: https://phongvu.vn/nguon-may-tinh-deepcool-da500-500w-80-plus-bronze--s221201191\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "watt": 500,
+      "efficiency": "80 Plus Bronze",
+      "modular": false
+    },
+    "old": 990000
+  },
+  {
+    "id": "kcc-psu-14808",
+    "sku": "KCC-14808",
+    "name": "VSP Delta P550 550W ATX Non Modular",
+    "brand": "VSP",
+    "category": "psu",
+    "price": 640000,
+    "stock": 1,
+    "img": "https://kccshop.vn/media/product/14808-ular-atx-_20260722160827_5_2dbfd924_main-kcc0912k.jpg",
+    "description": "Nguồn giá và ảnh từ trang đã lưu: https://kccshop.vn/nguon-may-tinh-vsp-delta-p550-550w-non-modular-atx/\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "watt": 550,
+      "efficiency": "75%",
+      "modular": false
+    },
+    "old": 720000
+  },
+  {
+    "id": "pv-ssd-261001278",
+    "sku": "PV-261001278",
+    "name": "Acer FA100 256GB M.2 2280 NVMe PCIe Gen3 x4",
+    "brand": "Acer",
+    "category": "ssd",
+    "price": 1290000,
+    "stock": 1,
+    "img": "https://lh3.googleusercontent.com/GJjNLAvEum0coaFsPitVdKTV70T__6JSnQrGXqx1Jr6iATbn66NskfEyakJMz00TN0RVxxr0P15ULPPLtam3UKDsnq88nQ5C=s0",
+    "description": "Nguồn giá và ảnh từ trang đã lưu: https://phongvu.vn/o-cung-gan-trong-ssd-acer-fa100-256gb-m-2-2280-nvme-pcie-gen3-x4--s261001278\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "interface": "nvme",
+      "capacity_gb": 256,
+      "pcie_gen": 3
+    },
+    "old": 1890000
+  },
+  {
+    "id": "pv-ram-250203236",
+    "sku": "PV-250203236",
+    "name": "TeamGroup Elite RAM laptop 8GB (1 x 8GB) DDR4 3200MHz SO-DIMM",
+    "brand": "TeamGroup",
+    "category": "ram",
+    "price": 2490000,
+    "stock": 1,
+    "img": "https://lh3.googleusercontent.com/GtIJpJ_cehj59N2mZfxbUJhyC6w0pwqenTi1KnIHxWMBcH1bLAxCU59YPdMtuxZ8swVpS4rHkUweJ521c4J0usIxjsGEzB4N",
+    "description": "Nguồn giá và ảnh từ trang đã lưu: https://phongvu.vn/ram-laptop-teamgroup-elite-8gb-ddr4-3200mhz--s250203236\nTồn kho giả lập cho catalog demo.",
+    "specs": {
+      "ram_type": "DDR4",
+      "capacity_gb": 8,
+      "modules": 1,
+      "speed_mhz": 3200,
+      "cas_latency": 22
+    },
+    "old": 3190000,
+    "active": false
+  }
+]

@@ -2,6 +2,27 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {isCompatibleCandidate,productWattage} from '../src/lib/compatibility.mjs';
 const rule={active:true,name:'Socket',source_category:'CPU',target_category:'Mainboard',source_attribute:'Socket',target_attribute:'Socket',operator:'equal'};
+test('7800X3D with only TDP in attributes can complete a build using imported specs',()=>{
+ const cpu={cat:'CPU',attributes:[{name:'TDP',value:120}],specs:{socket:'AM5'}};
+ const board={cat:'Mainboard',specs:{socket:'AM5',ram_type:'DDR5',ram_slots:4,form_factor:'Micro ATX'}};
+ const rules=[rule,...['CPU','Mainboard'].map(source_category=>({active:true,source_category,target_category:'RAM',source_attribute:'Thế hệ RAM hỗ trợ',target_attribute:'Thế hệ RAM',operator:'overlap'})),
+  {active:true,source_category:'Mainboard',target_category:'Case',source_attribute:'Kích thước',target_attribute:'Kích thước hỗ trợ',operator:'overlap'}];
+ const selected=[cpu];
+ const accepts=p=>isCompatibleCandidate(p,selected,rules);
+ assert.equal(accepts(board),true);
+ assert.equal(accepts({...board,specs:{socket:'AM4'}}),false);
+ assert.equal(accepts({cat:'RAM',specs:{ram_type:'DDR4'}}),false);
+ selected.push(board);
+ const ram={cat:'RAM',specs:{ram_type:'DDR5',modules:2}};
+ assert.equal(accepts(ram),true);
+ assert.equal(accepts({...ram,specs:{...ram.specs,ram_form_factor:'SO-DIMM'}}),false);
+ assert.equal(accepts({...ram,specs:{...ram.specs,modules:8}}),false);
+ selected.push(ram,{cat:'VGA',specs:{tdp_w:300}},{cat:'SSD'});
+ assert.equal(accepts({cat:'Nguồn',specs:{watt:550}}),false);
+ selected.push({cat:'Nguồn',specs:{watt:750}});
+ assert.equal(accepts({cat:'Case',specs:{supported_mb:['ATX','mATX']}}),true);
+ assert.equal(accepts({cat:'Case',specs:{supported_mb:['Mini-ITX']}}),false);
+});
 const item=(cat,socket,power)=>({cat,name:cat,attributes:[{name:'Socket',value:socket},{name:cat==='Nguồn'?'Công suất':'TDP',value:power}]});
 test('filter accepts matching sockets and hides mismatches or missing data',()=>{
  const selected=[item('CPU','AM5',100)];

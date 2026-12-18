@@ -1481,7 +1481,7 @@
         "AM5"
       ],
       "height_mm": null,
-      "tdp_w": null,
+      "tdp_w": 250,
       "airflow_cfm": 68.9,
       "radiator_mm": 360
     },
@@ -1493,6 +1493,10 @@
       {
         "name": "sockets",
         "value": "LGA1851, LGA1700, LGA1200, LGA1151, AM4, AM5"
+      },
+      {
+        "name": "tdp_w",
+        "value": "250"
       },
       {
         "name": "airflow_cfm",
@@ -1522,12 +1526,12 @@
       "spec_basis": "Tên sản phẩm nguồn và trang nhà sản xuất (data/pcpartpicker/specs.manual.json)",
       "stock_is_demo": true,
       "unknown_spec_keys": [
-        "height_mm",
-        "tdp_w"
+        "height_mm"
       ],
       "manual_spec_keys": [
         "radiator_mm",
-        "sockets"
+        "sockets",
+        "tdp_w"
       ]
     }
   },
@@ -3162,7 +3166,15 @@
       ],
       "max_gpu_length_mm": 450,
       "max_cooler_height_mm": 190,
-      "form_factor": "ATX Mid Tower"
+      "form_factor": "ATX Mid Tower",
+      "radiator_sizes_mm": [
+        "120",
+        "140",
+        "240",
+        "280",
+        "360",
+        "420"
+      ]
     },
     "attributes": [
       {
@@ -3180,6 +3192,10 @@
       {
         "name": "form_factor",
         "value": "ATX Mid Tower"
+      },
+      {
+        "name": "radiator_sizes_mm",
+        "value": "120, 140, 240, 280, 360, 420"
       }
     ],
     "source": {
@@ -3204,6 +3220,7 @@
       "manual_spec_keys": [
         "max_cooler_height_mm",
         "max_gpu_length_mm",
+        "radiator_sizes_mm",
         "supported_mb"
       ]
     }

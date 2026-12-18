@@ -28,9 +28,13 @@ class Command(BaseCommand):
                 vectors = embed([search_text(data) for _, data, _ in batch])
             except Exception as exc:
                 raise CommandError('Không nạp/nhúng được model embedding cục bộ.') from exc
+            if len(vectors) != len(batch):
+                raise CommandError('Số embedding nhận được không khớp số sản phẩm.')
             for (product, _, digest), vector in zip(batch, vectors):
                 # Do not attach old vectors if an admin edits the product during embedding.
                 count += Product.objects.filter(pk=product.pk, updated_at=product.updated_at).update(
                     embedding=vector, embedding_hash=digest)
-            self.stdout.write(f'  {min(start + BATCH, len(pending))}/{len(pending)}')
-        self.stdout.write(self.style.SUCCESS(f'Indexed {count} products.'))
+            if options['verbosity'] > 0:
+                self.stdout.write(f'  {min(start + BATCH, len(pending))}/{len(pending)}')
+        if count or options['verbosity'] > 0:
+            self.stdout.write(self.style.SUCCESS(f'Indexed {count} products.'))

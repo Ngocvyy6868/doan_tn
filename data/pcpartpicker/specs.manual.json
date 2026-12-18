@@ -1,5 +1,5 @@
 {
-  "_note": "Thông số bổ sung theo trang sản phẩm của nhà sản xuất cho các khóa dùng trong luật R1–R14. Giá trị null là nhà sản xuất không công bố. Cần đối chiếu lại trước khi dùng cho bán hàng thật.",
+  "_note": "Thông số bổ sung cho luật R1–R14. Công suất tản 250 W của Frozen Warframe 360 SE ARGB Black V2 là mức tham chiếu theo https://manuals.plus/asin/B0F62QC2CQ và https://business.walmart.com/ip/16774208579. Cỡ radiator của Helios II Hatsune Miku Edition theo https://rog.asus.com/cases/rog-strix-helios-ii-hatsune-miku-edition/spec/.",
   "pcpp-HcPgXL": {"socket": "LGA1200", "threads": 12, "boost_ghz": 4.8, "tdp_w": 125, "has_igpu": true, "stock_cooler": false},
   "pcpp-fPyH99": {"socket": "AM5", "threads": 16, "boost_ghz": 5.2, "tdp_w": 120, "has_igpu": true, "stock_cooler": false},
   "pcpp-3hyH99": {"socket": "AM5", "threads": 16, "boost_ghz": 5.0, "tdp_w": 120, "has_igpu": true, "stock_cooler": false},
@@ -19,7 +19,7 @@
 
   "pcpp-smDkcf": {"sockets": ["LGA1700", "LGA1200", "LGA1151", "AM4", "AM5"], "radiator_mm": 280},
   "pcpp-TtXV3C": {"sockets": ["LGA1851", "LGA1700", "AM4", "AM5"], "radiator_mm": 360},
-  "pcpp-g8pD4D": {"sockets": ["LGA1851", "LGA1700", "LGA1200", "LGA1151", "AM4", "AM5"], "radiator_mm": 360},
+  "pcpp-g8pD4D": {"sockets": ["LGA1851", "LGA1700", "LGA1200", "LGA1151", "AM4", "AM5"], "radiator_mm": 360, "tdp_w": 250},
   "pcpp-hmtCmG": {"sockets": ["LGA1200", "LGA1151", "LGA1150", "LGA1155", "AM4"], "height_mm": 159, "tdp_w": 150},
   "pcpp-vrh2FT": {"sockets": ["LGA1851", "LGA1700", "AM4", "AM5"], "radiator_mm": 360},
 
@@ -30,5 +30,5 @@
   "pcpp-HZPv6h": {"supported_mb": ["ATX", "Micro ATX", "Mini ITX"], "max_gpu_length_mm": 430, "max_cooler_height_mm": 170},
   "pcpp-3nTFf7": {"supported_mb": ["ATX", "Micro ATX", "Mini ITX"], "max_gpu_length_mm": 400, "max_cooler_height_mm": 175},
   "pcpp-8qFbt6": {"supported_mb": ["E-ATX", "ATX", "Micro ATX", "Mini ITX"], "max_gpu_length_mm": 455, "max_cooler_height_mm": 185},
-  "pcpp-pQxTwP": {"supported_mb": ["E-ATX", "ATX", "Micro ATX", "Mini ITX"], "max_gpu_length_mm": 450, "max_cooler_height_mm": 190}
+  "pcpp-pQxTwP": {"supported_mb": ["E-ATX", "ATX", "Micro ATX", "Mini ITX"], "max_gpu_length_mm": 450, "max_cooler_height_mm": 190, "radiator_sizes_mm": ["120", "140", "240", "280", "360", "420"]}
 }

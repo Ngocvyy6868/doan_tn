@@ -11,6 +11,7 @@ from .advisor.catalog import adapt, available
 from .advisor.pipeline import respond
 from .chat_service import ChatUnavailable, generate
 from .models import ChatMessage, ChatSession, Product
+from .personalization import interests
 
 logger = logging.getLogger(__name__)
 
@@ -79,7 +80,9 @@ def chat(request):
         # Database is durable source; cache speeds state reads and recovers after Redis eviction.
         state = cache.get(f'advisor-state:{session.pk}') or session.state
         try:
-            result, next_state = respond(data['message'].strip(), history, catalog, selected, state, generate, swap=swap)
+            preferences = [] if swap else interests(crm.customer_of(request.user), catalog)
+            result, next_state = respond(data['message'].strip(), history, catalog, selected, state, generate,
+                                         swap=swap, preferences=preferences)
         except ChatUnavailable as exc:
             return JsonResponse({'message': str(exc)}, status=503)
         except (ImportError, OSError, RuntimeError, ValueError) as exc:
@@ -92,6 +95,17 @@ def chat(request):
             ChatMessage.objects.create(session=session, role='assistant', text=result['answer'],
                                        data=result, latency_ms=result['latency_ms'])
         cache.set(f'advisor-state:{session.pk}', next_state, timeout=86400)
+        # Keep the activity hints out of persisted conversations and subsequent extraction prompts.
+        if preferences and result.get('stage') in ('clarification', 'recommendation'):
+            sheet = result['requirements']
+            limit = sheet.get('ngan_sach')
+            pool = result['products'] if result['stage'] == 'recommendation' else catalog
+            names = [p['name'] for key in preferences for p in pool if p['id'] == key
+                     and (not limit or p['price'] <= limit)
+                     and (p['cat'] != 'cpu' or sheet.get('hang_cpu') in
+                          (None, 'tuy_shop', (p.get('brand') or '').lower()))]
+            if names and not sheet.get('yeu_cau_khac') and not selected:
+                result['interest_names'] = names[:2]
         return JsonResponse(result)
     finally:
         cache.delete(lock_key)

@@ -22,10 +22,17 @@ def suits_group(p, group):
     return not WORKSTATION_GPU.search(fold(p.get('name', ''))) and (watt is None or watt >= MIN_GAMING_GPU_W)
 
 
-def _sort_key(p, retrieved):
+AI_PRIORITY = {'cpu': 'cores', 'mainboard': 'max_ram_gb', 'ram': 'capacity_gb',
+               'gpu': 'vram_gb', 'ssd': 'capacity_gb', 'cooler': 'tdp_w'}
+
+
+def _sort_key(p, retrieved, ai=False):
     # Nguồn: chọn công suất vừa đủ (luật R8 đã loại nguồn thiếu), không chọn nguồn đắt nhất.
     if p['cat'] == 'psu':
         return (number(p['specs'].get('watt')) or 10**6, -p['price'], p['id'])
+    if ai and p['cat'] in AI_PRIORITY:
+        capacity = number(p['specs'].get(AI_PRIORITY[p['cat']])) or 0
+        return (-capacity, p['id'] not in retrieved, -p['price'], p['id'])
     # Đề cương 3.3.3: ưu tiên sản phẩm có trong top-K truy xuất, sau đó giá cao nhất trong hạn mức.
     return (p['id'] not in retrieved, -p['price'], p['id'])
 
@@ -87,7 +94,7 @@ def complete(chosen, usable, group, required_cats, component_budget, pinned_ids,
     return chosen if over <= 0 else original
 
 
-def upgrade(chosen, usable, group, budget_left, pinned_ids):
+def upgrade(chosen, usable, group, budget_left, pinned_ids, ai=False):
     """Dùng tiền còn dư nâng cấp các nhóm quan trọng mà vẫn tương thích (thay trực tiếp, không lắp lại)."""
     for cat in UPGRADE_ORDER[group]:
         current = next((p for p in chosen if p['cat'] == cat), None)
@@ -97,6 +104,10 @@ def upgrade(chosen, usable, group, budget_left, pinned_ids):
         better = sorted((p for p in usable if p['cat'] == cat and suits_group(p, group)
                          and current['price'] < p['price'] <= current['price'] + budget_left),
                         key=lambda p: (-p['price'], p['id']))
+        if ai and cat == 'gpu':
+            current_vram = number(current['specs'].get('vram_gb')) or 0
+            better = [p for p in better if (number(p['specs'].get('vram_gb')) or 0) > current_vram]
+            better.sort(key=lambda p: -number(p['specs']['vram_gb']))
         pick = next((p for p in better if not blocked(check_build(others + [p], final=False))), None)
         if pick:
             budget_left -= pick['price'] - current['price']
@@ -113,8 +124,10 @@ RATIOS = {
 
 def budget_plan(sheet, usable):
     """Đề cương 3.3.3: trừ 20% nếu đã gồm màn hình/phím chuột, trừ bản quyền rẻ nhất còn hàng."""
-    budget = sheet['ngan_sach']
-    peripheral_reserve = budget // 5 if sheet['gom_man_hinh_phim_chuot'] else 0
+    unlimited = sheet.get('khong_gioi_han_ngan_sach')
+    # Keep every catalog price within each nonzero allocation in uncapped mode.
+    budget = max(1, sum(p['price'] for p in usable) * 100) if unlimited else sheet['ngan_sach']
+    peripheral_reserve = budget // 5 if sheet['gom_man_hinh_phim_chuot'] and not unlimited else 0
     licenses = sorted((p for p in usable if p['cat'] == 'license'), key=lambda p: p['price'])
     license_product = licenses[0] if licenses and sheet['gom_ban_quyen'] else None
     license_cost = license_product['price'] if license_product else 0
@@ -242,7 +255,13 @@ def assemble(sheet, catalog, ranked_ids=(), selected_ids=(), retrieve=None, top_
     required_cats = {'cpu', 'mainboard', 'ram', 'ssd', 'psu', 'case'} | (
         {'gpu'} if group in ('gaming', 'creative') else set())
     cases = [pinned['case']] if 'case' in pinned else [p for p in usable if p['cat'] == 'case']
-    for idx, (cat, ratio) in enumerate(zip(ORDER, RATIOS[group])):
+    ratios = RATIOS[group]
+    # Reserve GPU headroom before selecting the PSU and case for large local models.
+    if sheet['muc_dich'] == 'ai' and 'gpu' not in pinned and any(
+            p['cat'] == 'gpu' and (number(p['specs'].get('vram_gb')) or 0) >= 48
+            and p['price'] <= component_budget * 65 // 100 for p in usable):
+        ratios = (6, 4, 12, 65, 2, 6, 3, 2)
+    for idx, (cat, ratio) in enumerate(zip(ORDER, ratios)):
         spent = sum(p['price'] for p in chosen)
         cpu_chosen = next((p for p in chosen if p['cat'] == 'cpu'), None)
         stock_cooler = cpu_chosen.get('specs', {}).get('stock_cooler') if cpu_chosen else None
@@ -275,7 +294,10 @@ def assemble(sheet, catalog, ranked_ids=(), selected_ids=(), retrieve=None, top_
             candidates = [p for p in candidates if any(not blocked(check_build(chosen + [p, c], final=False)) for c in cases)]
         if retrieve and candidates:
             retrieved = set(list(retrieve(candidates))[:top_k])
-        candidates.sort(key=lambda p: _sort_key(p, retrieved))
+        candidates.sort(key=lambda p: _sort_key(p, retrieved, ai=sheet['muc_dich'] == 'ai'))
+        if cat == 'case' and sheet['muc_dich'] == 'ai':
+            candidates.sort(key=lambda p: sum(c['status'] == 'unknown'
+                                               for c in check_build(chosen + [p], final=False)))
         picked = next((p for p in candidates if not blocked(check_build(chosen + [p], final=False))
                        and (cat in pinned or has_partner(chosen, p, usable))), None)
         if picked:
@@ -286,7 +308,8 @@ def assemble(sheet, catalog, ranked_ids=(), selected_ids=(), retrieve=None, top_
         chosen = complete(chosen, usable, group, required_cats, component_budget, pinned_ids,
                           sheet.get('hang_cpu', 'tuy_shop'))
     if all(any(p['cat'] == cat for p in chosen) for cat in required_cats):
-        chosen = upgrade(chosen, usable, group, component_budget - sum(p['price'] for p in chosen), pinned_ids)
+        chosen = upgrade(chosen, usable, group, component_budget - sum(p['price'] for p in chosen), pinned_ids,
+                         ai=sheet['muc_dich'] == 'ai')
     chosen.sort(key=lambda p: ORDER.index(p['cat']))
     alternatives = suggest_alternatives(sheet, usable, chosen, allocations, component_budget, group, required_cats)
     # Ngân sách không đủ lắp bộ hoàn chỉnh: vẫn đề xuất bộ hoàn chỉnh rẻ nhất lắp được từ hàng đang có

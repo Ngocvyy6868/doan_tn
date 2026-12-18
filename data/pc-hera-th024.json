@@ -1,0 +1,25 @@
+[
+  {
+    "id": "pv-pc-260900466",
+    "sku": "PV-260900466",
+    "category": "pc",
+    "brand": "ASUS",
+    "name": "PC ASUS ROG Edition 20th x Hera TH024 (Ryzen 9 9950X3D2 / RTX 5090 / 64GB DDR5 / SSD 1TB)",
+    "badge": "ROG 20th",
+    "price": 389000000,
+    "old": 399000000,
+    "stock": 1,
+    "img": "/images/phongvu/pv-pc-260900466.webp",
+    "description": "Bộ PC kỷ niệm 20 năm ASUS ROG do Phong Vũ lắp ráp. Bo mạch chủ CROSSHAIR X870E và vỏ máy GR20 cùng thuộc phiên bản Edition 20. Máy sử dụng Free DOS.\nNguồn cấu hình và giá: https://phongvu.vn/pc-asus-rog-edition-20-hera-th-024--s260900466",
+    "specs": {
+      "CPU": "AMD Ryzen™ 9 9950X3D2",
+      "Mainboard": "ASUS ROG CROSSHAIR X870E EDITION 20",
+      "RAM": "G.Skill 64GB (2 x 32GB) DDR5 6000MHz",
+      "VGA": "ASUS GeForce RTX 5090 32GB GDDR7",
+      "SSD": "Samsung 990 EVO Plus 1TB M.2 2280 PCIe 4.0 x4 NVMe 2.0 (MZ-V9S1T0BW)",
+      "PSU": "ASUS ROG Thor 1600W Titanium III EVO ATX 3.1 80Plus Titanium ARGB",
+      "Case": "ASUS ROG GR20 Edition 20",
+      "Hệ điều hành": "Free DOS"
+    }
+  }
+]

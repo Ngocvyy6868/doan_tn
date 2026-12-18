@@ -1,0 +1,175 @@
+[
+  {
+    "id": "gvn-i3-12100",
+    "sku": "GVN-I3-12100",
+    "name": "Intel Core i3-12100",
+    "brand": "Intel",
+    "category": "cpu",
+    "price": 3390000,
+    "stock": 1,
+    "description": "Nguồn giá tham khảo ngày 15/12/2026: https://gearvn.com/products/intel-core-i3-12100\nTản RM1 cho bản hộp theo Intel. https://www.intel.com/content/www/us/en/support/articles/000089190/processors.html\nTồn kho giả lập cho catalog demo; website nguồn không công bố số lượng tồn theo kho.",
+    "specs": {
+      "socket": "LGA1700",
+      "cores": 4,
+      "threads": 8,
+      "boost_ghz": 4.3,
+      "tdp_w": 60,
+      "has_igpu": true,
+      "stock_cooler": true
+    }
+  },
+  {
+    "id": "gvn-mb-gigabyte-a520m-k-v2",
+    "sku": "MB-GIG-A520M-K-V2",
+    "name": "Gigabyte A520M-K V2",
+    "brand": "Gigabyte",
+    "category": "mainboard",
+    "price": 1590000,
+    "stock": 1,
+    "description": "Nguồn giá tham khảo ngày 15/12/2026: https://gearvn.com/products/bo-mach-chu-gigabyte-a520m-k-v2\nKiểm tra BIOS theo CPU và revision. https://www.gigabyte.com/uk/Motherboard/A520M-K-V2-rev-10/support\nTồn kho giả lập cho catalog demo; website nguồn không công bố số lượng tồn theo kho.",
+    "specs": {
+      "socket": "AM4",
+      "chipset": "AMD A520",
+      "form_factor": "Micro ATX",
+      "ram_type": "DDR4",
+      "ram_slots": 2,
+      "max_ram_gb": 64,
+      "m2_slots": 1
+    }
+  },
+  {
+    "id": "gvn-mb-gigabyte-h610m-h-v3-ddr4",
+    "sku": "MB-GIG-H610M-H-V3-D4",
+    "name": "Gigabyte H610M-H V3 DDR4",
+    "brand": "Gigabyte",
+    "category": "mainboard",
+    "price": 1790000,
+    "stock": 1,
+    "description": "Nguồn giá tham khảo ngày 15/12/2026: https://gearvn.com/products/bo-mach-chu-gigabyte-h610m-h-v3-ddr4\nKiểm tra BIOS nếu dùng Intel Gen 13 hoặc 14.\nTồn kho giả lập cho catalog demo; website nguồn không công bố số lượng tồn theo kho.",
+    "specs": {
+      "socket": "LGA1700",
+      "chipset": "Intel H610",
+      "form_factor": "Micro ATX",
+      "ram_type": "DDR4",
+      "ram_slots": 2,
+      "max_ram_gb": 64,
+      "m2_slots": 1
+    }
+  },
+  {
+    "id": "gvn-psu-msi-mag-a650bn",
+    "sku": "PW-MSI-MAG-A650BN-80-PLUS",
+    "name": "MSI MAG A650BN 650W",
+    "brand": "MSI",
+    "category": "psu",
+    "price": 1190000,
+    "stock": 1,
+    "description": "Nguồn giá tham khảo ngày 15/12/2026: https://gearvn.com/products/nguon-msi-mag-a650bn\nTồn kho giả lập cho catalog demo; website nguồn không công bố số lượng tồn theo kho.",
+    "specs": {
+      "watt": 650,
+      "efficiency": "80 Plus Bronze",
+      "modular": false
+    }
+  },
+  {
+    "id": "gvn-case-zotac-alloy-matx-black",
+    "sku": "GVN-ZOTAC-ALLOY-MATX-BLACK",
+    "name": "Zotac Gaming ALLOY MATX Black",
+    "brand": "Zotac",
+    "category": "case",
+    "price": 890000,
+    "stock": 1,
+    "description": "Nguồn giá tham khảo ngày 15/12/2026: https://gearvn.com/products/vo-may-tinh-zotac-gaming-alloy-matx-black\nTồn kho giả lập cho catalog demo; website nguồn không công bố số lượng tồn theo kho.",
+    "specs": {
+      "supported_mb": [
+        "Micro ATX",
+        "Mini ITX"
+      ],
+      "max_gpu_length_mm": 412,
+      "max_cooler_height_mm": 170
+    }
+  },
+  {
+    "id": "gvn-cooler-deepcool-ag400-argb",
+    "sku": "GVN-AG400-ARGB",
+    "name": "DeepCool AG400 ARGB",
+    "brand": "DeepCool",
+    "category": "cooler",
+    "price": 390000,
+    "stock": 1,
+    "description": "Nguồn giá tham khảo ngày 15/12/2026: https://gearvn.com/products/tan-nhiet-deepcool-ag400-argb\nTồn kho giả lập cho catalog demo; website nguồn không công bố số lượng tồn theo kho.",
+    "specs": {
+      "cooler_type": "air",
+      "sockets": [
+        "AM4",
+        "AM5",
+        "LGA1700"
+      ],
+      "height_mm": 150,
+      "tdp_w": null
+    }
+  },
+  {
+    "id": "kcc-ram-desktop-kingston-fury-beast-kf432c16bb-16-16gb-1x16gb-dd",
+    "sku": "KCC-RAM-DESKTOP-KINGSTON-FURY-BEAST-KF432C16BB-16-16GB-1X16GB-DD",
+    "name": "Kingston FURY Beast DDR4-3200 16GB (KF432C16BB/16)",
+    "brand": "Kingston",
+    "category": "ram",
+    "price": 3290000,
+    "stock": 1,
+    "description": "Nguồn giá tham khảo ngày 15/12/2026: https://kccshop.vn/ram-desktop-kingston-fury-beast-kf432c16bb-16-16gb-1x16gb-ddr4-3200mhz/\n3200 MT/s theo XMP; tình trạng Còn hàng tại https://kccshop.vn/ram-kingston/\nTồn kho giả lập cho catalog demo; website nguồn không công bố số lượng tồn theo kho.",
+    "specs": {
+      "ram_type": "DDR4",
+      "capacity_gb": 16,
+      "modules": 1,
+      "speed_mhz": 3200,
+      "cas_latency": 16
+    }
+  },
+  {
+    "id": "kcc-ssd-8916",
+    "sku": "KCC-8916",
+    "name": "Kingston NV3 500GB (SNV3S/500G)",
+    "brand": "Kingston",
+    "category": "ssd",
+    "price": 2450000,
+    "stock": 1,
+    "description": "Nguồn giá tham khảo ngày 15/12/2026: https://kccshop.vn/o-cung-ssd-kingston-nv3-500gb-m-2-pcie-gen4-x4-nvme-snv3s-500g/\nTồn kho giả lập cho catalog demo; website nguồn không công bố số lượng tồn theo kho.",
+    "specs": {
+      "interface": "nvme",
+      "capacity_gb": 500,
+      "pcie_gen": 4
+    }
+  },
+  {
+    "id": "pv-ssd-240703613",
+    "sku": "PV-240703613",
+    "name": "TeamGroup MP33 256GB (TM8FP6256G0C101)",
+    "brand": "TeamGroup",
+    "category": "ssd",
+    "price": 1490000,
+    "stock": 1,
+    "description": "Nguồn giá tham khảo ngày 15/12/2026: https://phongvu.vn/o-cung-ssd-teamgroup-mp33-256gb-m-2-pcie-gen3x4-tm8fp6256g0c101--s240703613\nGiá niêm yết tại thời điểm rà, chưa trừ ưu đãi thêm có điều kiện.\nTồn kho giả lập cho catalog demo; website nguồn không công bố số lượng tồn theo kho.",
+    "specs": {
+      "interface": "nvme",
+      "capacity_gb": 256,
+      "pcie_gen": 3
+    }
+  },
+  {
+    "id": "pv-vga-240301408",
+    "sku": "PV-240301408",
+    "name": "ASUS Dual GeForce RTX 3050 OC 6GB (DUAL-RTX3050-O6G)",
+    "brand": "ASUS",
+    "category": "gpu",
+    "price": 6090000,
+    "stock": 1,
+    "description": "Nguồn giá tham khảo ngày 15/12/2026: https://phongvu.vn/vga-asus-rtx-3050-oc-edition-6gb-gddr6--s240301408\nKích thước: https://www.asus.com/au/motherboards-components/graphics-cards/dual/dual-rtx3050-o6g/techspec/\nCông suất: https://www.nvidia.com/en-eu/geforce/graphics-cards/30-series/rtx-3050/\nTồn kho giả lập cho catalog demo; website nguồn không công bố số lượng tồn theo kho.",
+    "specs": {
+      "chip": "NVIDIA RTX 3050",
+      "vram_gb": 6,
+      "tdp_w": 70,
+      "length_mm": 201
+    }
+  }
+]

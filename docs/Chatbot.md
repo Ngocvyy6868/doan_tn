@@ -60,7 +60,7 @@ Giữ các thuộc tính tiếng Việt hiện tại; ưu tiên `payload.specs` 
 | PSU | watt, efficiency, modular |
 | Case | supported_mb, max_gpu_length_mm, max_cooler_height_mm |
 
-Các số không kèm đơn vị trong giá trị; dùng W, mm, GB theo tên khóa. `has_igpu`, `stock_cooler`, `modular` là boolean thật; `sockets`, `supported_mb` là mảng chuỗi. `capacity_gb` của RAM là tổng dung lượng một kit, `modules` là số thanh trong kit. `interface` dùng nvme/sata, `cooler_type` dùng air/liquid (chấp nhận cả aio). R11 chỉ so chiều cao với tản khí; với tản nước, R11 là cảnh báo "cần kiểm tra vị trí lắp radiator" và không chặn cấu hình, nên tản nước không cần `height_mm`.
+Các số không kèm đơn vị trong giá trị. Dùng W, mm và GB theo tên khóa. `has_igpu`, `stock_cooler`, `modular` là boolean. `sockets` và `supported_mb` là mảng chuỗi. `capacity_gb` của RAM là tổng dung lượng một kit, `modules` là số thanh trong kit. `interface` dùng nvme/sata, `cooler_type` dùng air/liquid (chấp nhận cả aio). R11 so chiều cao với giới hạn case khi dùng tản khí, hoặc so `radiator_mm` với danh sách cỡ lắp `radiator_sizes_mm` của case khi dùng tản nước. Nếu thiếu cỡ radiator hoặc danh sách cỡ của case thì R11 báo chưa xác minh. Cỡ lắp là thông số danh nghĩa và chưa bao gồm kiểm tra độ dày radiator và quạt tại từng vị trí.
 
 ### Nhập bằng Excel (CSV)
 
@@ -87,6 +87,8 @@ docker compose -f docker-compose.advisor.yml exec backend python manage.py index
 ```
 
 `index_advisor_catalog` nhúng theo lô 16 sản phẩm và chỉ nhúng sản phẩm có tên/thông số/mô tả thay đổi; `--force` để nhúng lại toàn bộ.
+
+Trong Compose, dịch vụ `catalog-indexer` kiểm tra lại catalog sau mỗi lượt xử lý và chờ 60 giây trước lượt kế tiếp. Chạy lệnh lập chỉ mục trực tiếp khi cần kết quả ngay. Model phải được tải trước vào volume chung. Trong thời gian chờ, truy xuất bỏ qua vector cũ của sản phẩm đã sửa.
 
 Lệnh nhập chỉ upsert các mã trong file, không xóa sản phẩm khác. Giá/tồn đọc trực tiếp từ DB, không nằm trong nội dung embedding. Sau khi đổi mô tả/specs/tên/hãng/danh mục, chạy lại lệnh index; vector cũ không được dùng trong truy xuất ngữ nghĩa. Không cần index lại khi chỉ đổi giá/tồn.
 
@@ -131,7 +133,28 @@ Yêu cầu đăng nhập; POST/DELETE dùng CSRF. 400 dữ liệu sai; 401 chưa
 
 ## Đánh giá
 
-Bộ kiểm thử nháp: `data/eval/advisor_eval.jsonl` (180 mẫu: 60 câu mơ hồ, 75 câu đủ thông tin, 45 câu tra cứu), sinh lại bằng `python scripts/build_advisor_eval.py`. Nhãn được sinh từ mẫu câu và đánh dấu `label_status: "draft"`; theo đề cương, hai thành viên phải gán/duyệt độc lập rồi thống nhất trước khi báo cáo. Mẫu nhóm `complete` chưa có `relevant_product_ids` nên Context Precision/Recall theo ID chỉ tính trên nhóm `lookup` cho tới khi nhóm gán nhãn thủ công.
+Các bộ máy lắp sẵn dùng để đối chiếu mức giá thị trường được lưu trong `data/eval/market_reference_builds.json`. Giá mỗi dòng là giá cả bộ. Khi đối chiếu với cấu hình do chatbot ráp, dùng cùng phạm vi linh kiện, hệ điều hành và phụ kiện. Khuyến mãi có điều kiện và tình trạng cần liên hệ được ghi riêng trong dữ liệu.
+
+Bộ kiểm thử nháp `data/eval/advisor_eval.jsonl` gồm 180 mẫu (60 câu mơ hồ, 75 câu đủ thông tin, 45 câu tra cứu). Trong nhóm đủ thông tin, 56 mẫu đã có danh sách SKU nháp và 19 mẫu còn trống. Hai thành viên cần gán hoặc duyệt độc lập rồi thống nhất phiếu nhu cầu, SKU liên quan và câu trả lời tham chiếu trên cùng một bản catalog. Khi một yêu cầu không có sản phẩm phù hợp, ghi rõ lý do trong câu tham chiếu.
+
+Tạo hai tệp để mỗi thành viên điền riêng bốn trường `requirements`, `expect_clarification`, `relevant_product_ids` và `reference`. Các trường chưa biết trong phiếu nhu cầu để `null`. Với lượt cần hỏi bổ sung, có thể để câu trả lời tham chiếu là chuỗi rỗng. Danh sách SKU có thể rỗng nếu không tìm thấy sản phẩm phù hợp và đã nêu lý do trong câu tham chiếu.
+
+```bash
+python scripts/review_advisor_eval.py prepare data/eval/advisor_eval.jsonl reviews
+python scripts/review_advisor_eval.py merge data/eval/advisor_eval.jsonl reviews/reviewer-a.jsonl reviews/reviewer-b.jsonl reviews/advisor-reviewed.jsonl --conflicts reviews/disagreements.jsonl
+```
+
+Nếu có bất đồng, điền bốn trường đã thống nhất ở cấp ngoài của từng dòng trong `reviews/disagreements.jsonl`. Chạy lại lệnh `merge` với thêm `--decisions reviews/disagreements.jsonl`. Bộ câu hỏi đã duyệt được lưu riêng và có thể dùng làm đầu vào cho bước đối chiếu catalog.
+
+Đối chiếu nhãn với catalog đang chạy trước khi dùng runner để đo. Lệnh này chỉ đọc dữ liệu và xuất danh sách lỗi theo ID mẫu.
+
+```bash
+docker compose -f docker-compose.advisor.yml cp data/eval/advisor_eval.jsonl backend:/tmp/advisor_eval.jsonl
+docker compose -f docker-compose.advisor.yml exec -T backend python manage.py evaluate_advisor /tmp/advisor_eval.jsonl --audit-labels --output /tmp/catalog-audit.json
+docker compose -f docker-compose.advisor.yml cp backend:/tmp/catalog-audit.json ./catalog-audit.json
+```
+
+Lần đối chiếu sơ bộ trên các tệp JSON trong repo chỉ tìm thấy 30 sản phẩm có giá và tồn dương. Cả 56 mẫu đủ thông tin đã gắn SKU đều chứa mã vắng mặt hoặc không khả dụng trong bản dữ liệu này. Dữ liệu mẫu PCPartPicker dùng tồn kho giả lập. Cần chạy lại trên catalog dùng cho thực nghiệm trước khi duyệt nhãn. Có 15 mẫu chỉ thiếu thông tin phụ kiện hoặc Windows mà đề cương yêu cầu hỏi bổ sung. Pipeline hiện hành mặc định hai tùy chọn này là chưa gồm khi đã biết ngân sách và mục đích. Giữ nhãn theo tiêu chí đề cương để phép đo phản ánh sai khác này.
 
 Mỗi dòng: `{"id":"vague-001","group":"vague","messages":["Build PC 25tr"],"requirements":{"ngan_sach":25000000,"muc_dich":null,...},"expect_clarification":true,"relevant_product_ids":[],"reference":""}`.
 
@@ -142,7 +165,10 @@ python src/backend/manage.py evaluate_advisor $D --output results/tn1-qwen4b.jso
 python src/backend/manage.py evaluate_advisor $D --output results/tn1-qwen8b.jsonl --model qwen3:8b
 # TN2: không HyDE / chỉ HyDE / HyDE + câu gốc (mặc định); lặp lại với --no-reranker
 python src/backend/manage.py evaluate_advisor $D --output results/tn2-nohyde.jsonl --no-hyde
+python src/backend/manage.py evaluate_advisor $D --output results/tn2-nohyde-norerank.jsonl --no-hyde --no-reranker
 python src/backend/manage.py evaluate_advisor $D --output results/tn2-hyde-only.jsonl --hyde-mode only
+python src/backend/manage.py evaluate_advisor $D --output results/tn2-hyde-only-norerank.jsonl --hyde-mode only --no-reranker
+python src/backend/manage.py evaluate_advisor $D --output results/tn2-combined.jsonl --hyde-mode combined
 python src/backend/manage.py evaluate_advisor $D --output results/tn2-combined-norerank.jsonl --no-reranker
 # TN3: MiniLM-L12-v2 và BGE-M3, cùng kho vector trong bộ nhớ (tìm chính xác, không cần index lại)
 python src/backend/manage.py download_advisor_models --baseline   # tải một lần, cần mạng
@@ -154,11 +180,31 @@ python src/backend/manage.py evaluate_advisor $D --output results/tn4-llm.jsonl 
 
 Chạy các lệnh trong môi trường có DB/model/index, hoặc dùng `docker compose ... exec backend`. Nạp model đối chứng trước và chạy riêng. `--limit N` để chạy thử. Runner không lưu hội thoại thử nghiệm thành lịch sử khách hàng.
 
+Đối chiếu `dataset_sha256`, `catalog_sha256` và số mẫu trong các file tổng hợp trước khi so sánh các biến thể. Các lần chạy trên bộ nháp chỉ dùng để rà luồng đo.
+
 Mỗi lần chạy ghi `results/*.jsonl` (từng mẫu, có `user_input`, `response`, `retrieved_contexts`, `reference` để chấm RAGAS) và `results/*.summary.json` gồm: F1 từng trường phiếu nhu cầu, tỉ lệ lỗi tương thích (chạy lại R1–R14 độc lập), tuân thủ ngân sách ±5% ngân sách khả dụng (ngân sách trừ dự phòng màn hình/phím chuột) kèm tỉ lệ không vượt ngân sách, tuân thủ tồn kho, độ chính xác hỏi bổ sung, MAP/recall theo ID và độ trễ trung bình/P95. Với `--selector llm`, sản phẩm LLM chọn vẫn được kiểm tra bằng cùng bộ luật; mã sản phẩm không có trong danh sách được ghi ở `invalid_llm_ids`.
 
 `retrieved_contexts` là top-K sản phẩm mỗi nhóm (cùng `ADVISOR_ASSEMBLY_TOP_K` mà thuật toán chọn linh kiện ưu tiên), gồm tên, hãng, nhóm, giá, tồn kho, specs, mô tả.
 
 ### Chấm RAGAS bằng mô hình giám khảo
+
+Chạy trọn ma trận bằng `scripts/run_advisor_experiments.py`. Runner dùng kết quả Qwen3-4B có HyDE kết hợp câu gốc và reranker làm mốc chung cho TN1, TN2 và TN4. `--plan` in các cấu hình mà không gọi model. Khi cần chạy thử trên bộ nháp, thêm `--pilot --limit-per-group 1`.
+
+```bash
+docker compose -f docker-compose.advisor.yml cp scripts/review_advisor_eval.py backend:/tmp/review_advisor_eval.py
+docker compose -f docker-compose.advisor.yml cp scripts/run_advisor_experiments.py backend:/tmp/run_advisor_experiments.py
+docker compose -f docker-compose.advisor.yml cp reviews/advisor-reviewed.jsonl backend:/tmp/advisor-reviewed.jsonl
+docker compose -f docker-compose.advisor.yml exec -T backend python /tmp/run_advisor_experiments.py /tmp/advisor-reviewed.jsonl /tmp/tn1-tn4 --manage /app/manage.py
+docker compose -f docker-compose.advisor.yml cp backend:/tmp/tn1-tn4 ./results
+```
+
+Sau khi sao chép thư mục kết quả ra máy, có thể chấm toàn bộ trace mà không chạy lại các model tư vấn. Ví dụ dưới đây dùng môi trường giám khảo trên Windows với endpoint Ollama cục bộ.
+
+```bash
+python scripts/run_advisor_experiments.py reviews/advisor-reviewed.jsonl results --judge-only --judge-python .venv-eval/Scripts/python.exe --judge-model qwen3:14b
+```
+
+Nếu chấm từng trace, dùng lệnh `ragas_judge.py` bên dưới.
 
 `scripts/ragas_judge.py` chấm bốn chỉ số RAGAS trên file trace, dùng môi trường Python riêng (ragas 0.2.15 chỉ chạy với langchain 0.3):
 
