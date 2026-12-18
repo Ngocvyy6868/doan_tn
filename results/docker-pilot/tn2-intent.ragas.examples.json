@@ -1,0 +1,47 @@
+{
+  "vague-001": {
+    "user_input": "Có 50 triệu muốn lắp PC",
+    "response": "Em chưa thể tư vấn cấu hình vì anh/chị chưa cung cấp đủ thông tin (còn thiếu mục đích sử dụng). Anh/chị cho em biết thêm nhé:\n\nAnh/chị dùng máy chủ yếu để làm gì ạ?",
+    "reference": ""
+  },
+  "complete-001": {
+    "user_input": "Build PC làm dev phần mềm 70tr, tính luôn cả màn hình, bàn phím, chuột, tính luôn Windows bản quyền",
+    "response": "Bạn xây dựng PC làm dev phần mềm với ngân sách 70tr, tổng chi phí là 50,675,000đ. Cấu hình đã gồm CPU, mainboard, RAM, SSD, nguồn, case, Windows bản quyền. Các linh kiện còn lại chưa gồm: màn hình, bàn phím, chuột.\n\n- CPU AMD Ryzen 7 7700X được chọn vì đây là CPU hiệu năng cao, phù hợp với tác vụ dev phần mềm, có iGPU đủ dùng.\n- Mainboard Asus TUF GAMING B850M-PLUS WiFi 7 DDR5 hỗ trợ DDR5, đủ khe cắm RAM, có khe M.2 cho SSD NVMe.\n- RAM 32GB DDR5 7200MHz đủ cho dev phần mềm, tốc độ cao, dung lượng lớn.\n- SSD Crucial P310 2TB M.2-2280 PCIe 4.0 X4 NVMe đủ dung lượng và tốc độ đọc/ghi.\n- Tản nhiệt nước ARCTIC Liquid Freezer III Pro 420 phù hợp với CPU Ryzen 7 7700X, tản nhiệt hiệu quả.\n- Nguồn Golden Field Field SmartCore SMC3500 350W đủ công suất cho CPU và GPU.\n- Case Nzxt H7 ELITE đủ chứa mainboard và tản nhiệt.\n\nTổng chi phí: 50,675,000đ. Bạn có muốn thêm màn hình, bàn phím, chuột vào không?",
+    "reference": "Cấu hình lập trình với ngân sách 70 triệu; ngân sách đã gồm màn hình, phím chuột (dự phòng 20%); đã tính Windows bản quyền. Gồm CPU, mainboard, RAM, SSD, nguồn, case. Mọi linh kiện còn hàng, đạt kiểm tra tương thích R1–R14, tổng tiền nằm trong ±5% ngân sách khả dụng; nếu không đủ hàng thì nêu rõ và đề nghị điều chỉnh ngân sách."
+  },
+  "complete-002": {
+    "user_input": "Build PC chạy Photoshop, Illustrator 45tr, chưa gồm màn hình, Win mình tự cài",
+    "response": "Bạn muốn build PC chạy Photoshop, Illustrator với ngân sách 45tr, chưa gồm màn hình, Windows. Tổng chi phí là 41,826,000đ. Khoản đã gồm: CPU, mainboard, RAM, tản nhiệt, SSD, nguồn, case. Không gồm màn hình, bàn phím, chuột, Windows bản quyền. \n\nLựa chọn CPU AMD Ryzen 7 7700X phù hợp với tác vụ học tập và đồ họa nhẹ, có iGPU đủ dùng. Mainboard Msi PRO X870-P WiFi 7 DDR5 hỗ trợ DDR5, đủ khe RAM và M.2. RAM 16GB DDR5 6000MHz đủ cho nhu cầu làm việc. Tản nhiệt nước ARCTIC Liquid Freezer III Pro 420 đảm bảo hiệu năng và độ bền. SSD Crucial P310 2TB đủ dung lượng lưu trữ. Nguồn 350W đủ cho cấu hình. Case Corsair iCUE 5000D RGB Airflow đủ chứa mainboard và tản nhiệt.\n\nBạn có đồng ý với cấu hình này không?",
+    "reference": "Cấu hình đồ họa với ngân sách 45 triệu; ngân sách chưa gồm màn hình, phím chuột; chưa gồm Windows bản quyền. Gồm CPU, mainboard, RAM, card đồ họa rời, SSD, nguồn, case. Mọi linh kiện còn hàng, đạt kiểm tra tương thích R1–R14, tổng tiền nằm trong ±5% ngân sách khả dụng; nếu không đủ hàng thì nêu rõ và đề nghị điều chỉnh ngân sách."
+  },
+  "complete-003": {
+    "user_input": "Build PC chạy LLM local 100tr, chỉ tính thùng máy thôi, không cần Windows bản quyền, ưu tiên AMD",
+    "response": "Ngân sách của anh/chị là 100.000.000 ₫. Tổng giá cấu hình AI đề xuất là **98.093.880 ₫**.\n• CPU AMD Ryzen 9 9950X3D (AM5, 16 nhân 32 luồng, 170W) — 21.438.400 ₫\n• Mainboard Gigabyte X870M AORUS ELITE ICE WiFi 7 DDR5 — 6.890.000 ₫\n• G.Skill Trident Z5 RGB 32GB (1 × 32GB) DDR5-6000 (F5-6000J3636F32GX1-TZ5RK) — 14.990.000 ₫\n• Card màn hình ASUS Prime Radeon™ RX 9070 XT OC Edition 16GB GDDR6 16GB GDDR6 (PRIME-RX9070XT-O16G) — 30.990.000 ₫\n• Tản nhiệt CPU Thermalright Frozen Warframe 360 SE ARGB V2 68.9 CFM tản nhiệt nước — 1.819.480 ₫\n• Ổ cứng SSD Crucial P310 2 TB M.2-2280 PCIe 4.0 X4 NVME ổ SSD — 8.177.000 ₫\n• Nguồn máy tính Asus ROG-LOKI-750P-SFX-L-GAMING 750W 80 Plus Platinum(Đen) — 4.590.000 ₫\n• Case máy tính Gigabyte AORUS C700 GLASS Đen — 9.199.000 ₫\nNgân sách chưa gồm màn hình, bàn phím, chuột.\nCần xác minh trước khi lắp — Chiều dài GPU.\nAnh/chị định chạy mô hình nào để em tư vấn thêm về dung lượng VRAM?",
+    "reference": "Cấu hình chạy AI với ngân sách 100 triệu; ngân sách chưa gồm màn hình, phím chuột; chưa gồm Windows bản quyền. Gồm CPU, mainboard, RAM, card đồ họa rời, SSD, nguồn, case. Mọi linh kiện còn hàng, đạt kiểm tra tương thích R1–R14, tổng tiền nằm trong ±5% ngân sách khả dụng; nếu không đủ hàng thì nêu rõ và đề nghị điều chỉnh ngân sách."
+  },
+  "complete-004": {
+    "user_input": "Build PC làm dev phần mềm 30 triệu, tính luôn cả màn hình, bàn phím, chuột, Win mình tự cài, ưu tiên AMD",
+    "response": "Bạn xây dựng PC làm dev phần mềm với ngân sách 30 triệu, tính luôn màn hình, bàn phím, chuột, Windows mình tự cài. Tổng chi phí là 30 triệu, trong đó 20,942,000 là chi phí linh kiện, 6 triệu là dự phòng cho màn hình, bàn phím, chuột và Windows. Cấu hình đã gồm: CPU AMD Ryzen 3 3200G MPK, mainboard Gigabyte A520M K V2 DDR4, RAM 8GB 3200MHz, SSD 256GB M.2, nguồn 450W, case Xigmatek XS-29, bản quyền Windows 11 Home. Các linh kiện còn lại chỉ liệt kê tên. Bạn có đồng ý tăng ngân sách để mua thêm màn hình, bàn phím, chuột không?",
+    "reference": "Cấu hình lập trình với ngân sách 30 triệu; ngân sách đã gồm màn hình, phím chuột (dự phòng 20%); chưa gồm Windows bản quyền. Gồm CPU, mainboard, RAM, SSD, nguồn, case. Mọi linh kiện còn hàng, đạt kiểm tra tương thích R1–R14, tổng tiền nằm trong ±5% ngân sách khả dụng; nếu không đủ hàng thì nêu rõ và đề nghị điều chỉnh ngân sách."
+  },
+  "lookup-001": {
+    "user_input": "Mình đang tính build máy chơi game AAA ở 2K 80 triệu\nCho xem thông số Core i5-10600K",
+    "response": "Bộ xử lý Intel Core i5-10600K 4.1 GHz 6 nhân bộ xử lý — Còn 30 sản phẩm. Giá 5.174.000 ₫.\n• Socket: LGA1200\n• TDP (W): 125\n• Số nhân: 6\n• Số luồng: 12\n• Xung cơ bản (GHz): 4.1\n• Đồ họa tích hợp: Có\n• Xung tối đa (GHz): 4.8\n• Tản nhiệt đi kèm: Không",
+    "reference": "Bộ xử lý Intel Core i5-10600K 4.1 GHz 6 nhân bộ xử lý: giá 5.174.000 đồng. còn 10 sản phẩm."
+  },
+  "lookup-002": {
+    "user_input": "Mình đang tính build máy chơi game AAA ở 2K 80 triệu\nRyzen 7 9800X3D còn hàng không shop?",
+    "response": "Bộ xử lý AMD Ryzen 7 9800X3D 4.7 GHz 8 nhân bộ xử lý — Còn 30 sản phẩm. Giá 11.154.000 ₫.",
+    "reference": "Bộ xử lý AMD Ryzen 7 9800X3D 4.7 GHz 8 nhân bộ xử lý: giá 11.154.000 đồng. còn 10 sản phẩm."
+  },
+  "lookup-003": {
+    "user_input": "Mình đang tính build máy làm Word Excel 120 củ\nCho xem thông số Ryzen 7 7800X3D",
+    "response": "CPU AMD Ryzen 7 7800X3D (4.2GHz Boost 5.0GHz / 8 nhân 16 luồng / 104MB / AM5) — Còn 30 sản phẩm. Giá 8.460.000 ₫.\n• TDP (W): 120\n• Số nhân: 8\n• Socket: AM5\n• Số luồng: 16\n• Xung cơ bản (GHz): 4.2\n• Đồ họa tích hợp: Có\n• Xung tối đa (GHz): 5\n• Tản nhiệt đi kèm: Không\nCPU AMD Ryzen 7 7800X3D Tray Chính hãng (4.2GHz Boost 5.0GHz / 8 nhân 16 luồng / 104MB / AM5) — Còn 30 sản phẩm. Giá 7.580.000 ₫.\n• TDP (W): 120\n• Số nhân: 8\n• Socket: AM5\n• Số luồng: 16\n• Xung cơ bản (GHz): 4.2\n• Đồ họa tích hợp: Có\n• Xung tối đa (GHz): 5\n• Tản nhiệt đi kèm: Không\nBộ xử lý AMD Ryzen 7 7800X3D 4.2 GHz 8 nhân bộ xử lý — Còn 30 sản phẩm. Giá 9.048.000 ₫.\n• Socket: AM5\n• TDP (W): 120\n• Số nhân: 8\n• Số luồng: 16\n• Xung cơ bản (GHz): 4.2\n• Đồ họa tích hợp: Có\n• Xung tối đa (GHz): 5\n• Tản nhiệt đi kèm: Không",
+    "reference": "Bộ xử lý AMD Ryzen 7 7800X3D 4.2 GHz 8 nhân bộ xử lý: giá 9.048.000 đồng. còn 10 sản phẩm."
+  },
+  "lookup-004": {
+    "user_input": "Mình đang tính build máy học tập 150 củ\nCore i7-9700K còn hàng không shop?",
+    "response": "Bộ xử lý Intel Core i7-9700K 3.6 GHz 8 nhân bộ xử lý — Còn 30 sản phẩm. Giá 5.489.380 ₫.",
+    "reference": "Bộ xử lý Intel Core i7-9700K 3.6 GHz 8 nhân bộ xử lý: giá 5.489.380 đồng. còn 10 sản phẩm."
+  }
+}

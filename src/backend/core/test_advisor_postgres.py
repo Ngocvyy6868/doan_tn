@@ -26,6 +26,18 @@ class PostgresRetrievalTests(TestCase):
     def tearDown(self):
         query_vectors.cache_clear()
 
+    @override_settings(ADVISOR_RERANK=True, ADVISOR_RERANK_LIMIT=2, ADVISOR_ASSEMBLY_TOP_K=2,
+                       ADVISOR_VECTOR_STORE='memory')
+    @patch('core.advisor.retrieval.reranker_model')
+    @patch('core.advisor.retrieval.memory_semantic', return_value=['a', 'b', 'c'])
+    @patch('core.advisor.retrieval.combined_vector', return_value=[])
+    def test_only_rerank_shortlist_and_keep_tail(self, vector, semantic, model):
+        catalog = [dict(adapt(self.product), id=key) for key in 'abc']
+        model.return_value.predict.return_value = [0.1, 0.9]
+        ids, _ = hybrid_search('gaming', '', catalog)
+        self.assertEqual(ids, ['b', 'a', 'c'])
+        self.assertEqual(len(model.return_value.predict.call_args.args[0]), 2)
+
     @patch('core.advisor.retrieval.embed')
     def test_vector_and_accent_insensitive_full_text(self, embed):
         embed.return_value = [self.vector]

@@ -67,6 +67,18 @@ def drop_unmentioned(extracted, message):
     if not isinstance(extracted, dict):
         return extracted
     text = fold(message) + ' '
+    if re.search(r'\b(?:win(?:dows)?(?: 1[01])? (?:minh |toi |em )?tu cai|tu cai win(?:dows)?|'
+                 r'khong (?:can|tinh|mua) win(?:dows)?(?: ban quyen)?)\b', text):
+        extracted = {**extracted, 'gom_ban_quyen': False}
+    if re.search(r'\b(?:photoshop|illustrator|indesign)\b', text) and not re.search(
+            r'\b(?:game|gaming|lap trinh|video|khong dung)\b', text):
+        extracted = {**extracted, 'muc_dich': 'do_hoa'}
+    # A price and a generic request for a PC give no evidence of a use case.
+    remainder = MILLIONS.sub(' ', text)
+    remainder = re.sub(r'\b(?:toi|minh|em|anh|chi|co|muon|can|tu van|shop|giup|lap|rap|build|mua|'
+                       r'pc|may|tinh|bo|cau hinh|tam|khoang|ngan sach|gia|voi|cho|mot|nhe|a)\b', ' ', remainder)
+    if not re.search(r'\w', remainder):
+        extracted = {**extracted, 'muc_dich': None}
     # LLM identifies the budget field, but can drop a zero during VND conversion.
     # Leave ranges, multiple prices and relative adjustments to the context-aware extractor.
     if type(extracted.get('ngan_sach')) is int:

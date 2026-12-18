@@ -119,6 +119,8 @@ def main():
     parser.add_argument('--timeout', type=int, default=600, help='Giây cho mỗi lần gọi giám khảo.')
     parser.add_argument('--workers', type=int, default=2, help='Số lời gọi song song tới giám khảo.')
     parser.add_argument('--limit', type=int)
+    parser.add_argument('--export-examples', action='store_true',
+                        help='Xuất câu hỏi, phản hồi và đáp án để trình bày. Chỉ dùng với dữ liệu công khai.')
     parser.add_argument('--dry-run', action='store_true', help='Chỉ dựng dữ liệu và in số mẫu, không gọi giám khảo.')
     args = parser.parse_args()
 
@@ -156,7 +158,16 @@ def main():
 
     output = Path(args.output) if args.output else trace.with_suffix('.ragas.jsonl')
     output.parent.mkdir(parents=True, exist_ok=True)
+    if args.export_examples:
+        examples = {row['id']: {k: row.get(k, '') for k in ('user_input', 'response', 'reference')}
+                    for row in rows}
+        output.with_suffix('.examples.json').write_text(
+            json.dumps(examples, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     meta = {k: rows[0].get(k) for k in ('model', 'selector', 'hyde', 'reranker', 'embedding_model')} if rows else {}
+    for values in scores.values():
+        for key, value in values.items():
+            if isinstance(value, float) and not math.isfinite(value):
+                values[key] = None
     output.write_text(''.join(json.dumps({'id': row['id'], 'group': row.get('group'), **scores.get(row['id'], {})},
                                          ensure_ascii=False) + '\n' for row in rows), encoding='utf-8')
     metrics = {name: mean(s.get(name) for s in scores.values()) for name in RETRIEVAL_METRICS + GENERATION_METRICS}

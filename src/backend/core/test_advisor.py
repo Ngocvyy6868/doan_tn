@@ -5,7 +5,7 @@ from django.test import SimpleTestCase, TestCase, override_settings
 from .advisor.assembly import assemble
 from .advisor.catalog import available
 from .advisor.fields import ProductVectorField
-from .advisor.pipeline import respond
+from .advisor.pipeline import build_summary, respond
 from .advisor.requirements import clarify, drop_unmentioned, merge_sheet
 from .advisor.rules import blocked, check_build
 from .chat_service import ChatUnavailable
@@ -112,6 +112,20 @@ class AdvisorRuleTests(SimpleTestCase):
 
 
 class RequirementTests(SimpleTestCase):
+    def test_design_software_and_self_installed_windows(self):
+        fields = drop_unmentioned({'muc_dich': 'hoc_tap', 'gom_ban_quyen': True},
+                                  'PC chạy Photoshop và Illustrator, Win mình tự cài')
+        self.assertEqual(fields['muc_dich'], 'do_hoa')
+        self.assertFalse(fields['gom_ban_quyen'])
+
+    def test_reserve_is_separate_from_invoice(self):
+        answer = build_summary({'requirements': SHEET, 'total': 18000000, 'budget': 25000000,
+                                'peripheral_reserve': 5000000, 'products': fixture(), 'checks': []})
+        self.assertIn('18.000.000 ₫', answer)
+        self.assertIn('5.000.000 ₫', answer)
+        self.assertIn('23.000.000 ₫', answer)
+        self.assertIn('chưa gồm Windows', answer)
+
     @override_settings(ADVISOR_HYDE=False)
     @patch('core.advisor.pipeline.hybrid_search', return_value=([], {}))
     def test_local_ai_quote_uses_invoice_total(self, search):
@@ -422,6 +436,33 @@ class ExperimentTests(SimpleTestCase):
 
 
 class PipelineIntegrationTests(SimpleTestCase):
+    def test_model_lookup_uses_current_turn_and_preserves_build(self):
+        cpu = {**fixture()[0], 'name': 'Intel Core i5-10600K'}
+        other = {**cpu, 'name': 'Intel Core i5-10600KF', 'id': 'other'}
+        for state in ({}, {'sheet': dict(SHEET), 'recommended': True}):
+            before = deepcopy(state)
+            result, after = respond('Cho xem thông số Core i5-10600K', [], [other, cpu], [], state, self.fail)
+            self.assertEqual(after, before)
+            self.assertEqual(result['stage'], 'lookup')
+            self.assertEqual(result['products'], [cpu])
+            self.assertIn('Socket: AM5', result['answer'])
+            self.assertFalse(result['can_add_to_cart'])
+            self.assertEqual(result['retrieval']['groups'][0]['retrieved_ids'], ['cpu'])
+
+    def test_stock_lookup_never_invents_missing_item(self):
+        cpu = {**fixture()[0], 'name': 'AMD Ryzen 7 9800X3D'}
+        result, _ = respond('Ryzen 7 9800X3D còn hàng không shop?', [], [cpu], [], {}, self.fail)
+        self.assertIn('Còn 3 sản phẩm', result['answer'])
+        result, _ = respond('Ryzen 7 7800X3D còn hàng không?', [], [cpu], [], {}, self.fail)
+        self.assertEqual(result['products'], [])
+        self.assertIn('chưa tìm thấy', result['answer'])
+
+    def test_budget_only_does_not_invent_purpose(self):
+        result, _ = respond('Có 50 triệu muốn lắp PC', [], fixture(), [], {},
+                            lambda *args, **kwargs: {'ngan_sach': 50000000, 'muc_dich': 'gaming'})
+        self.assertEqual(result['stage'], 'clarification')
+        self.assertEqual(result['missing_info'], ['muc_dich'])
+
     def test_brand_replacement_preserves_ram_capacity_slots_speed_and_stock(self):
         from .advisor.requested_build import quote_requested_build
         board = fixture()[1]

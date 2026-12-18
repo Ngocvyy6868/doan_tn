@@ -188,6 +188,39 @@ Mỗi lần chạy ghi `results/*.jsonl` (từng mẫu, có `user_input`, `respo
 
 ### Chấm RAGAS bằng mô hình giám khảo
 
+#### Xem báo cáo thử nghiệm TN2
+
+Mở `/admin#ragas` hoặc chọn **Đánh giá RAGAS** trong menu admin. Bấm vào dòng để xem câu hỏi, đáp án tham chiếu và phản hồi. Nút tải JSON lưu điểm chi tiết cùng báo cáo tổng hợp.
+
+Tab mặc định dùng `results/docker-pilot/tn2-grounded.jsonl` sau cải tiến. Bản thử trung gian `tn2-intent.jsonl` sửa phân loại yêu cầu nhưng vẫn để mô hình viết tổng tiền. Bản cuối lấy giá từng linh kiện, tổng tiền và khoản dự phòng trực tiếp từ backend khi cấu hình hợp lệ trong ngân sách. Bản trước cải tiến là `tn2-combined.jsonl`. Hai lượt đều bật HyDE kết hợp câu gốc và reranker khi tư vấn cấu hình, dùng cùng danh mục và cùng chín hội thoại trong `tn2-expanded.dataset.jsonl`. Bản ba mẫu `tn2-nohyde-norerank.jsonl` có danh mục và giám khảo khác nên không tham gia so sánh.
+
+Qwen3-8B chấm chatbot TechZone Qwen3-4B, dùng BGE-M3 cho Answer Relevancy. Trước cải tiến, cả chín mẫu đều trả về cấu hình. Sau cải tiến, chatbot hỏi thêm mục đích ở vague-001, tra cứu bốn mã linh kiện theo câu cuối và đề xuất bốn cấu hình. Với mã duy nhất, giá, tồn và thông số lấy trực tiếp từ danh mục. Nếu có nhiều phiên bản, hệ thống xếp hạng các sản phẩm khớp mã. Bốn đáp án nháp ghi tồn 10, danh mục ghi 30. RAGAS vẫn dùng đáp án gốc và toàn bộ câu hỏi của hội thoại. Bảng so sánh chỉ dùng các cặp cùng có điểm, loại vague-001 vì lượt mới hỏi thêm. Hai ngưỡng ở phần sinh câu trả lời lấy từ OBJ-03.
+
+Lượt mở rộng dùng `tz-ragas-direct:8b`, một cấu hình của Qwen3-8B trong Ollama. Giới hạn 8.192 token trước đó làm cắt ngữ cảnh. Giám khảo mới dùng 16.384 token và trả lời trực tiếp. Khi chạy trên GPU 8 GB, phiên Ollama riêng cho giám khảo dùng `OLLAMA_NUM_PARALLEL=1`, `OLLAMA_FLASH_ATTENTION=1`, `OLLAMA_KV_CACHE_TYPE=q4_0`. Kiểm tra log Ollama sau khi chạy để phát hiện cảnh báo `truncating input prompt`.
+
+Để tạo lại cấu hình với Ollama cùng phiên bản trong Docker, chạy từ PowerShell. Lệnh giữ mẫu hội thoại của Qwen3 và luôn đóng khối suy luận trước khi sinh câu trả lời.
+
+```powershell
+docker compose -f docker-compose.advisor.yml exec -T ollama sh -c "printf 'FROM qwen3:8b\nPARAMETER num_ctx 16384\nSYSTEM /no_think\n' > /tmp/Modelfile.ragas; ollama create tz-ragas-qwen3:8b -f /tmp/Modelfile.ragas"
+docker compose -f docker-compose.advisor.yml exec -T ollama sh -c "ollama show tz-ragas-qwen3:8b --modelfile | sed 's/if and .*IsThinkSet (not .*Think) -/if true -/' > /tmp/Modelfile.direct; ollama create tz-ragas-direct:8b -f /tmp/Modelfile.direct"
+```
+
+Để cập nhật báo cáo với giám khảo đã cấu hình trên endpoint Ollama ở localhost và môi trường Python bên dưới, chạy từ thư mục gốc:
+
+```powershell
+docker compose -f docker-compose.advisor.yml cp results/docker-pilot/tn2-expanded.dataset.jsonl backend:/tmp/expanded.jsonl
+docker compose -f docker-compose.advisor.yml exec -T backend python manage.py evaluate_advisor /tmp/expanded.jsonl --hyde-mode combined --output /tmp/tn2-grounded.jsonl
+docker compose -f docker-compose.advisor.yml cp backend:/tmp/tn2-grounded.jsonl results/docker-pilot/
+docker compose -f docker-compose.advisor.yml cp backend:/tmp/tn2-grounded.summary.json results/docker-pilot/
+.venv-eval/Scripts/python -X utf8 scripts/ragas_judge.py results/docker-pilot/tn2-grounded.jsonl --timeout 1200 --model tz-ragas-direct:8b --export-examples
+node --test tests/ragas-report.test.mjs
+docker compose -f docker-compose.advisor.yml up -d --build --no-deps web
+```
+
+Nếu chạy trình chấm trong mạng Docker của dự án, thêm `--base-url http://ollama:11434/v1`. Web đóng gói ba tệp `*.ragas.summary.json`, `*.ragas.jsonl` và `*.ragas.examples.json` của TN2 khi build. Chỉ dùng dữ liệu thử nghiệm được phép công khai vì trình duyệt tải được nội dung này.
+
+#### Chạy ma trận thí nghiệm
+
 Chạy trọn ma trận bằng `scripts/run_advisor_experiments.py`. Runner dùng kết quả Qwen3-4B có HyDE kết hợp câu gốc và reranker làm mốc chung cho TN1, TN2 và TN4. `--plan` in các cấu hình mà không gọi model. Khi cần chạy thử trên bộ nháp, thêm `--pilot --limit-per-group 1`.
 
 ```bash

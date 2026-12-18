@@ -142,7 +142,12 @@ class ChatTests(TestCase):
 
     def test_concurrent_request_rejected(self):
         cache.add(f'advisor-lock:{self.user.pk}', True)
-        self.assertEqual(self.post({'message': 'test'}).status_code, 409)
+        self.assertTrue(self.client.get('/api/chat/').json()['processing'])
+        for _ in range(6):
+            self.assertEqual(self.post({'message': 'test'}).status_code, 409)
+        self.assertIsNone(cache.get(f'chat-rate:{self.user.pk}'))
+        cache.delete(f'advisor-lock:{self.user.pk}')
+        self.assertFalse(self.client.get('/api/chat/').json()['processing'])
 
     def test_cart_validation_checks_current_stock(self):
         response = self.client.post('/api/advisor/validate/', {

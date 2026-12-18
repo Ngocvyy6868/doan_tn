@@ -30,9 +30,12 @@ def chat(request):
     if not request.user.is_authenticated:
         return JsonResponse({'message': 'Vui lòng đăng nhập để dùng chatbot.'}, status=401)
     session = current_session(request)
+    lock_key = f'advisor-lock:{request.user.pk}'
     if request.method == 'GET':
+        processing = bool(cache.get(lock_key))
         history = list(session.messages.order_by('-id')[:12])[::-1] if session else []
         return JsonResponse({'csrf_token': get_token(request),
+                             'processing': processing,
                              'history': [serialize_message(m) for m in history],
                              'requirements': session.state.get('sheet', {}) if session else {}})
     if request.method == 'DELETE':
@@ -57,14 +60,13 @@ def chat(request):
         return JsonResponse({'message': 'Yêu cầu đổi linh kiện không hợp lệ.'}, status=400)
     if not isinstance(selected, list) or len(selected) > 10 or any(not isinstance(i, str) or len(i) > 64 for i in selected) or len(set(selected)) != len(selected):
         return JsonResponse({'message': 'Danh sách sản phẩm không hợp lệ.'}, status=400)
-    rate_key = f'chat-rate:{request.user.pk}'
-    cache.add(rate_key, 0, timeout=60)
-    if cache.incr(rate_key) > 5:
-        return JsonResponse({'message': 'Bạn gửi quá nhanh. Vui lòng chờ một phút.'}, status=429)
-    lock_key = f'advisor-lock:{request.user.pk}'
     if not cache.add(lock_key, True, timeout=180):
         return JsonResponse({'message': 'Đang xử lý yêu cầu trước. Vui lòng chờ.'}, status=409)
     try:
+        rate_key = f'chat-rate:{request.user.pk}'
+        cache.add(rate_key, 0, timeout=60)
+        if cache.incr(rate_key) > 5:
+            return JsonResponse({'message': 'Bạn gửi quá nhanh. Vui lòng chờ một phút.'}, status=429)
         catalog = [adapt(p) for p in Product.objects.select_related('category').defer('embedding').order_by('id')]
         catalog = [p for p in catalog if available(p)]
         if any(i not in {p['id'] for p in catalog} for i in selected):

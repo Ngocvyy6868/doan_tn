@@ -135,8 +135,11 @@ def hybrid_search(query, hypothetical, catalog):
     ranked = sorted(scores, key=lambda key: (-scores[key], key))[:40]
     # Một ứng viên thì không có gì để xếp hạng lại; bỏ qua để khỏi tốn ~0,6 s CPU mỗi nhóm linh kiện.
     if settings.ADVISOR_RERANK and len(ranked) > 1:
-        predictions = reranker_model().predict([(query, search_text(by_id[key])) for key in ranked])
-        ranked = [key for _, key in sorted(zip(map(float, predictions), ranked), reverse=True)]
+        # Keep the rest of the hybrid ranking available without scoring it again on CPU.
+        limit = max(settings.ADVISOR_ASSEMBLY_TOP_K, settings.ADVISOR_RERANK_LIMIT)
+        shortlist = ranked[:limit]
+        predictions = reranker_model().predict([(query, search_text(by_id[key])) for key in shortlist])
+        ranked[:limit] = [key for _, key in sorted(zip(map(float, predictions), shortlist), reverse=True)]
     return ranked, {'mode': 'hybrid', 'hyde': bool(hypothetical),
                     'hyde_mode': settings.ADVISOR_HYDE_MODE if hypothetical else None,
                     'embedding_model': settings.ADVISOR_EMBEDDING_MODEL,

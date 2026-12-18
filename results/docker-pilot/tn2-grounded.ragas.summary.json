@@ -1,0 +1,44 @@
+{
+  "model": "techzone-qwen3-4b",
+  "selector": "rules",
+  "hyde": "combined",
+  "reranker": true,
+  "embedding_model": "BAAI/bge-m3",
+  "judge_model": "tz-ragas-direct:8b",
+  "cases": 9,
+  "retrieval_samples": 8,
+  "generation_samples": 8,
+  "scored_samples": {
+    "llm_context_precision_with_reference": 8,
+    "context_recall": 8,
+    "faithfulness": 8,
+    "answer_relevancy": 8
+  },
+  "metrics": {
+    "llm_context_precision_with_reference": 0.5347222221788195,
+    "context_recall": 0.2916666666666667,
+    "faithfulness": 0.9385416666666667,
+    "answer_relevancy": 0.6846262797726019
+  },
+  "by_group": {
+    "complete": {
+      "llm_context_precision_with_reference": 0.06944444444097223,
+      "context_recall": 0.08333333333333333,
+      "faithfulness": 0.8770833333333333,
+      "answer_relevancy": 0.6622685702508555
+    },
+    "lookup": {
+      "llm_context_precision_with_reference": 0.9999999999166667,
+      "context_recall": 0.5,
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.7069839892943482
+    },
+    "vague": {
+      "llm_context_precision_with_reference": null,
+      "context_recall": null,
+      "faithfulness": null,
+      "answer_relevancy": null
+    }
+  },
+  "ragas_mean": 0.6123892088211887
+}

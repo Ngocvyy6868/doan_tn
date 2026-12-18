@@ -1,0 +1,16 @@
+{
+  "dataset_sha256": "0fdfe8c1e3d2bc58c47b1e93c4526a6d284230fb8e168ae75758e8b111034f12",
+  "catalog_sha256": "c503a64089e85ab4728daeeb4643694506bc6bb6b049fce25d41781c1795b03a",
+  "catalog_size": 927,
+  "label_statuses": {
+    "draft": 9
+  },
+  "cases_by_group": {
+    "vague": 1,
+    "complete": 4,
+    "lookup": 4
+  },
+  "missing_relevance_labels": [],
+  "unavailable_reference_ids": {},
+  "optional_only_clarification_cases": []
+}

@@ -6,6 +6,7 @@ RUN npm ci
 COPY index.html vite.config.mjs ./
 COPY public ./public
 COPY src ./src
+COPY results/docker-pilot/*.ragas.* ./results/docker-pilot/
 ENV VITE_API_BASE_URL=/api
 RUN npm run build
 

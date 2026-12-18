@@ -93,7 +93,7 @@ Chi tiết quan hệ: [database-erd.md](database-erd.md).
 | TN1, TN2 | Có lệnh chạy đổi model/bật tắt HyDE/reranker và xuất trace |
 | TN3 MiniLM so BGE-M3 | Chưa có index 384 chiều; production index cố định 1024, không trộn vector hai model |
 | TN4 LLM tự chọn so thuật toán luật | Chưa có runner đối chứng; pipeline production chỉ dùng thuật toán luật |
-| RAGAS với judge riêng | Xuất trường đầu vào; chưa tích hợp bộ chấm judge hay báo cáo điểm |
+| RAGAS với judge riêng | `scripts/ragas_judge.py` chấm 4 chỉ số. Admin → Đánh giá RAGAS hiển thị báo cáo thử nghiệm TN2 trong `results/docker-pilot/`. |
 | Hỗ trợ AIO/radiator, BIOS, nhiều GPU / nhiều kit RAM khác SKU | Cần mở rộng luật/dữ liệu; không suy diễn từ tên sản phẩm |
 | Kiểm chứng độ trễ <10s / chất lượng mục tiêu | Chưa đo; kiểm thử mock không chứng minh chất lượng model |
 

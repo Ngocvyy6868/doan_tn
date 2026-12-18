@@ -81,21 +81,31 @@ export default function Chatbot() {
  const productId = location.pathname.startsWith('/product/') ? decodeURIComponent(location.pathname.split('/')[2] || '') : '';
  const [open, setOpen] = useState(false), [expanded, setExpanded] = useState(readExpanded), [messages, setMessages] = useState([]);
  const [input, setInput] = useState(''), [busy, setBusy] = useState(false);
+ const [waiting, setWaiting] = useState(false);
  const [error, setError] = useState(''), [token, setToken] = useState(''), [login, setLogin] = useState(false);
  const [sessions, setSessions] = useState([]), [historyOpen, setHistoryOpen] = useState(false), [swapping, setSwapping] = useState(null);
  const bottom = useRef(null), pending = useRef(false), textarea = useRef(null);
  const loadSessions = () => fetch(endpoint + 'sessions/', {credentials:'include'}).then(r => r.ok ? r.json() : null).then(d => {if (d) setSessions(d.results);}).catch(() => {});
  useEffect(() => {
-  if (!open) return;
+  if (!open || pending.current) return;
   const controller = new AbortController();
-  fetch(endpoint, {credentials:'include', signal:controller.signal}).then(async response => {
+  let timer;
+  const refresh = () => fetch(endpoint, {credentials:'include', signal:controller.signal}).then(async response => {
    const data = await response.json();
+   if (controller.signal.aborted || pending.current) return;
    if (!response.ok) {setLogin(response.status === 401); throw new Error(data.message || 'Không tải được hội thoại.');}
    setLogin(false); setError(''); setToken(data.csrf_token); setMessages(data.history);
+   if (data.processing) {
+    if (!waiting) setWaiting(true);
+    else timer = setTimeout(refresh, 3000);
+    return;
+   }
+   if (waiting) {setWaiting(false); return;}
    loadSessions();
-  }).catch(e => {if (e.name !== 'AbortError') setError(e.message);});
-  return () => controller.abort();
- }, [open]);
+  }).catch(e => {if (!controller.signal.aborted) {setWaiting(false); setError(e.message);}});
+  refresh();
+  return () => {clearTimeout(timer); controller.abort();};
+ }, [open, waiting]);
  useEffect(() => {bottom.current?.scrollIntoView({behavior:'smooth', block:'end'});}, [messages, busy, open, expanded]);
  useEffect(() => {
   const openChat = () => setOpen(true);
@@ -119,7 +129,7 @@ export default function Chatbot() {
 
  async function send(text = input, swapIds = null) {
   text = text.trim();
-  if (!text || pending.current || !token || login) return;
+  if (!text || pending.current || waiting || !token || login) return;
   pending.current = true; setBusy(true); setError('');
   setMessages(items => [...items, {role:'user', text, optimistic:true}]); setInput('');
   try {
@@ -127,13 +137,20 @@ export default function Chatbot() {
     headers:{'Content-Type':'application/json', 'X-CSRFToken':token},
     // swapIds: khách bấm "Đổi" một linh kiện; backend ghim sản phẩm mới và lắp lại phần còn lại.
     body:JSON.stringify(swapIds ? {message:text, product_ids:swapIds, swap:true} : {message:text, product_ids:pinCurrent && productId ? [productId] : []}), signal:AbortSignal.timeout(145000)});
+   if (response.status === 409 || response.status === 504) {
+    setMessages(items => items.filter(m => !m.optimistic));
+    setInput(text); setWaiting(true);
+    return;
+   }
    const data = await response.json();
    if (!response.ok) {setLogin(response.status === 401); throw new Error(data.message || 'Không gửi được câu hỏi. Hãy mở lại chat để thử lại.');}
    setMessages(items => [...items.map(m => m.optimistic ? {role:m.role, text:m.text} : m), {...data, role:'assistant', text:data.answer}]);
    if (messages.length === 0) loadSessions();
   } catch(e) {
    setMessages(items => items.filter(m => !m.optimistic)); setInput(text);
-   setError(e.name === 'TimeoutError' ? 'Phản hồi quá lâu. Vui lòng thử lại.' : e.message);
+   // The server may still save the reply after the browser stops waiting.
+   if (e.name === 'TimeoutError') setWaiting(true);
+   else setError(e.message);
   }
   finally {pending.current = false; setBusy(false); textarea.current?.focus();}
  }
@@ -191,11 +208,11 @@ export default function Chatbot() {
   } catch(e) {setError(e.message);}
  }
 
- const disabled = busy || !token || login;
+ const disabled = busy || waiting || !token || login;
  const historyList = <div className="ai-history">
   <button type="button" className="ai-new" disabled={disabled} onClick={reset}><Plus/> Hội thoại mới</button>
   <small>Lịch sử</small>
-  {sessions.length ? sessions.map(s => <button type="button" key={s.id} disabled={busy} onClick={() => restore(s.id)}>
+  {sessions.length ? sessions.map(s => <button type="button" key={s.id} disabled={disabled} onClick={() => restore(s.id)}>
    <MessageCircle/><span>{new Date(s.created_at).toLocaleString('vi-VN', {dateStyle:'short', timeStyle:'short'})}</span>
   </button>) : <p>Chưa có hội thoại nào.</p>}
  </div>;
@@ -254,7 +271,7 @@ export default function Chatbot() {
         {message.errors?.map((a,i) => <p key={i} className="ai-error">{a}</p>)}
         {message.alternatives?.missing?.length > 0 && <Alternatives data={message.alternatives}/>}
         {message.checks?.length > 0 && <Checks checks={message.checks}/>}
-        {message.can_add_to_cart && <button type="button" className="ai-add" disabled={busy} onClick={() => addBuild(message)}>
+        {message.can_add_to_cart && <button type="button" className="ai-add" disabled={disabled} onClick={() => addBuild(message)}>
          {message.over_budget > 0 ? 'Xem giá và xác nhận thêm cả bộ' : 'Thêm cả bộ vào giỏ'}
         </button>}
         {index === messages.length - 1 && message.quick_replies?.map(group => <div key={group.question} className="ai-starters" role="group" aria-label={group.question}>
@@ -266,6 +283,7 @@ export default function Chatbot() {
       <div ref={bottom}/>
      </div>
     </div>
+    {waiting && <small className="ai-footnote" role="status">Đang chờ phản hồi trước. Bạn có thể soạn câu hỏi và gửi khi nút gửi sáng lại.</small>}
     {error && <div className="ai-error ai-error-bar" role="alert">{error} {login && <a href="/login">Đăng nhập</a>}</div>}
     {productId && !login && <label className="tz-pin"><input type="checkbox" checked={pinCurrent} onChange={e=>setPinCurrent(e.target.checked)}/> Giữ linh kiện đang xem khi ráp máy</label>}
     <form className="ai-composer" onSubmit={event => {event.preventDefault(); send();}}>

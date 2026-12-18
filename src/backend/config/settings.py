@@ -50,6 +50,7 @@ ADVISOR_RERANKER_MODEL = os.getenv('ADVISOR_RERANKER_MODEL', 'BAAI/bge-reranker-
 ADVISOR_MODELS_OFFLINE = os.getenv('ADVISOR_MODELS_OFFLINE', 'true').lower() == 'true'
 ADVISOR_HYDE = os.getenv('ADVISOR_HYDE', 'true').lower() == 'true'
 ADVISOR_RERANK = os.getenv('ADVISOR_RERANK', 'true').lower() == 'true'
+ADVISOR_RERANK_LIMIT = max(1, int(os.getenv('ADVISOR_RERANK_LIMIT', '40')))
 ADVISOR_RETRIEVAL = os.getenv('ADVISOR_RETRIEVAL', 'hybrid')
 # 'pgvector' (production, 1024-dim HNSW) or 'memory' (exact search, any dimension; TN3 baselines).
 ADVISOR_VECTOR_STORE = os.getenv('ADVISOR_VECTOR_STORE', 'pgvector')

@@ -1,0 +1,9 @@
+{"id": "vague-001", "group": "vague"}
+{"id": "complete-001", "group": "complete", "llm_context_precision_with_reference": 0.0, "context_recall": 0.3333333333333333, "faithfulness": 0.6153846153846154, "answer_relevancy": 0.0}
+{"id": "complete-002", "group": "complete", "llm_context_precision_with_reference": 0.0, "context_recall": 0.0, "faithfulness": 0.45454545454545453, "answer_relevancy": 0.7896790493981781}
+{"id": "complete-003", "group": "complete", "llm_context_precision_with_reference": 0.0, "context_recall": 0.5, "faithfulness": 1.0, "answer_relevancy": 0.6854903413330397}
+{"id": "complete-004", "group": "complete", "llm_context_precision_with_reference": 0.19999999999, "context_recall": 0.0, "faithfulness": 0.8666666666666667, "answer_relevancy": 0.0}
+{"id": "lookup-001", "group": "lookup", "llm_context_precision_with_reference": 0.9999999999, "context_recall": 0.5, "faithfulness": 1.0, "answer_relevancy": 0.7109351421947429}
+{"id": "lookup-002", "group": "lookup", "llm_context_precision_with_reference": 0.9999999999, "context_recall": 0.5, "faithfulness": 1.0, "answer_relevancy": 0.6787924984042114}
+{"id": "lookup-003", "group": "lookup", "llm_context_precision_with_reference": 0.9999999999666667, "context_recall": 0.5, "faithfulness": 1.0, "answer_relevancy": 0.7586991570762947}
+{"id": "lookup-004", "group": "lookup", "llm_context_precision_with_reference": 0.9999999999, "context_recall": 0.5, "faithfulness": 1.0, "answer_relevancy": 0.6795091595021439}
