@@ -1,7 +1,10 @@
 import json
 import logging
+import time
 from django.core.cache import cache
 from django.db import transaction
+from django.db.models import F
+from django.utils import timezone
 from django.http import JsonResponse
 from django.middleware.csrf import get_token
 from django.views.decorators.http import require_http_methods
@@ -9,8 +12,10 @@ from django.views.decorators.http import require_http_methods
 from . import crm
 from .advisor.catalog import adapt, available
 from .advisor.pipeline import respond
+from .knowledge import knowledge_reply, apply_clarification
+from .farewell import farewell, is_thanks
 from .chat_service import ChatUnavailable, generate
-from .models import ChatMessage, ChatSession, Product
+from .models import ChatMessage, ChatSession, Product, FlashSale
 from .personalization import interests
 
 logger = logging.getLogger(__name__)
@@ -22,7 +27,13 @@ def current_session(request):
 
 
 def serialize_message(message):
-    return {**message.data, 'role': message.role, 'text': message.text}
+    item = {**message.data, 'role': message.role, 'text': message.text}
+    if message.role == 'assistant':
+        item['message_id'] = message.pk
+        feedback = getattr(message,'feedback',None)
+        if feedback:
+            item.update(helpful=feedback.helpful,note=feedback.note)
+    return item
 
 
 @require_http_methods(['GET', 'POST', 'DELETE'])
@@ -33,7 +44,7 @@ def chat(request):
     lock_key = f'advisor-lock:{request.user.pk}'
     if request.method == 'GET':
         processing = bool(cache.get(lock_key))
-        history = list(session.messages.order_by('-id')[:12])[::-1] if session else []
+        history = list(session.messages.select_related('feedback').order_by('-id')[:12])[::-1] if session else []
         return JsonResponse({'csrf_token': get_token(request),
                              'processing': processing,
                              'history': [serialize_message(m) for m in history],
@@ -77,14 +88,30 @@ def chat(request):
             request.session['advisor_session_id'] = session.pk
             crm.record(crm.customer_of(request.user), crm.Type.CHAT_STARTED,
                        {'session_id': session.pk, 'message': data['message'].strip()[:300]}, source=crm.Source.CUSTOMER)
-        history = [{'role': m.role, 'text': m.text} for m in
-                   list(session.messages.order_by('-id')[:12])[::-1]]
+        closing = not swap and is_thanks(data['message'])
+        recent = session.messages.order_by('-id')
+        if closing:
+            recent = recent.select_related('feedback')
+        recent = list(recent[:12])[::-1]
+        history = [{'role': m.role, 'text': m.text} for m in recent]
         # Database is durable source; cache speeds state reads and recovers after Redis eviction.
         state = cache.get(f'advisor-state:{session.pk}') or session.state
         try:
-            preferences = [] if swap else interests(crm.customer_of(request.user), catalog)
-            result, next_state = respond(data['message'].strip(), history, catalog, selected, state, generate,
-                                         swap=swap, preferences=preferences)
+            preferences = [] if swap or closing else interests(crm.customer_of(request.user), catalog)
+            started = time.monotonic()
+            reviewed = None
+            if closing:
+                invite = any(m.role == 'assistant' and m.data.get('stage') != 'farewell'
+                             and not getattr(m, 'feedback', None)
+                             for m in recent)
+                reviewed = farewell(state, invite)
+            elif not swap and not selected and '\n' not in data['message'].strip():
+                reviewed = knowledge_reply(data['message'], state)
+            result, next_state = reviewed or respond(data['message'].strip(), history, catalog, selected, state,
+                                                     generate, swap=swap, preferences=preferences)
+            if not reviewed and not swap and not selected:
+                apply_clarification(data['message'],result,next_state)
+            result['latency_ms'] = round((time.monotonic()-started)*1000)
         except ChatUnavailable as exc:
             return JsonResponse({'message': str(exc)}, status=503)
         except (ImportError, OSError, RuntimeError, ValueError) as exc:
@@ -94,20 +121,34 @@ def chat(request):
             session.state = next_state
             session.save(update_fields=['state', 'updated_at'])
             ChatMessage.objects.create(session=session, role='user', text=data['message'].strip())
-            ChatMessage.objects.create(session=session, role='assistant', text=result['answer'],
+            answer = ChatMessage.objects.create(session=session, role='assistant', text=result['answer'],
                                        data=result, latency_ms=result['latency_ms'])
+        result['message_id'] = answer.pk
         cache.set(f'advisor-state:{session.pk}', next_state, timeout=86400)
         # Keep the activity hints out of persisted conversations and subsequent extraction prompts.
         if preferences and result.get('stage') in ('clarification', 'recommendation'):
             sheet = result['requirements']
             limit = sheet.get('ngan_sach')
             pool = result['products'] if result['stage'] == 'recommendation' else catalog
-            names = [p['name'] for key in preferences for p in pool if p['id'] == key
-                     and (not limit or p['price'] <= limit)
+            eligible = {p['id']:p for p in pool if (not limit or p['price'] <= limit)
                      and (p['cat'] != 'cpu' or sheet.get('hang_cpu') in
-                          (None, 'tuy_shop', (p.get('brand') or '').lower()))]
-            if names and not sheet.get('yeu_cau_khac') and not selected:
-                result['interest_names'] = names[:2]
+                          (None, 'tuy_shop', (p.get('brand') or '').lower()))}
+            if not sheet.get('yeu_cau_khac') and not selected:
+                def add_cards(prefix, ids):
+                    cards = [{'id': k, 'name': eligible[k]['name'], 'img': eligible[k].get('img')}
+                             for k in ids if k in eligible][:2]
+                    result[prefix + '_products'] = cards
+                    result[prefix + '_names'] = [card['name'] for card in cards]
+
+                if any(k in eligible for k in preferences):
+                    add_cards('interest', preferences)
+                if result['stage'] == 'clarification':
+                    now = timezone.now()
+                    sales = dict.fromkeys(FlashSale.objects.filter(
+                        active=True, starts_at__lte=now, ends_at__gt=now, sold__lt=F('quantity')
+                    ).order_by('ends_at','pk').values_list('product_external_id',flat=True))
+                    ordered = dict.fromkeys([k for k in preferences if k in sales] + list(sales))
+                    add_cards('promotion', ordered)
         return JsonResponse(result)
     finally:
         cache.delete(lock_key)

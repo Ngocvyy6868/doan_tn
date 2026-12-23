@@ -57,6 +57,8 @@ def checked_review(source, path):
     if rows.keys() != source.keys():
         raise ValueError(f'{path}: danh sách ID khác bộ câu hỏi.')
     for key, row in rows.items():
+        if row.get('label_status') == 'pending_review':
+            raise ValueError(f'{path}: {key} chưa được người gán nhãn rà soát.')
         if row.get('messages') != source[key]['messages'] or row.get('group') != source[key]['group']:
             raise ValueError(f'{path}: {key} đã thay đổi câu hỏi hoặc nhóm.')
     return {key: label(row) for key, row in rows.items()}

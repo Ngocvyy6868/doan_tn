@@ -16,3 +16,4 @@ src/backend/exports/
 
 # Môi trường chấm RAGAS (scripts/requirements-ragas.txt)
 .venv-eval/
+results/**/*.progress.jsonl

@@ -16,6 +16,9 @@ MIN_GAMING_GPU_W = 50
 
 
 def suits_group(p, group):
+    if p['cat'] == 'gpu' and group == 'creative':
+        # Display adapters must not become the fallback for rendering or AI.
+        return not re.search(r'\b(?:geforce\s*(?:gt\s*)?|gt\s*)(?:710|730|1030)\b', fold(p.get('name', '')))
     if p['cat'] != 'gpu' or group != 'gaming':
         return True
     watt = number(p.get('specs', {}).get('tdp_w'))
@@ -292,6 +295,9 @@ def assemble(sheet, catalog, ranked_ids=(), selected_ids=(), retrieve=None, top_
             candidates = [p for p in candidates if p['id'] == pinned[cat]['id']]
         elif cat == 'cooler' and cases:
             candidates = [p for p in candidates if any(not blocked(check_build(chosen + [p, c], final=False)) for c in cases)]
+        # Keep incompatible sockets and memory standards out of the shortlist.
+        if retrieve and cat in ('mainboard', 'ram'):
+            candidates = [p for p in candidates if not blocked(check_build(chosen + [p], final=False))]
         if retrieve and candidates:
             retrieved = set(list(retrieve(candidates))[:top_k])
         candidates.sort(key=lambda p: _sort_key(p, retrieved, ai=sheet['muc_dich'] == 'ai'))
@@ -327,6 +333,16 @@ def assemble(sheet, catalog, ranked_ids=(), selected_ids=(), retrieve=None, top_
             proposal = 'cheapest_complete'
     if license_product:
         chosen.append(license_product)
+    office_pair = False
+    if sheet['muc_dich'] == 'van_phong' and sheet['gom_man_hinh_phim_chuot']:
+        pair = [next((p for p in usable if p['cat']==cat and p.get('specs',{}).get('office_default') is True), None)
+                for cat in ('keyboard','mouse')]
+        if all(pair):
+            pair_cost = sum(p['price'] for p in pair)
+            if sheet.get('khong_gioi_han_ngan_sach') or peripheral_reserve > pair_cost:
+                chosen.extend(pair)
+                peripheral_reserve = max(0, peripheral_reserve - pair_cost)
+                office_pair = True
     checks = check_build(chosen)
     if group in ('gaming', 'creative') and not any(p['cat'] == 'gpu' for p in chosen):
         errors.append('Chưa chọn được GPU cho nhu cầu chơi game/đồ họa/video/AI.')
@@ -336,7 +352,7 @@ def assemble(sheet, catalog, ranked_ids=(), selected_ids=(), retrieve=None, top_
     over_budget = max(0, total + peripheral_reserve - budget)
     return {'products': chosen, 'checks': checks, 'total': total,
             'budget': budget, 'component_budget': component_budget,
-            'peripheral_reserve': peripheral_reserve, 'allocations': allocations,
+            'peripheral_reserve': peripheral_reserve, 'office_pair': office_pair, 'allocations': allocations,
             'errors': errors, 'alternatives': alternatives, 'proposal': proposal, 'over_budget': over_budget,
             # Vượt ngân sách vẫn cho thêm vào giỏ khi đủ linh kiện và tương thích; over_budget báo rõ số tiền vượt.
             'can_add_to_cart': not errors and not blocked(checks)}

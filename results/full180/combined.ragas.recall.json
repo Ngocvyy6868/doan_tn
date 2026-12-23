@@ -1,0 +1,1515 @@
+{
+  "judge_model": "tz-ragas-direct:8b",
+  "dataset_sha256": "c50e8072cbac5081f2f7580072bfa964e026ea31372281db685b985426050aea",
+  "original_catalog_sha256": "9b14c8038515ed779cf1587123a055251e47f05c8c7a11bf22d6f1ad5129b848",
+  "catalog_sha256": "9b14c8038515ed779cf1587123a055251e47f05c8c7a11bf22d6f1ad5129b848",
+  "excluded": {
+    "vague-001": "no_reference",
+    "vague-002": "no_reference",
+    "vague-003": "no_reference",
+    "vague-004": "no_reference",
+    "vague-005": "no_reference",
+    "vague-006": "no_reference",
+    "vague-007": "no_reference",
+    "vague-008": "no_reference",
+    "vague-009": "no_reference",
+    "vague-010": "no_reference",
+    "vague-011": "no_reference",
+    "vague-012": "no_reference",
+    "vague-013": "no_reference",
+    "vague-014": "no_reference",
+    "vague-015": "no_reference",
+    "vague-016": "no_reference",
+    "vague-017": "no_reference",
+    "vague-018": "no_reference",
+    "vague-019": "no_reference",
+    "vague-020": "no_reference",
+    "vague-021": "no_reference",
+    "vague-022": "no_reference",
+    "vague-023": "no_reference",
+    "vague-024": "no_reference",
+    "vague-025": "no_reference",
+    "vague-026": "no_reference",
+    "vague-027": "no_reference",
+    "vague-028": "no_reference",
+    "vague-029": "no_reference",
+    "vague-030": "no_reference",
+    "vague-031": "no_reference",
+    "vague-032": "no_reference",
+    "vague-033": "no_reference",
+    "vague-034": "no_reference",
+    "vague-035": "no_reference",
+    "vague-036": "no_reference",
+    "vague-037": "no_reference",
+    "vague-038": "no_reference",
+    "vague-039": "no_reference",
+    "vague-040": "no_reference",
+    "vague-041": "no_reference",
+    "vague-042": "no_reference",
+    "vague-043": "no_reference",
+    "vague-044": "no_reference",
+    "vague-045": "no_reference",
+    "vague-046": "no_reference",
+    "vague-047": "no_reference",
+    "vague-048": "no_reference",
+    "vague-049": "no_reference",
+    "vague-050": "no_reference",
+    "vague-051": "no_reference",
+    "vague-052": "no_reference",
+    "vague-053": "no_reference",
+    "vague-054": "no_reference",
+    "vague-055": "no_reference",
+    "vague-056": "no_reference",
+    "vague-057": "no_reference",
+    "vague-058": "no_reference",
+    "vague-059": "no_reference",
+    "vague-060": "no_reference",
+    "complete-009": "no_retrieved_context",
+    "complete-017": "no_retrieved_context",
+    "complete-019": "no_retrieved_context",
+    "complete-020": "no_retrieved_context",
+    "complete-027": "no_retrieved_context",
+    "complete-035": "no_retrieved_context",
+    "complete-039": "no_retrieved_context",
+    "complete-043": "no_retrieved_context",
+    "complete-048": "no_retrieved_context",
+    "complete-055": "no_retrieved_context",
+    "complete-057": "no_retrieved_context",
+    "lookup-008": "no_retrieved_context",
+    "lookup-011": "no_retrieved_context",
+    "lookup-017": "no_retrieved_context",
+    "lookup-023": "no_retrieved_context",
+    "lookup-033": "no_retrieved_context",
+    "lookup-034": "no_retrieved_context",
+    "lookup-042": "no_retrieved_context"
+  },
+  "cases": 180,
+  "averages": {
+    "original": 0.26062091503267976,
+    "catalog": 0.3341503267973856,
+    "products": 0.40441176470588236,
+    "full": 0.6576797385620915,
+    "full_original": 0.6184640522875817
+  },
+  "samples": [
+    {
+      "id": "complete-001",
+      "group": "complete",
+      "reference": "Cấu hình lập trình với ngân sách 70 triệu; ngân sách đã gồm màn hình, phím chuột (dự phòng 20%); đã tính Windows bản quyền. Gồm CPU, mainboard, RAM, SSD, nguồn, case. Mọi linh kiện còn hàng, đạt kiểm tra tương thích R1–R14, tổng tiền nằm trong ±5% ngân sách khả dụng; nếu không đủ hàng thì nêu rõ và đề nghị điều chỉnh ngân sách.",
+      "missing_products": [
+        "Nguồn máy tính Golden Field Field SmartCore SMC3500 350W Non Modular (Đen)",
+        "Bản quyền Microsoft Windows 11 Home 64-bit OEM (KW9-00632)"
+      ],
+      "original": 0.3333333333333333,
+      "catalog": 0.3333333333333333,
+      "products": 0.3333333333333333,
+      "full": 0.6666666666666666,
+      "full_original": 0.6666666666666666
+    },
+    {
+      "id": "complete-002",
+      "group": "complete",
+      "reference": "Cấu hình đồ họa với ngân sách 45 triệu; ngân sách chưa gồm màn hình, phím chuột; chưa gồm Windows bản quyền. Gồm CPU, mainboard, RAM, card đồ họa rời, SSD, nguồn, case. Mọi linh kiện còn hàng, đạt kiểm tra tương thích R1–R14, tổng tiền nằm trong ±5% ngân sách khả dụng; nếu không đủ hàng thì nêu rõ và đề nghị điều chỉnh ngân sách.",
+      "missing_products": [
+        "Card màn hình Leadtek NVIDIA RTX A1000 8GB GDDR6",
+        "DeepCool DA500 500W 80 Plus Bronze"
+      ],
+      "original": 0.3333333333333333,
+      "catalog": 0.3333333333333333,
+      "products": 0.16666666666666666,
+      "full": 1.0,
+      "full_original": 1.0
+    },
+    {
+      "id": "complete-003",
+      "group": "complete",
+      "reference": "Cấu hình chạy AI với ngân sách 100 triệu; ngân sách chưa gồm màn hình, phím chuột; chưa gồm Windows bản quyền. Gồm CPU, mainboard, RAM, card đồ họa rời, SSD, nguồn, case. Mọi linh kiện còn hàng, đạt kiểm tra tương thích R1–R14, tổng tiền nằm trong ±5% ngân sách khả dụng; nếu không đủ hàng thì nêu rõ và đề nghị điều chỉnh ngân sách.",
+      "missing_products": [
+        "CPU AMD Ryzen 9 9950X3D (AM5, 16 nhân 32 luồng, 170W)",
+        "Card màn hình ASUS Prime Radeon™ RX 9070 XT OC Edition 16GB GDDR6 16GB GDDR6 (PRIME-RX9070XT-O16G)",
+        "Case máy tính Gigabyte AORUS C700 GLASS Đen"
+      ],
+      "original": 0.3333333333333333,
+      "catalog": 0.3333333333333333,
+      "products": 0.3333333333333333,
+      "full": 0.75,
+      "full_original": 0.75
+    },
+    {
+      "id": "complete-004",
+      "group": "complete",
+      "reference": "Cấu hình lập trình với ngân sách 30 triệu; ngân sách đã gồm màn hình, phím chuột (dự phòng 20%); chưa gồm Windows bản quyền. Gồm CPU, mainboard, RAM, SSD, nguồn, case. Mọi linh kiện còn hàng, đạt kiểm tra tương thích R1–R14, tổng tiền nằm trong ±5% ngân sách khả dụng; nếu không đủ hàng thì nêu rõ và đề nghị điều chỉnh ngân sách.",
+      "missing_products": [],
+      "original": 0.3333333333333333,
+      "catalog": 0.3333333333333333,
+      "products": 0.16666666666666666,
+      "full": 0.6666666666666666,
+      "full_original": 0.6666666666666666
+    },
+    {
+      "id": "complete-005",
+      "group": "complete",
+      "reference": "Cấu hình chạy AI với ngân sách 70 triệu; ngân sách đã gồm màn hình, phím chuột (dự phòng 20%); chưa gồm Windows bản quyền. Gồm CPU, mainboard, RAM, card đồ họa rời, SSD, nguồn, case. Mọi linh kiện còn hàng, đạt kiểm tra tương thích R1–R14, tổng tiền nằm trong ±5% ngân sách khả dụng; nếu không đủ hàng thì nêu rõ và đề nghị điều chỉnh ngân sách.",
+      "missing_products": [
+        "CPU AMD Ryzen 9 5950X Tray (3.4 GHz Upto 4.9GHz / 72MB / 16 Cores, 32 Threads / 105W / Socket AM4) (Full VAT)",
+        "Mainboard Msi MAG B550M MORTAR MAX WiFi 6 DDR4",
+        "RAM DDR4 APACER OC NOX 64GB 3200MHz (2x32G)",
+        "Card đồ họa Gigabyte GAMING OC Radeon RX 9060 XT 16 GB card đồ họa",
+        "Ổ cứng SSD Crucial BX500 2TB SATA 3",
+        "Nguồn máy tính Xigmatek X-Power III Arctic 500 450W 80 Plus Non Modular (Trắng)",
+        "Case máy tính Corsair 3500X LX-R RGB iCUE LINK Tempered Glass Mid-Tower Đen"
+      ],
+      "original": 0.5,
+      "catalog": 0.5,
+      "products": 0.6666666666666666,
+      "full": 0.8333333333333334,
+      "full_original": 0.8333333333333334
+    },
+    {
+      "id": "complete-006",
+      "group": "complete",
+      "reference": "Cấu hình dựng video với ngân sách 45 triệu; ngân sách chưa gồm màn hình, phím chuột; đã tính Windows bản quyền. Gồm CPU, mainboard, RAM, card đồ họa rời, SSD, nguồn, case. Mọi linh kiện còn hàng, đạt kiểm tra tương thích R1–R14, tổng tiền nằm trong ±5% ngân sách khả dụng; nếu không đủ hàng thì nêu rõ và đề nghị điều chỉnh ngân sách.",
+      "missing_products": [
+        "Mainboard Msi MAG B550M MORTAR MAX WiFi 6 DDR4",
+        "DeepCool DA500 500W 80 Plus Bronze",
+        "Bản quyền Microsoft Windows 11 Home 64-bit OEM (KW9-00632)"
+      ],
+      "original": 0.3333333333333333,
+      "catalog": 0.3333333333333333,
+      "products": 0.4,
+      "full": 0.6666666666666666,
+      "full_original": 0.6666666666666666
+    },
+    {
+      "id": "complete-007",
+      "group": "complete",
+      "reference": "Cấu hình học tập với ngân sách 12 triệu; ngân sách đã gồm màn hình, phím chuột (dự phòng 20%); đã tính Windows bản quyền. Gồm CPU, mainboard, RAM, SSD, nguồn, case. Mọi linh kiện còn hàng, đạt kiểm tra tương thích R1–R14, tổng tiền nằm trong ±5% ngân sách khả dụng; nếu không đủ hàng thì nêu rõ và đề nghị điều chỉnh ngân sách.",
+      "missing_products": [
+        "Ram Exascend Essential-X DDR4 8GB (1x8GB) U-DIMM 3200MHz (ES08G4U3200AU)",
+        "Bản quyền Microsoft Windows 11 Home 64-bit OEM (KW9-00632)"
+      ],
+      "original": 0.0,
+      "catalog": 0.0,
+      "products": 0.5,
+      "full": 0.75,
+      "full_original": 0.75
+    },
+    {
+      "id": "complete-008",
+      "group": "complete",
+      "reference": "Cấu hình dựng video với ngân sách 20 triệu; ngân sách chưa gồm màn hình, phím chuột; chưa gồm Windows bản quyền. Gồm CPU, mainboard, RAM, card đồ họa rời, SSD, nguồn, case. Mọi linh kiện còn hàng, đạt kiểm tra tương thích R1–R14, tổng tiền nằm trong ±5% ngân sách khả dụng; nếu không đủ hàng thì nêu rõ và đề nghị điều chỉnh ngân sách.",
+      "missing_products": [
+        "AMD Ryzen 3 3200G MPK",
+        "Ram Exascend Essential-X DDR4 8GB (1x8GB) U-DIMM 3200MHz (ES08G4U3200AU)",
+        "Card màn hình Colorful GeForce RTX 3060 Ti NB DUO V2 LHR-V 8GB GDDR6",
+        "Case máy tính Xigmatek XS-29 Đen"
+      ],
+      "original": 0.3333333333333333,
+      "catalog": 0.3333333333333333,
+      "products": 0.3333333333333333,
+      "full": 0.75,
+      "full_original": 0.75
+    },
+    {
+      "id": "complete-010",
+      "group": "complete",
+      "reference": "Cấu hình văn phòng với ngân sách 45 triệu; ngân sách chưa gồm màn hình, phím chuột; chưa gồm Windows bản quyền. Gồm CPU, mainboard, RAM, SSD, nguồn, case. Mọi linh kiện còn hàng, đạt kiểm tra tương thích R1–R14, tổng tiền nằm trong ±5% ngân sách khả dụng; nếu không đủ hàng thì nêu rõ và đề nghị điều chỉnh ngân sách.",
+      "missing_products": [
+        "Nguồn máy tính Golden Field Field SmartCore SMC3500 350W Non Modular (Đen)"
+      ],
+      "original": 0.5,
+      "catalog": 0.5,
+      "products": 0.6666666666666666,
+      "full": 0.75,
+      "full_original": 0.75
+    },
+    {
+      "id": "complete-011",
+      "group": "complete",
+      "reference": "Cấu hình lập trình với ngân sách 30 triệu; ngân sách đã gồm màn hình, phím chuột (dự phòng 20%); chưa gồm Windows bản quyền. Gồm CPU, mainboard, RAM, SSD, nguồn, case. Mọi linh kiện còn hàng, đạt kiểm tra tương thích R1–R14, tổng tiền nằm trong ±5% ngân sách khả dụng; nếu không đủ hàng thì nêu rõ và đề nghị điều chỉnh ngân sách.",
+      "missing_products": [
+        "Mainboard Gigabyte H510M-H V2 DDR4"
+      ],
+      "original": 0.3333333333333333,
+      "catalog": 0.3333333333333333,
+      "products": 0.3333333333333333,
+      "full": 0.6666666666666666,
+      "full_original": 0.6666666666666666
+    },
+    {
+      "id": "complete-012",
+      "group": "complete",
+      "reference": "Cấu hình học tập với ngân sách 12 triệu; ngân sách đã gồm màn hình, phím chuột (dự phòng 20%); chưa gồm Windows bản quyền. Gồm CPU, mainboard, RAM, SSD, nguồn, case. Mọi linh kiện còn hàng, đạt kiểm tra tương thích R1–R14, tổng tiền nằm trong ±5% ngân sách khả dụng; nếu không đủ hàng thì nêu rõ và đề nghị điều chỉnh ngân sách.",
+      "missing_products": [],
+      "original": 0.6666666666666666,
+      "catalog": 0.6666666666666666,
+      "products": 0.3333333333333333,
+      "full": 0.75,
+      "full_original": 0.75
+    },
+    {
+      "id": "complete-013",
+      "group": "complete",
+      "reference": "Cấu hình học tập với ngân sách 150 triệu; ngân sách đã gồm màn hình, phím chuột (dự phòng 20%); chưa gồm Windows bản quyền. Gồm CPU, mainboard, RAM, SSD, nguồn, case. Mọi linh kiện còn hàng, đạt kiểm tra tương thích R1–R14, tổng tiền nằm trong ±5% ngân sách khả dụng; nếu không đủ hàng thì nêu rõ và đề nghị điều chỉnh ngân sách.",
+      "missing_products": [
+        "Nguồn máy tính Golden Field Field SmartCore SMC3500 350W Non Modular (Đen)"
+      ],
+      "original": 0.0,
+      "catalog": 0.0,
+      "products": 0.5,
+      "full": 0.5,
+      "full_original": 0.5
+    },
+    {
+      "id": "complete-014",
+      "group": "complete",
+      "reference": "Cấu hình chơi game với ngân sách 50 triệu; ngân sách chưa gồm màn hình, phím chuột; đã tính Windows bản quyền. Gồm CPU, mainboard, RAM, card đồ họa rời, SSD, nguồn, case. Mọi linh kiện còn hàng, đạt kiểm tra tương thích R1–R14, tổng tiền nằm trong ±5% ngân sách khả dụng; nếu không đủ hàng thì nêu rõ và đề nghị điều chỉnh ngân sách.",
+      "missing_products": [
+        "Mainboard Msi MAG B550M MORTAR MAX WiFi 6 DDR4",
+        "Nguồn máy tính Xigmatek X-Power III Arctic 500 450W 80 Plus Non Modular (Trắng)",
+        "Bản quyền Microsoft Windows 11 Home 64-bit OEM (KW9-00632)"
+      ],
+      "original": 0.0,
+      "catalog": 0.0,
+      "products": 0.3333333333333333,
+      "full": 0.6666666666666666,
+      "full_original": 0.6666666666666666
+    },
+    {
+      "id": "complete-015",
+      "group": "complete",
+      "reference": "Cấu hình chạy AI với ngân sách 50 triệu; ngân sách đã gồm màn hình, phím chuột (dự phòng 20%); chưa gồm Windows bản quyền. Gồm CPU, mainboard, RAM, card đồ họa rời, SSD, nguồn, case. Mọi linh kiện còn hàng, đạt kiểm tra tương thích R1–R14, tổng tiền nằm trong ±5% ngân sách khả dụng; nếu không đủ hàng thì nêu rõ và đề nghị điều chỉnh ngân sách.",
+      "missing_products": [
+        "CPU Intel Core Ultra 7 270K Plus (Intel LGA1851, 24 Nhân, 24 Luồng, 3.7 GHz - Turbo 5.5Ghz, Cache 36MB)",
+        "DeepCool DA500 500W 80 Plus Bronze"
+      ],
+      "original": 0.0,
+      "catalog": 0.0,
+      "products": 0.2,
+      "full": 0.75,
+      "full_original": 0.75
+    },
+    {
+      "id": "complete-016",
+      "group": "complete",
+      "reference": "Cấu hình học tập với ngân sách 70 triệu; ngân sách chưa gồm màn hình, phím chuột; chưa gồm Windows bản quyền. Gồm CPU, mainboard, RAM, SSD, nguồn, case. Mọi linh kiện còn hàng, đạt kiểm tra tương thích R1–R14, tổng tiền nằm trong ±5% ngân sách khả dụng; nếu không đủ hàng thì nêu rõ và đề nghị điều chỉnh ngân sách.",
+      "missing_products": [
+        "Nguồn máy tính Golden Field Field SmartCore SMC3500 350W Non Modular (Đen)"
+      ],
+      "original": 0.6666666666666666,
+      "catalog": 0.6666666666666666,
+      "products": 0.5,
+      "full": 0.75,
+      "full_original": 0.75
+    },
+    {
+      "id": "complete-018",
+      "group": "complete",
+      "reference": "Cấu hình chạy AI với ngân sách 80 triệu; ngân sách chưa gồm màn hình, phím chuột; đã tính Windows bản quyền. Gồm CPU, mainboard, RAM, card đồ họa rời, SSD, nguồn, case. Mọi linh kiện còn hàng, đạt kiểm tra tương thích R1–R14, tổng tiền nằm trong ±5% ngân sách khả dụng; nếu không đủ hàng thì nêu rõ và đề nghị điều chỉnh ngân sách.",
+      "missing_products": [
+        "CPU AMD Ryzen 9 5950X Tray (3.4 GHz Upto 4.9GHz / 72MB / 16 Cores, 32 Threads / 105W / Socket AM4) (Full VAT)",
+        "Mainboard Msi MAG B550M MORTAR MAX WiFi 6 DDR4",
+        "RAM DDR4 APACER OC NOX 64GB 3200MHz (2x32G)",
+        "Card màn hình ASUS Prime Radeon™ RX 9070 XT OC Edition 16GB GDDR6 16GB GDDR6 (PRIME-RX9070XT-O16G)",
+        "Nguồn máy tính Golden Field GPB650 650W 80 Plus Bronze Semi Modular (Đen)",
+        "Case máy tính Gigabyte AORUS C700 GLASS Đen",
+        "Bản quyền Microsoft Windows 11 Home 64-bit OEM (KW9-00632)"
+      ],
+      "original": 0.0,
+      "catalog": 0.0,
+      "products": 0.3333333333333333,
+      "full": 0.75,
+      "full_original": 0.75
+    },
+    {
+      "id": "complete-021",
+      "group": "complete",
+      "reference": "Cấu hình chơi game với ngân sách 20 triệu; ngân sách chưa gồm màn hình, phím chuột; chưa gồm Windows bản quyền. Gồm CPU, mainboard, RAM, card đồ họa rời, SSD, nguồn, case. Mọi linh kiện còn hàng, đạt kiểm tra tương thích R1–R14, tổng tiền nằm trong ±5% ngân sách khả dụng; nếu không đủ hàng thì nêu rõ và đề nghị điều chỉnh ngân sách.",
+      "missing_products": [],
+      "original": 0.0,
+      "catalog": 0.0,
+      "products": 0.3333333333333333,
+      "full": 0.75,
+      "full_original": 0.75
+    },
+    {
+      "id": "complete-022",
+      "group": "complete",
+      "reference": "Cấu hình đồ họa với ngân sách 45 triệu; ngân sách chưa gồm màn hình, phím chuột; chưa gồm Windows bản quyền. Gồm CPU, mainboard, RAM, card đồ họa rời, SSD, nguồn, case. Mọi linh kiện còn hàng, đạt kiểm tra tương thích R1–R14, tổng tiền nằm trong ±5% ngân sách khả dụng; nếu không đủ hàng thì nêu rõ và đề nghị điều chỉnh ngân sách.",
+      "missing_products": [
+        "Nguồn máy tính Xigmatek X-Power III Arctic 500 450W 80 Plus Non Modular (Trắng)"
+      ],
+      "original": 0.0,
+      "catalog": 0.0,
+      "products": 0.3333333333333333,
+      "full": 0.75,
+      "full_original": 0.75
+    },
+    {
+      "id": "complete-023",
+      "group": "complete",
+      "reference": "Cấu hình văn phòng với ngân sách 50 triệu; ngân sách đã gồm màn hình, phím chuột (dự phòng 20%); chưa gồm Windows bản quyền. Gồm CPU, mainboard, RAM, SSD, nguồn, case. Mọi linh kiện còn hàng, đạt kiểm tra tương thích R1–R14, tổng tiền nằm trong ±5% ngân sách khả dụng; nếu không đủ hàng thì nêu rõ và đề nghị điều chỉnh ngân sách.",
+      "missing_products": [
+        "Nguồn máy tính Golden Field Field SmartCore SMC3500 350W Non Modular (Đen)"
+      ],
+      "original": 0.25,
+      "catalog": 0.25,
+      "products": 0.3333333333333333,
+      "full": 0.75,
+      "full_original": 0.75
+    },
+    {
+      "id": "complete-024",
+      "group": "complete",
+      "reference": "Cấu hình văn phòng với ngân sách 25 triệu; ngân sách chưa gồm màn hình, phím chuột; chưa gồm Windows bản quyền. Gồm CPU, mainboard, RAM, SSD, nguồn, case. Mọi linh kiện còn hàng, đạt kiểm tra tương thích R1–R14, tổng tiền nằm trong ±5% ngân sách khả dụng; nếu không đủ hàng thì nêu rõ và đề nghị điều chỉnh ngân sách.",
+      "missing_products": [
+        "Nguồn máy tính Golden Field Field SmartCore SMC3500 350W Non Modular (Đen)"
+      ],
+      "original": 0.3333333333333333,
+      "catalog": 0.3333333333333333,
+      "products": 0.6666666666666666,
+      "full": 0.8333333333333334,
+      "full_original": 0.8333333333333334
+    },
+    {
+      "id": "complete-025",
+      "group": "complete",
+      "reference": "Cấu hình chạy AI với ngân sách 150 triệu; ngân sách chưa gồm màn hình, phím chuột; đã tính Windows bản quyền. Gồm CPU, mainboard, RAM, card đồ họa rời, SSD, nguồn, case. Mọi linh kiện còn hàng, đạt kiểm tra tương thích R1–R14, tổng tiền nằm trong ±5% ngân sách khả dụng; nếu không đủ hàng thì nêu rõ và đề nghị điều chỉnh ngân sách.",
+      "missing_products": [
+        "CPU Intel Core i9-14900KS (24 nhân 32 luồng - Boost tối đa 6.2 GHz - 36MB - 1700)",
+        "Ram Corsair Vengeance RGB Grey Heatspreader C36 96GB (2x48GB) 6000 MHz DDR5 (CMH96GX5M2E6000C36)",
+        "Ổ cứng HDD Seagate IronWolf 10TB 3.5 inch (ST10000VN000)",
+        "Nguồn máy tính Thermaltake Smart BM2 550W 80 Plus Bronze Semi Modular (Đen)",
+        "Vỏ case HYTE Y70 Touch Infinity Pitch Black",
+        "Bản quyền Microsoft Windows 11 Home 64-bit OEM (KW9-00632)"
+      ],
+      "original": 0.3333333333333333,
+      "catalog": 0.3333333333333333,
+      "products": 0.3333333333333333,
+      "full": 0.6666666666666666,
+      "full_original": 0.6666666666666666
+    },
+    {
+      "id": "complete-026",
+      "group": "complete",
+      "reference": "Cấu hình dựng video với ngân sách 50 triệu; ngân sách đã gồm màn hình, phím chuột (dự phòng 20%); chưa gồm Windows bản quyền. Gồm CPU, mainboard, RAM, card đồ họa rời, SSD, nguồn, case. Mọi linh kiện còn hàng, đạt kiểm tra tương thích R1–R14, tổng tiền nằm trong ±5% ngân sách khả dụng; nếu không đủ hàng thì nêu rõ và đề nghị điều chỉnh ngân sách.",
+      "missing_products": [
+        "AMD Ryzen 3 3200G MPK",
+        "Ram Exascend Essential-X DDR4 8GB (1x8GB) U-DIMM 3200MHz (ES08G4U3200AU)",
+        "Card màn hình ASUS Dual GeForce RTX 5060 Ti 16GB GDDR7 OC Edition",
+        "Acer FA100 256GB M.2 2280 NVMe PCIe Gen3 x4",
+        "Nguồn máy tính Xigmatek POLIMA M12-600 450W(Bạc)",
+        "Case máy tính Xigmatek XS-29 Đen"
+      ],
+      "original": 0.0,
+      "catalog": 0.0,
+      "products": 0.25,
+      "full": 0.75,
+      "full_original": 0.75
+    },
+    {
+      "id": "complete-028",
+      "group": "complete",
+      "reference": "Cấu hình văn phòng với ngân sách 40 triệu; ngân sách chưa gồm màn hình, phím chuột; chưa gồm Windows bản quyền. Gồm CPU, mainboard, RAM, SSD, nguồn, case. Mọi linh kiện còn hàng, đạt kiểm tra tương thích R1–R14, tổng tiền nằm trong ±5% ngân sách khả dụng; nếu không đủ hàng thì nêu rõ và đề nghị điều chỉnh ngân sách.",
+      "missing_products": [
+        "Nguồn máy tính Golden Field Field SmartCore SMC3500 350W Non Modular (Đen)"
+      ],
+      "original": 0.6666666666666666,
+      "catalog": 0.6666666666666666,
+      "products": 0.5,
+      "full": 0.8333333333333334,
+      "full_original": 0.8333333333333334
+    },
+    {
+      "id": "complete-029",
+      "group": "complete",
+      "reference": "Cấu hình văn phòng với ngân sách 25 triệu; ngân sách chưa gồm màn hình, phím chuột; chưa gồm Windows bản quyền. Gồm CPU, mainboard, RAM, SSD, nguồn, case. Mọi linh kiện còn hàng, đạt kiểm tra tương thích R1–R14, tổng tiền nằm trong ±5% ngân sách khả dụng; nếu không đủ hàng thì nêu rõ và đề nghị điều chỉnh ngân sách.",
+      "missing_products": [
+        "Mainboard Gigabyte H510M-H V2 DDR4",
+        "Nguồn máy tính Golden Field Field SmartCore SMC3500 350W Non Modular (Đen)"
+      ],
+      "original": 0.0,
+      "catalog": 0.0,
+      "products": 0.25,
+      "full": 0.75,
+      "full_original": 0.75
+    },
+    {
+      "id": "complete-030",
+      "group": "complete",
+      "reference": "Cấu hình lập trình với ngân sách 25 triệu; ngân sách đã gồm màn hình, phím chuột (dự phòng 20%); chưa gồm Windows bản quyền. Gồm CPU, mainboard, RAM, SSD, nguồn, case. Mọi linh kiện còn hàng, đạt kiểm tra tương thích R1–R14, tổng tiền nằm trong ±5% ngân sách khả dụng; nếu không đủ hàng thì nêu rõ và đề nghị điều chỉnh ngân sách.",
+      "missing_products": [
+        "Mainboard Gigabyte H510M-H V2 DDR4",
+        "Nguồn máy tính Golden Field Field SmartCore SMC3500 350W Non Modular (Đen)"
+      ],
+      "original": 0.25,
+      "catalog": 0.25,
+      "products": 0.25,
+      "full": 0.6666666666666666,
+      "full_original": 0.6666666666666666
+    },
+    {
+      "id": "complete-031",
+      "group": "complete",
+      "reference": "Cấu hình dựng video với ngân sách 20 triệu; ngân sách chưa gồm màn hình, phím chuột; đã tính Windows bản quyền. Gồm CPU, mainboard, RAM, card đồ họa rời, SSD, nguồn, case. Mọi linh kiện còn hàng, đạt kiểm tra tương thích R1–R14, tổng tiền nằm trong ±5% ngân sách khả dụng; nếu không đủ hàng thì nêu rõ và đề nghị điều chỉnh ngân sách.",
+      "missing_products": [
+        "Mainboard Asus PRIME B760M-F WiFi 6 DDR5",
+        "Nguồn máy tính Xigmatek POLIMA M12-600 450W(Bạc)",
+        "Case máy tính Xigmatek XS-29 Đen",
+        "Bản quyền Microsoft Windows 11 Home 64-bit OEM (KW9-00632)"
+      ],
+      "original": 0.3333333333333333,
+      "catalog": 0.3333333333333333,
+      "products": 0.25,
+      "full": 0.75,
+      "full_original": 0.75
+    },
+    {
+      "id": "complete-032",
+      "group": "complete",
+      "reference": "Cấu hình dựng video với ngân sách 70 triệu; ngân sách đã gồm màn hình, phím chuột (dự phòng 20%); chưa gồm Windows bản quyền. Gồm CPU, mainboard, RAM, card đồ họa rời, SSD, nguồn, case. Mọi linh kiện còn hàng, đạt kiểm tra tương thích R1–R14, tổng tiền nằm trong ±5% ngân sách khả dụng; nếu không đủ hàng thì nêu rõ và đề nghị điều chỉnh ngân sách.",
+      "missing_products": [
+        "Nguồn máy tính Golden Field Field SmartCore SMC3500 350W Non Modular (Đen)"
+      ],
+      "original": 0.0,
+      "catalog": 0.0,
+      "products": 0.2,
+      "full": 0.75,
+      "full_original": 0.75
+    },
+    {
+      "id": "complete-033",
+      "group": "complete",
+      "reference": "Cấu hình chạy AI với ngân sách 70 triệu; ngân sách đã gồm màn hình, phím chuột (dự phòng 20%); chưa gồm Windows bản quyền. Gồm CPU, mainboard, RAM, card đồ họa rời, SSD, nguồn, case. Mọi linh kiện còn hàng, đạt kiểm tra tương thích R1–R14, tổng tiền nằm trong ±5% ngân sách khả dụng; nếu không đủ hàng thì nêu rõ và đề nghị điều chỉnh ngân sách.",
+      "missing_products": [
+        "CPU Intel Core Ultra 7 270K Plus (Intel LGA1851, 24 Nhân, 24 Luồng, 3.7 GHz - Turbo 5.5Ghz, Cache 36MB)",
+        "Mainboard MSI MAG Z890 TOMAHAWK WIFI II DDR5",
+        "Card đồ họa Gigabyte GAMING OC Radeon RX 9060 XT 16 GB card đồ họa",
+        "DeepCool DA500 500W 80 Plus Bronze",
+        "Vỏ case HYTE Y70 Strawberry Milk CS-HYTE-Y70-SM"
+      ],
+      "original": 0.0,
+      "catalog": 0.0,
+      "products": 0.2,
+      "full": 0.75,
+      "full_original": 0.75
+    },
+    {
+      "id": "complete-034",
+      "group": "complete",
+      "reference": "Cấu hình học tập với ngân sách 60 triệu; ngân sách đã gồm màn hình, phím chuột (dự phòng 20%); đã tính Windows bản quyền. Gồm CPU, mainboard, RAM, SSD, nguồn, case. Mọi linh kiện còn hàng, đạt kiểm tra tương thích R1–R14, tổng tiền nằm trong ±5% ngân sách khả dụng; nếu không đủ hàng thì nêu rõ và đề nghị điều chỉnh ngân sách.",
+      "missing_products": [
+        "Nguồn máy tính Golden Field Field SmartCore SMC3500 350W Non Modular (Đen)",
+        "Bản quyền Microsoft Windows 11 Home 64-bit OEM (KW9-00632)"
+      ],
+      "original": 0.25,
+      "catalog": 0.25,
+      "products": 0.25,
+      "full": 0.5,
+      "full_original": 0.5
+    },
+    {
+      "id": "complete-036",
+      "group": "complete",
+      "reference": "Cấu hình lập trình với ngân sách 30 triệu; ngân sách chưa gồm màn hình, phím chuột; chưa gồm Windows bản quyền. Gồm CPU, mainboard, RAM, SSD, nguồn, case. Mọi linh kiện còn hàng, đạt kiểm tra tương thích R1–R14, tổng tiền nằm trong ±5% ngân sách khả dụng; nếu không đủ hàng thì nêu rõ và đề nghị điều chỉnh ngân sách.",
+      "missing_products": [],
+      "original": 0.0,
+      "catalog": 0.0,
+      "products": 0.3333333333333333,
+      "full": 0.75,
+      "full_original": 0.75
+    },
+    {
+      "id": "complete-037",
+      "group": "complete",
+      "reference": "Cấu hình lập trình với ngân sách 50 triệu; ngân sách chưa gồm màn hình, phím chuột; chưa gồm Windows bản quyền. Gồm CPU, mainboard, RAM, SSD, nguồn, case. Mọi linh kiện còn hàng, đạt kiểm tra tương thích R1–R14, tổng tiền nằm trong ±5% ngân sách khả dụng; nếu không đủ hàng thì nêu rõ và đề nghị điều chỉnh ngân sách.",
+      "missing_products": [
+        "Nguồn máy tính Golden Field Field SmartCore SMC3500 350W Non Modular (Đen)"
+      ],
+      "original": 0.6666666666666666,
+      "catalog": 0.6666666666666666,
+      "products": 0.6666666666666666,
+      "full": 0.8333333333333334,
+      "full_original": 0.8333333333333334
+    },
+    {
+      "id": "complete-038",
+      "group": "complete",
+      "reference": "Cấu hình chơi game với ngân sách 70 triệu; ngân sách chưa gồm màn hình, phím chuột; chưa gồm Windows bản quyền. Gồm CPU, mainboard, RAM, card đồ họa rời, SSD, nguồn, case. Mọi linh kiện còn hàng, đạt kiểm tra tương thích R1–R14, tổng tiền nằm trong ±5% ngân sách khả dụng; nếu không đủ hàng thì nêu rõ và đề nghị điều chỉnh ngân sách.",
+      "missing_products": [
+        "Mainboard Msi PRO X870E-P WiFi 7 DDR5",
+        "Card màn hình Asus PRIME GeForce RTX™ 5060 OC Edition 8GB GDDR7",
+        "Nguồn máy tính Xigmatek X-Power III Arctic 500 450W 80 Plus Non Modular (Trắng)"
+      ],
+      "original": 0.6666666666666666,
+      "catalog": 0.6666666666666666,
+      "products": 0.6666666666666666,
+      "full": 0.8333333333333334,
+      "full_original": 0.8333333333333334
+    },
+    {
+      "id": "complete-040",
+      "group": "complete",
+      "reference": "Cấu hình dựng video với ngân sách 80 triệu; ngân sách đã gồm màn hình, phím chuột (dự phòng 20%); chưa gồm Windows bản quyền. Gồm CPU, mainboard, RAM, card đồ họa rời, SSD, nguồn, case. Mọi linh kiện còn hàng, đạt kiểm tra tương thích R1–R14, tổng tiền nằm trong ±5% ngân sách khả dụng; nếu không đủ hàng thì nêu rõ và đề nghị điều chỉnh ngân sách.",
+      "missing_products": [
+        "Card màn hình Leadtek NVIDIA RTX A1000 8GB GDDR6",
+        "Nguồn máy tính Xigmatek X-Power III Arctic 500 450W 80 Plus Non Modular (Trắng)"
+      ],
+      "original": 0.0,
+      "catalog": 0.0,
+      "products": 0.16666666666666666,
+      "full": 1.0,
+      "full_original": 1.0
+    },
+    {
+      "id": "complete-041",
+      "group": "complete",
+      "reference": "Cấu hình văn phòng với ngân sách 60 triệu; ngân sách đã gồm màn hình, phím chuột (dự phòng 20%); đã tính Windows bản quyền. Gồm CPU, mainboard, RAM, SSD, nguồn, case. Mọi linh kiện còn hàng, đạt kiểm tra tương thích R1–R14, tổng tiền nằm trong ±5% ngân sách khả dụng; nếu không đủ hàng thì nêu rõ và đề nghị điều chỉnh ngân sách.",
+      "missing_products": [
+        "Bo mạch chủ Asus ROG STRIX Z490-E GAMING ATX LGA1200 bo mạch chủ",
+        "RAM PC Corsair Vengeance RGB RS 32GB (2 x 16GB) DDR4 3200MHz",
+        "Nguồn máy tính Golden Field Field SmartCore SMC3500 350W Non Modular (Đen)",
+        "Bản quyền Microsoft Windows 11 Home 64-bit OEM (KW9-00632)"
+      ],
+      "original": 0.3333333333333333,
+      "catalog": 0.3333333333333333,
+      "products": 0.5,
+      "full": 0.8333333333333334,
+      "full_original": 0.8333333333333334
+    },
+    {
+      "id": "complete-042",
+      "group": "complete",
+      "reference": "Cấu hình lập trình với ngân sách 18 triệu; ngân sách đã gồm màn hình, phím chuột (dự phòng 20%); đã tính Windows bản quyền. Gồm CPU, mainboard, RAM, SSD, nguồn, case. Mọi linh kiện còn hàng, đạt kiểm tra tương thích R1–R14, tổng tiền nằm trong ±5% ngân sách khả dụng; nếu không đủ hàng thì nêu rõ và đề nghị điều chỉnh ngân sách.",
+      "missing_products": [
+        "Bản quyền Microsoft Windows 11 Home 64-bit OEM (KW9-00632)"
+      ],
+      "original": 0.16666666666666666,
+      "catalog": 0.16666666666666666,
+      "products": 0.3333333333333333,
+      "full": 0.75,
+      "full_original": 0.75
+    },
+    {
+      "id": "complete-044",
+      "group": "complete",
+      "reference": "Cấu hình đồ họa với ngân sách 80 triệu; ngân sách đã gồm màn hình, phím chuột (dự phòng 20%); chưa gồm Windows bản quyền. Gồm CPU, mainboard, RAM, card đồ họa rời, SSD, nguồn, case. Mọi linh kiện còn hàng, đạt kiểm tra tương thích R1–R14, tổng tiền nằm trong ±5% ngân sách khả dụng; nếu không đủ hàng thì nêu rõ và đề nghị điều chỉnh ngân sách.",
+      "missing_products": [
+        "Nguồn máy tính Xigmatek X-Power III Arctic 500 450W 80 Plus Non Modular (Trắng)"
+      ],
+      "original": 0.0,
+      "catalog": 0.0,
+      "products": 0.16666666666666666,
+      "full": 0.75,
+      "full_original": 0.75
+    },
+    {
+      "id": "complete-045",
+      "group": "complete",
+      "reference": "Cấu hình chạy AI với ngân sách 15 triệu; ngân sách chưa gồm màn hình, phím chuột; chưa gồm Windows bản quyền. Gồm CPU, mainboard, RAM, card đồ họa rời, SSD, nguồn, case. Mọi linh kiện còn hàng, đạt kiểm tra tương thích R1–R14, tổng tiền nằm trong ±5% ngân sách khả dụng; nếu không đủ hàng thì nêu rõ và đề nghị điều chỉnh ngân sách.",
+      "missing_products": [
+        "Mainboard Asus PRIME B550M-A II-CSM WiFi 6 DDR4",
+        "Nguồn máy tính Golden Field Field SmartCore SMC3500 350W Non Modular (Đen)"
+      ],
+      "original": 0.0,
+      "catalog": 0.0,
+      "products": 0.25,
+      "full": 0.75,
+      "full_original": 0.75
+    },
+    {
+      "id": "complete-046",
+      "group": "complete",
+      "reference": "Cấu hình lập trình với ngân sách 150 triệu; ngân sách chưa gồm màn hình, phím chuột; chưa gồm Windows bản quyền. Gồm CPU, mainboard, RAM, SSD, nguồn, case. Mọi linh kiện còn hàng, đạt kiểm tra tương thích R1–R14, tổng tiền nằm trong ±5% ngân sách khả dụng; nếu không đủ hàng thì nêu rõ và đề nghị điều chỉnh ngân sách.",
+      "missing_products": [
+        "Nguồn máy tính Golden Field Field SmartCore SMC3500 350W Non Modular (Đen)"
+      ],
+      "original": 0.6666666666666666,
+      "catalog": 0.6666666666666666,
+      "products": 0.3333333333333333,
+      "full": 0.75,
+      "full_original": 0.75
+    },
+    {
+      "id": "complete-047",
+      "group": "complete",
+      "reference": "Cấu hình chơi game với ngân sách 50 triệu; ngân sách chưa gồm màn hình, phím chuột; chưa gồm Windows bản quyền. Gồm CPU, mainboard, RAM, card đồ họa rời, SSD, nguồn, case. Mọi linh kiện còn hàng, đạt kiểm tra tương thích R1–R14, tổng tiền nằm trong ±5% ngân sách khả dụng; nếu không đủ hàng thì nêu rõ và đề nghị điều chỉnh ngân sách.",
+      "missing_products": [
+        "Card đồ họa Gigabyte GAMING OC Radeon RX 9060 XT 16 GB card đồ họa",
+        "Nguồn máy tính Xigmatek X-Power III Arctic 500 450W 80 Plus Non Modular (Trắng)"
+      ],
+      "original": 0.25,
+      "catalog": 0.25,
+      "products": 0.25,
+      "full": 1.0,
+      "full_original": 1.0
+    },
+    {
+      "id": "complete-049",
+      "group": "complete",
+      "reference": "Cấu hình chơi game với ngân sách 150 triệu; ngân sách đã gồm màn hình, phím chuột (dự phòng 20%); chưa gồm Windows bản quyền. Gồm CPU, mainboard, RAM, card đồ họa rời, SSD, nguồn, case. Mọi linh kiện còn hàng, đạt kiểm tra tương thích R1–R14, tổng tiền nằm trong ±5% ngân sách khả dụng; nếu không đủ hàng thì nêu rõ và đề nghị điều chỉnh ngân sách.",
+      "missing_products": [
+        "Card màn hình Asus PRIME GeForce RTX™ 5060 OC Edition 8GB GDDR7",
+        "Nguồn máy tính Thermaltake Smart BM2 550W 80 Plus Bronze Semi Modular (Đen)"
+      ],
+      "original": 0.6666666666666666,
+      "catalog": 0.6666666666666666,
+      "products": 0.6666666666666666,
+      "full": 0.8333333333333334,
+      "full_original": 0.8333333333333334
+    },
+    {
+      "id": "complete-050",
+      "group": "complete",
+      "reference": "Cấu hình dựng video với ngân sách 80 triệu; ngân sách chưa gồm màn hình, phím chuột; đã tính Windows bản quyền. Gồm CPU, mainboard, RAM, card đồ họa rời, SSD, nguồn, case. Mọi linh kiện còn hàng, đạt kiểm tra tương thích R1–R14, tổng tiền nằm trong ±5% ngân sách khả dụng; nếu không đủ hàng thì nêu rõ và đề nghị điều chỉnh ngân sách.",
+      "missing_products": [
+        "Card màn hình ASUS Dual GeForce RTX 5060 Ti 16GB GDDR7 OC Edition",
+        "Nguồn máy tính Xigmatek X-Power III Arctic 500 450W 80 Plus Non Modular (Trắng)",
+        "Bản quyền Microsoft Windows 11 Home 64-bit OEM (KW9-00632)"
+      ],
+      "original": 0.0,
+      "catalog": 0.0,
+      "products": 0.3333333333333333,
+      "full": 0.8333333333333334,
+      "full_original": 0.8333333333333334
+    },
+    {
+      "id": "complete-051",
+      "group": "complete",
+      "reference": "Cấu hình chơi game với ngân sách 45 triệu; ngân sách đã gồm màn hình, phím chuột (dự phòng 20%); chưa gồm Windows bản quyền. Gồm CPU, mainboard, RAM, card đồ họa rời, SSD, nguồn, case. Mọi linh kiện còn hàng, đạt kiểm tra tương thích R1–R14, tổng tiền nằm trong ±5% ngân sách khả dụng; nếu không đủ hàng thì nêu rõ và đề nghị điều chỉnh ngân sách.",
+      "missing_products": [
+        "Mainboard Gigabyte H510M-H V2 DDR4",
+        "Nguồn máy tính Xigmatek X-Power III Arctic 500 450W 80 Plus Non Modular (Trắng)"
+      ],
+      "original": 0.0,
+      "catalog": 0.0,
+      "products": 0.16666666666666666,
+      "full": 0.8333333333333334,
+      "full_original": 0.8333333333333334
+    },
+    {
+      "id": "complete-052",
+      "group": "complete",
+      "reference": "Cấu hình chạy AI với ngân sách 35 triệu; ngân sách đã gồm màn hình, phím chuột (dự phòng 20%); chưa gồm Windows bản quyền. Gồm CPU, mainboard, RAM, card đồ họa rời, SSD, nguồn, case. Mọi linh kiện còn hàng, đạt kiểm tra tương thích R1–R14, tổng tiền nằm trong ±5% ngân sách khả dụng; nếu không đủ hàng thì nêu rõ và đề nghị điều chỉnh ngân sách.",
+      "missing_products": [
+        "CPU Intel Core i5-14400 (10 nhân 16 luồng - Boost to 4.7 GHz - 20MB - 1700)",
+        "Mainboard Msi B760M GAMING PLUS WiFi 6 DDR5",
+        "Card màn hình Asus TUF Gaming GeForce RTX™ 3060 V2 OC Edition 12GB GDDR6",
+        "Ổ cứng SSD Kingston SNVS/1000G 1TB M.2 NVMe",
+        "Nguồn máy tính Xigmatek X-Power III Arctic 500 450W 80 Plus Non Modular (Trắng)"
+      ],
+      "original": 0.16666666666666666,
+      "catalog": 0.16666666666666666,
+      "products": 0.16666666666666666,
+      "full": 0.8333333333333334,
+      "full_original": 0.8333333333333334
+    },
+    {
+      "id": "complete-053",
+      "group": "complete",
+      "reference": "Cấu hình đồ họa với ngân sách 20 triệu; ngân sách chưa gồm màn hình, phím chuột; chưa gồm Windows bản quyền. Gồm CPU, mainboard, RAM, card đồ họa rời, SSD, nguồn, case. Mọi linh kiện còn hàng, đạt kiểm tra tương thích R1–R14, tổng tiền nằm trong ±5% ngân sách khả dụng; nếu không đủ hàng thì nêu rõ và đề nghị điều chỉnh ngân sách.",
+      "missing_products": [
+        "Nguồn máy tính Golden Field Field SmartCore SMC3500 350W Non Modular (Đen)"
+      ],
+      "original": 0.0,
+      "catalog": 0.0,
+      "products": 0.6666666666666666,
+      "full": 0.75,
+      "full_original": 0.75
+    },
+    {
+      "id": "complete-054",
+      "group": "complete",
+      "reference": "Cấu hình văn phòng với ngân sách 35 triệu; ngân sách chưa gồm màn hình, phím chuột; chưa gồm Windows bản quyền. Gồm CPU, mainboard, RAM, SSD, nguồn, case. Mọi linh kiện còn hàng, đạt kiểm tra tương thích R1–R14, tổng tiền nằm trong ±5% ngân sách khả dụng; nếu không đủ hàng thì nêu rõ và đề nghị điều chỉnh ngân sách.",
+      "missing_products": [
+        "Nguồn máy tính Golden Field Field SmartCore SMC3500 350W Non Modular (Đen)"
+      ],
+      "original": 0.0,
+      "catalog": 0.0,
+      "products": 0.25,
+      "full": 0.8333333333333334,
+      "full_original": 0.8333333333333334
+    },
+    {
+      "id": "complete-056",
+      "group": "complete",
+      "reference": "Cấu hình dựng video với ngân sách 25 triệu; ngân sách chưa gồm màn hình, phím chuột; chưa gồm Windows bản quyền. Gồm CPU, mainboard, RAM, card đồ họa rời, SSD, nguồn, case. Mọi linh kiện còn hàng, đạt kiểm tra tương thích R1–R14, tổng tiền nằm trong ±5% ngân sách khả dụng; nếu không đủ hàng thì nêu rõ và đề nghị điều chỉnh ngân sách.",
+      "missing_products": [
+        "Mainboard Asus PRIME B550M-A II-CSM WiFi 6 DDR4",
+        "Nguồn máy tính Golden Field Field SmartCore SMC3500 350W Non Modular (Đen)"
+      ],
+      "original": 0.0,
+      "catalog": 0.0,
+      "products": 0.16666666666666666,
+      "full": 1.0,
+      "full_original": 1.0
+    },
+    {
+      "id": "complete-058",
+      "group": "complete",
+      "reference": "Cấu hình văn phòng với ngân sách 20 triệu; ngân sách chưa gồm màn hình, phím chuột; đã tính Windows bản quyền. Gồm CPU, mainboard, RAM, SSD, nguồn, case. Mọi linh kiện còn hàng, đạt kiểm tra tương thích R1–R14, tổng tiền nằm trong ±5% ngân sách khả dụng; nếu không đủ hàng thì nêu rõ và đề nghị điều chỉnh ngân sách.",
+      "missing_products": [
+        "Mainboard Asus PRIME B550M-A II-CSM WiFi 6 DDR4",
+        "Nguồn máy tính Golden Field Field SmartCore SMC3500 350W Non Modular (Đen)",
+        "Bản quyền Microsoft Windows 11 Home 64-bit OEM (KW9-00632)"
+      ],
+      "original": 0.0,
+      "catalog": 0.0,
+      "products": 0.25,
+      "full": 0.75,
+      "full_original": 0.75
+    },
+    {
+      "id": "complete-059",
+      "group": "complete",
+      "reference": "Cấu hình dựng video với ngân sách 60 triệu; ngân sách chưa gồm màn hình, phím chuột; chưa gồm Windows bản quyền. Gồm CPU, mainboard, RAM, card đồ họa rời, SSD, nguồn, case. Mọi linh kiện còn hàng, đạt kiểm tra tương thích R1–R14, tổng tiền nằm trong ±5% ngân sách khả dụng; nếu không đủ hàng thì nêu rõ và đề nghị điều chỉnh ngân sách.",
+      "missing_products": [
+        "Mainboard Gigabyte X870E AORUS MASTER WiFi 7 DDR5",
+        "Card màn hình Leadtek NVIDIA RTX A1000 8GB GDDR6",
+        "Nguồn máy tính Xigmatek X-Power III Arctic 500 450W 80 Plus Non Modular (Trắng)"
+      ],
+      "original": 0.0,
+      "catalog": 0.0,
+      "products": 0.3333333333333333,
+      "full": 0.75,
+      "full_original": 0.75
+    },
+    {
+      "id": "complete-060",
+      "group": "complete",
+      "reference": "Cấu hình dựng video với ngân sách 70 triệu; ngân sách chưa gồm màn hình, phím chuột; chưa gồm Windows bản quyền. Gồm CPU, mainboard, RAM, card đồ họa rời, SSD, nguồn, case. Mọi linh kiện còn hàng, đạt kiểm tra tương thích R1–R14, tổng tiền nằm trong ±5% ngân sách khả dụng; nếu không đủ hàng thì nêu rõ và đề nghị điều chỉnh ngân sách.",
+      "missing_products": [
+        "Bo mạch chủ GIGABYTE Z790 AORUS PRO X DDR5",
+        "Card màn hình Msi GeForce RTX™ 5060 Ti 16G SHADOW 2X OC PLUS 16GB GDDR7",
+        "Nguồn máy tính Xigmatek X-Power III Arctic 500 450W 80 Plus Non Modular (Trắng)"
+      ],
+      "original": 0.0,
+      "catalog": 0.0,
+      "products": 0.25,
+      "full": 0.75,
+      "full_original": 0.75
+    },
+    {
+      "id": "complete-061",
+      "group": "complete",
+      "reference": "Cấu hình đồ họa với ngân sách 45 triệu; ngân sách chưa gồm màn hình, phím chuột; chưa gồm Windows bản quyền. Gồm CPU, mainboard, RAM, card đồ họa rời, SSD, nguồn, case. Mọi linh kiện còn hàng, đạt kiểm tra tương thích R1–R14, tổng tiền nằm trong ±5% ngân sách khả dụng; nếu không đủ hàng thì nêu rõ và đề nghị điều chỉnh ngân sách.",
+      "missing_products": [
+        "Nguồn máy tính Xigmatek X-Power III Arctic 500 450W 80 Plus Non Modular (Trắng)"
+      ],
+      "original": 0.0,
+      "catalog": 0.0,
+      "products": 0.6666666666666666,
+      "full": 0.8333333333333334,
+      "full_original": 0.8333333333333334
+    },
+    {
+      "id": "complete-062",
+      "group": "complete",
+      "reference": "Cấu hình chơi game với ngân sách 40 triệu; ngân sách chưa gồm màn hình, phím chuột; chưa gồm Windows bản quyền. Gồm CPU, mainboard, RAM, card đồ họa rời, SSD, nguồn, case. Mọi linh kiện còn hàng, đạt kiểm tra tương thích R1–R14, tổng tiền nằm trong ±5% ngân sách khả dụng; nếu không đủ hàng thì nêu rõ và đề nghị điều chỉnh ngân sách.",
+      "missing_products": [
+        "Nguồn máy tính Xigmatek X-Power III Arctic 500 450W 80 Plus Non Modular (Trắng)"
+      ],
+      "original": 0.5,
+      "catalog": 0.5,
+      "products": 0.5,
+      "full": 0.75,
+      "full_original": 0.75
+    },
+    {
+      "id": "complete-063",
+      "group": "complete",
+      "reference": "Cấu hình đồ họa với ngân sách 12 triệu; ngân sách chưa gồm màn hình, phím chuột; đã tính Windows bản quyền. Gồm CPU, mainboard, RAM, card đồ họa rời, SSD, nguồn, case. Mọi linh kiện còn hàng, đạt kiểm tra tương thích R1–R14, tổng tiền nằm trong ±5% ngân sách khả dụng; nếu không đủ hàng thì nêu rõ và đề nghị điều chỉnh ngân sách.",
+      "missing_products": [
+        "Mainboard Gigabyte A520M K V2 DDR4",
+        "Ram Exascend Essential-X DDR4 8GB (1x8GB) U-DIMM 3200MHz (ES08G4U3200AU)",
+        "Bản quyền Microsoft Windows 11 Home 64-bit OEM (KW9-00632)"
+      ],
+      "original": 0.0,
+      "catalog": 0.0,
+      "products": 0.6666666666666666,
+      "full": 0.75,
+      "full_original": 0.75
+    },
+    {
+      "id": "complete-064",
+      "group": "complete",
+      "reference": "Cấu hình chơi game với ngân sách 60 triệu; ngân sách chưa gồm màn hình, phím chuột; chưa gồm Windows bản quyền. Gồm CPU, mainboard, RAM, card đồ họa rời, SSD, nguồn, case. Mọi linh kiện còn hàng, đạt kiểm tra tương thích R1–R14, tổng tiền nằm trong ±5% ngân sách khả dụng; nếu không đủ hàng thì nêu rõ và đề nghị điều chỉnh ngân sách.",
+      "missing_products": [
+        "Card đồ họa Gigabyte GAMING OC Radeon RX 9060 XT 16 GB card đồ họa",
+        "Nguồn máy tính Xigmatek X-Power III Arctic 500 450W 80 Plus Non Modular (Trắng)"
+      ],
+      "original": 0.5,
+      "catalog": 0.5,
+      "products": 0.5,
+      "full": 0.75,
+      "full_original": 0.75
+    },
+    {
+      "id": "complete-065",
+      "group": "complete",
+      "reference": "Cấu hình lập trình với ngân sách 80 triệu; ngân sách chưa gồm màn hình, phím chuột; đã tính Windows bản quyền. Gồm CPU, mainboard, RAM, SSD, nguồn, case. Mọi linh kiện còn hàng, đạt kiểm tra tương thích R1–R14, tổng tiền nằm trong ±5% ngân sách khả dụng; nếu không đủ hàng thì nêu rõ và đề nghị điều chỉnh ngân sách.",
+      "missing_products": [
+        "Bo mạch chủ ASUS ROG CROSSHAIR X870E HERO (DDR5)",
+        "Nguồn máy tính Golden Field Field SmartCore SMC3500 350W Non Modular (Đen)",
+        "Bản quyền Microsoft Windows 11 Home 64-bit OEM (KW9-00632)"
+      ],
+      "original": 0.3333333333333333,
+      "catalog": 0.3333333333333333,
+      "products": 0.3333333333333333,
+      "full": 0.75,
+      "full_original": 0.75
+    },
+    {
+      "id": "complete-066",
+      "group": "complete",
+      "reference": "Cấu hình học tập với ngân sách 70 triệu; ngân sách đã gồm màn hình, phím chuột (dự phòng 20%); chưa gồm Windows bản quyền. Gồm CPU, mainboard, RAM, SSD, nguồn, case. Mọi linh kiện còn hàng, đạt kiểm tra tương thích R1–R14, tổng tiền nằm trong ±5% ngân sách khả dụng; nếu không đủ hàng thì nêu rõ và đề nghị điều chỉnh ngân sách.",
+      "missing_products": [
+        "Nguồn máy tính Golden Field Field SmartCore SMC3500 350W Non Modular (Đen)"
+      ],
+      "original": 0.25,
+      "catalog": 0.25,
+      "products": 0.16666666666666666,
+      "full": 0.75,
+      "full_original": 0.75
+    },
+    {
+      "id": "complete-067",
+      "group": "complete",
+      "reference": "Cấu hình dựng video với ngân sách 45 triệu; ngân sách chưa gồm màn hình, phím chuột; chưa gồm Windows bản quyền. Gồm CPU, mainboard, RAM, card đồ họa rời, SSD, nguồn, case. Mọi linh kiện còn hàng, đạt kiểm tra tương thích R1–R14, tổng tiền nằm trong ±5% ngân sách khả dụng; nếu không đủ hàng thì nêu rõ và đề nghị điều chỉnh ngân sách.",
+      "missing_products": [
+        "Nguồn máy tính Xigmatek X-Power III Arctic 500 450W 80 Plus Non Modular (Trắng)"
+      ],
+      "original": 0.5,
+      "catalog": 0.5,
+      "products": 0.6666666666666666,
+      "full": 0.8333333333333334,
+      "full_original": 0.8333333333333334
+    },
+    {
+      "id": "complete-068",
+      "group": "complete",
+      "reference": "Cấu hình văn phòng với ngân sách 25 triệu; ngân sách chưa gồm màn hình, phím chuột; đã tính Windows bản quyền. Gồm CPU, mainboard, RAM, SSD, nguồn, case. Mọi linh kiện còn hàng, đạt kiểm tra tương thích R1–R14, tổng tiền nằm trong ±5% ngân sách khả dụng; nếu không đủ hàng thì nêu rõ và đề nghị điều chỉnh ngân sách.",
+      "missing_products": [
+        "Nguồn máy tính Golden Field Field SmartCore SMC3500 350W Non Modular (Đen)",
+        "Bản quyền Microsoft Windows 11 Home 64-bit OEM (KW9-00632)"
+      ],
+      "original": 0.6666666666666666,
+      "catalog": 0.6666666666666666,
+      "products": 0.25,
+      "full": 0.75,
+      "full_original": 0.75
+    },
+    {
+      "id": "complete-069",
+      "group": "complete",
+      "reference": "Cấu hình học tập với ngân sách 150 triệu; ngân sách đã gồm màn hình, phím chuột (dự phòng 20%); đã tính Windows bản quyền. Gồm CPU, mainboard, RAM, SSD, nguồn, case. Mọi linh kiện còn hàng, đạt kiểm tra tương thích R1–R14, tổng tiền nằm trong ±5% ngân sách khả dụng; nếu không đủ hàng thì nêu rõ và đề nghị điều chỉnh ngân sách.",
+      "missing_products": [
+        "Nguồn máy tính Golden Field Field SmartCore SMC3500 350W Non Modular (Đen)",
+        "Bản quyền Microsoft Windows 11 Home 64-bit OEM (KW9-00632)"
+      ],
+      "original": 0.3333333333333333,
+      "catalog": 0.3333333333333333,
+      "products": 0.25,
+      "full": 0.75,
+      "full_original": 0.75
+    },
+    {
+      "id": "complete-070",
+      "group": "complete",
+      "reference": "Cấu hình chơi game với ngân sách 60 triệu; ngân sách chưa gồm màn hình, phím chuột; chưa gồm Windows bản quyền. Gồm CPU, mainboard, RAM, card đồ họa rời, SSD, nguồn, case. Mọi linh kiện còn hàng, đạt kiểm tra tương thích R1–R14, tổng tiền nằm trong ±5% ngân sách khả dụng; nếu không đủ hàng thì nêu rõ và đề nghị điều chỉnh ngân sách.",
+      "missing_products": [
+        "Mainboard Gigabyte H510M-H V2 DDR4",
+        "RAM DDR4 APACER OC NOX 64GB 3200MHz (2x32G)",
+        "Card màn hình ASUS Dual GeForce RTX 5060 Ti 16GB GDDR7 OC Edition",
+        "Nguồn máy tính Xigmatek X-Power III Arctic 500 450W 80 Plus Non Modular (Trắng)"
+      ],
+      "original": 0.6666666666666666,
+      "catalog": 0.6666666666666666,
+      "products": 0.0,
+      "full": 1.0,
+      "full_original": 1.0
+    },
+    {
+      "id": "complete-071",
+      "group": "complete",
+      "reference": "Cấu hình văn phòng với ngân sách 35 triệu; ngân sách chưa gồm màn hình, phím chuột; chưa gồm Windows bản quyền. Gồm CPU, mainboard, RAM, SSD, nguồn, case. Mọi linh kiện còn hàng, đạt kiểm tra tương thích R1–R14, tổng tiền nằm trong ±5% ngân sách khả dụng; nếu không đủ hàng thì nêu rõ và đề nghị điều chỉnh ngân sách.",
+      "missing_products": [
+        "Nguồn máy tính Golden Field Field SmartCore SMC3500 350W Non Modular (Đen)"
+      ],
+      "original": 0.3333333333333333,
+      "catalog": 0.3333333333333333,
+      "products": 0.5,
+      "full": 0.75,
+      "full_original": 0.75
+    },
+    {
+      "id": "complete-072",
+      "group": "complete",
+      "reference": "Cấu hình chạy AI với ngân sách 30 triệu; ngân sách chưa gồm màn hình, phím chuột; đã tính Windows bản quyền. Gồm CPU, mainboard, RAM, card đồ họa rời, SSD, nguồn, case. Mọi linh kiện còn hàng, đạt kiểm tra tương thích R1–R14, tổng tiền nằm trong ±5% ngân sách khả dụng; nếu không đủ hàng thì nêu rõ và đề nghị điều chỉnh ngân sách.",
+      "missing_products": [
+        "Mainboard Msi B760M Gaming Plus WiFi 5 DDR4",
+        "Ổ cứng gắn trong/ SSD ADATA SU650 512GB SATA (ASU650SS-512GT-R)",
+        "Bản quyền Microsoft Windows 11 Home 64-bit OEM (KW9-00632)"
+      ],
+      "original": 0.0,
+      "catalog": 0.0,
+      "products": 0.3333333333333333,
+      "full": 0.6666666666666666,
+      "full_original": 0.6666666666666666
+    },
+    {
+      "id": "complete-073",
+      "group": "complete",
+      "reference": "Cấu hình lập trình với ngân sách 60 triệu; ngân sách chưa gồm màn hình, phím chuột; đã tính Windows bản quyền. Gồm CPU, mainboard, RAM, SSD, nguồn, case. Mọi linh kiện còn hàng, đạt kiểm tra tương thích R1–R14, tổng tiền nằm trong ±5% ngân sách khả dụng; nếu không đủ hàng thì nêu rõ và đề nghị điều chỉnh ngân sách.",
+      "missing_products": [
+        "RAM DDR4 APACER OC NOX 64GB 3200MHz (2x32G)",
+        "Nguồn máy tính Golden Field Field SmartCore SMC3500 350W Non Modular (Đen)",
+        "Bản quyền Microsoft Windows 11 Home 64-bit OEM (KW9-00632)"
+      ],
+      "original": 0.25,
+      "catalog": 0.25,
+      "products": 0.25,
+      "full": 0.6666666666666666,
+      "full_original": 0.6666666666666666
+    },
+    {
+      "id": "complete-074",
+      "group": "complete",
+      "reference": "Cấu hình dựng video với ngân sách 150 triệu; ngân sách chưa gồm màn hình, phím chuột; đã tính Windows bản quyền. Gồm CPU, mainboard, RAM, card đồ họa rời, SSD, nguồn, case. Mọi linh kiện còn hàng, đạt kiểm tra tương thích R1–R14, tổng tiền nằm trong ±5% ngân sách khả dụng; nếu không đủ hàng thì nêu rõ và đề nghị điều chỉnh ngân sách.",
+      "missing_products": [
+        "Card màn hình ASUS Dual GeForce RTX 5060 Ti 16GB GDDR7 OC Edition",
+        "Nguồn máy tính Xigmatek X-Power III Arctic 500 450W 80 Plus Non Modular (Trắng)",
+        "Bản quyền Microsoft Windows 11 Home 64-bit OEM (KW9-00632)"
+      ],
+      "original": 0.25,
+      "catalog": 0.25,
+      "products": 0.3333333333333333,
+      "full": 0.75,
+      "full_original": 0.75
+    },
+    {
+      "id": "complete-075",
+      "group": "complete",
+      "reference": "Cấu hình chạy AI với ngân sách 70 triệu; ngân sách chưa gồm màn hình, phím chuột; đã tính Windows bản quyền. Gồm CPU, mainboard, RAM, card đồ họa rời, SSD, nguồn, case. Mọi linh kiện còn hàng, đạt kiểm tra tương thích R1–R14, tổng tiền nằm trong ±5% ngân sách khả dụng; nếu không đủ hàng thì nêu rõ và đề nghị điều chỉnh ngân sách.",
+      "missing_products": [
+        "CPU AMD Ryzen 9 5950X Tray (3.4 GHz Upto 4.9GHz / 72MB / 16 Cores, 32 Threads / 105W / Socket AM4) (Full VAT)",
+        "Mainboard Msi MAG B550M MORTAR MAX WiFi 6 DDR4",
+        "RAM DDR4 APACER OC NOX 64GB 3200MHz (2x32G)",
+        "Card màn hình ASUS Dual GeForce RTX 5060 Ti 16GB GDDR7 OC Edition",
+        "Ổ cứng SSD Crucial BX500 2TB SATA 3",
+        "DeepCool DA500 500W 80 Plus Bronze",
+        "Vỏ case HYTE Y70 Strawberry Milk CS-HYTE-Y70-SM",
+        "Bản quyền Microsoft Windows 11 Home 64-bit OEM (KW9-00632)"
+      ],
+      "original": 0.3333333333333333,
+      "catalog": 0.3333333333333333,
+      "products": 0.6666666666666666,
+      "full": 0.75,
+      "full_original": 0.75
+    },
+    {
+      "id": "lookup-001",
+      "group": "lookup",
+      "reference": "Bộ xử lý Intel Core i5-10600K 4.1 GHz 6 nhân bộ xử lý: giá 5.174.000 đồng. còn 30 sản phẩm.",
+      "missing_products": [],
+      "original": 0.5,
+      "catalog": 1.0,
+      "products": 1.0,
+      "full": 1.0,
+      "full_original": 0.5
+    },
+    {
+      "id": "lookup-002",
+      "group": "lookup",
+      "reference": "Bộ xử lý AMD Ryzen 7 9800X3D 4.7 GHz 8 nhân bộ xử lý: giá 11.154.000 đồng. còn 30 sản phẩm.",
+      "missing_products": [],
+      "original": 0.5,
+      "catalog": 1.0,
+      "products": 1.0,
+      "full": 1.0,
+      "full_original": 0.5
+    },
+    {
+      "id": "lookup-003",
+      "group": "lookup",
+      "reference": "Bộ xử lý AMD Ryzen 7 7800X3D 4.2 GHz 8 nhân bộ xử lý: giá 9.048.000 đồng. còn 30 sản phẩm.",
+      "missing_products": [],
+      "original": 0.5,
+      "catalog": 1.0,
+      "products": 1.0,
+      "full": 1.0,
+      "full_original": 1.0
+    },
+    {
+      "id": "lookup-004",
+      "group": "lookup",
+      "reference": "Bộ xử lý Intel Core i7-9700K 3.6 GHz 8 nhân bộ xử lý: giá 5.489.380 đồng. còn 30 sản phẩm.",
+      "missing_products": [],
+      "original": 0.5,
+      "catalog": 1.0,
+      "products": 1.0,
+      "full": 1.0,
+      "full_original": 0.5
+    },
+    {
+      "id": "lookup-005",
+      "group": "lookup",
+      "reference": "Bo mạch chủ Asus ROG STRIX Z490-E GAMING ATX LGA1200 bo mạch chủ: giá 13.910.000 đồng. còn 30 sản phẩm.",
+      "missing_products": [
+        "CPU Intel Core i9-14900KS (24 nhân 32 luồng - Boost tối đa 6.2 GHz - 36MB - 1700)",
+        "Mainboard Msi PRO Z790-P WiFi 6 DDR5",
+        "Ram Kingston FURY Beast RGB (KF556C40BB2AK2-64) 64GB (2x32GB) C40 5600MHz DDR5",
+        "Card màn hình ASUS Dual GeForce RTX 5060 Ti 16GB GDDR7 OC Edition",
+        "Ổ cứng HDD Seagate IronWolf 10TB 3.5 inch (ST10000VN000)",
+        "Nguồn máy tính Thermaltake Smart BM2 550W 80 Plus Bronze Semi Modular (Đen)",
+        "Case máy tính Asus ROG Strix Helios GX601 (White Edition) Trắng, Bạc"
+      ],
+      "original": 0.5,
+      "catalog": 1.0,
+      "products": 1.0,
+      "full": 1.0,
+      "full_original": 1.0
+    },
+    {
+      "id": "lookup-006",
+      "group": "lookup",
+      "reference": "Bo mạch chủ Asus ROG STRIX X870E-H GAMING WIFI7 HATSUNE MIKU EDITION ATX AM5 bo mạch chủ: giá 15.599.740 đồng. còn 30 sản phẩm.",
+      "missing_products": [
+        "Mainboard Gigabyte B850M AORUS ELITE WiFi 6E DDR5",
+        "Nguồn máy tính Golden Field Field SmartCore SMC3500 350W Non Modular (Đen)"
+      ],
+      "original": 0.0,
+      "catalog": 0.0,
+      "products": 0.0,
+      "full": 0.0,
+      "full_original": 0.0
+    },
+    {
+      "id": "lookup-007",
+      "group": "lookup",
+      "reference": "Bộ nhớ RAM Corsair Vengeance LPX 32 GB (2 x 16 GB) DDR4-3200 CL16 RAM: giá 6.239.740 đồng. còn 30 sản phẩm.",
+      "missing_products": [
+        "Card màn hình ASUS Dual GeForce RTX 5060 Ti 16GB GDDR7 OC Edition",
+        "DeepCool DA500 500W 80 Plus Bronze"
+      ],
+      "original": 1.0,
+      "catalog": 1.0,
+      "products": 1.0,
+      "full": 1.0,
+      "full_original": 1.0
+    },
+    {
+      "id": "lookup-009",
+      "group": "lookup",
+      "reference": "Bộ nhớ RAM Silicon Power GAMING 16 GB (2 x 8 GB) DDR4-3200 CL16 RAM: giá 2.807.220 đồng. còn 30 sản phẩm.",
+      "missing_products": [
+        "Mainboard Asus PRIME B550M-A II-CSM WiFi 6 DDR4",
+        "Nguồn máy tính Golden Field Field SmartCore SMC3500 350W Non Modular (Đen)"
+      ],
+      "original": 0.0,
+      "catalog": 0.0,
+      "products": 0.0,
+      "full": 0.0,
+      "full_original": 0.0
+    },
+    {
+      "id": "lookup-010",
+      "group": "lookup",
+      "reference": "Bộ nhớ RAM G.Skill Trident Z5 Neo RGB 64 GB (2 x 32 GB) DDR5-6000 CL30 RAM: giá 36.399.740 đồng. còn 30 sản phẩm.",
+      "missing_products": [
+        "Nguồn máy tính Golden Field Field SmartCore SMC3500 350W Non Modular (Đen)"
+      ],
+      "original": 0.0,
+      "catalog": 0.0,
+      "products": 0.0,
+      "full": 0.0,
+      "full_original": 0.0
+    },
+    {
+      "id": "lookup-012",
+      "group": "lookup",
+      "reference": "Ổ cứng SSD Crucial P310 w/ Acronis Data Recovery 1 TB M.2-2280 PCIe 4.0 X4 NVME ổ SSD: giá 4.420.520 đồng. còn 30 sản phẩm.",
+      "missing_products": [
+        "Nguồn máy tính Golden Field Field SmartCore SMC3500 350W Non Modular (Đen)"
+      ],
+      "original": 0.0,
+      "catalog": 0.0,
+      "products": 0.0,
+      "full": 0.0,
+      "full_original": 0.0
+    },
+    {
+      "id": "lookup-013",
+      "group": "lookup",
+      "reference": "Ổ cứng SSD Samsung 990 Pro 4 TB M.2-2280 PCIe 4.0 X4 NVME ổ SSD: giá 24.674.000 đồng. còn 30 sản phẩm.",
+      "missing_products": [
+        "Bo mạch chủ GIGABYTE Z790 AORUS PRO X DDR5",
+        "Nguồn máy tính Golden Field Field SmartCore SMC3500 350W Non Modular (Đen)"
+      ],
+      "original": 0.0,
+      "catalog": 0.0,
+      "products": 0.0,
+      "full": 0.0,
+      "full_original": 0.0
+    },
+    {
+      "id": "lookup-014",
+      "group": "lookup",
+      "reference": "Card đồ họa Gigabyte GAMING OC Radeon RX 9060 XT 16 GB card đồ họa: giá 16.899.740 đồng. còn 30 sản phẩm.",
+      "missing_products": [],
+      "original": 0.5,
+      "catalog": 1.0,
+      "products": 1.0,
+      "full": 1.0,
+      "full_original": 1.0
+    },
+    {
+      "id": "lookup-015",
+      "group": "lookup",
+      "reference": "Card đồ họa MSI GAMING X GeForce GTX 1070 8 GB card đồ họa: giá 12.192.960 đồng. còn 30 sản phẩm.",
+      "missing_products": [],
+      "original": 0.5,
+      "catalog": 1.0,
+      "products": 1.0,
+      "full": 1.0,
+      "full_original": 0.5
+    },
+    {
+      "id": "lookup-016",
+      "group": "lookup",
+      "reference": "Card đồ họa Asus ROG Astral OC HATSUNE MIKU EDITION GeForce RTX 5080 16 GB card đồ họa: giá 49.399.740 đồng. còn 30 sản phẩm.",
+      "missing_products": [],
+      "original": 0.5,
+      "catalog": 1.0,
+      "products": 1.0,
+      "full": 1.0,
+      "full_original": 1.0
+    },
+    {
+      "id": "lookup-018",
+      "group": "lookup",
+      "reference": "Vỏ máy tính Thermaltake View 270 Plus TG ARGB ATX tháp trung: giá 1.741.480 đồng. còn 30 sản phẩm.",
+      "missing_products": [
+        "Nguồn máy tính Golden Field Field SmartCore SMC3500 350W Non Modular (Đen)"
+      ],
+      "original": 1.0,
+      "catalog": 1.0,
+      "products": 1.0,
+      "full": 1.0,
+      "full_original": 1.0
+    },
+    {
+      "id": "lookup-019",
+      "group": "lookup",
+      "reference": "Vỏ máy tính Fractal Design Pop XL Air ATX tháp lớn: giá 2.495.740 đồng. còn 30 sản phẩm.",
+      "missing_products": [
+        "Nguồn máy tính Golden Field Field SmartCore SMC3500 350W Non Modular (Đen)"
+      ],
+      "original": 0.0,
+      "catalog": 0.0,
+      "products": 0.0,
+      "full": 0.0,
+      "full_original": 0.0
+    },
+    {
+      "id": "lookup-020",
+      "group": "lookup",
+      "reference": "Vỏ máy tính Asus ROG Strix Helios II Hatsune Miku Edition ATX tháp trung: giá 11.179.740 đồng. còn 30 sản phẩm.",
+      "missing_products": [
+        "CPU Intel Core i5-14500 (14 nhân 20 luồng - Boost to 5.0 GHz - 24MB - 1700)",
+        "Mainboard Msi B760M GAMING PLUS WiFi 6 DDR5",
+        "Nguồn máy tính Xigmatek X-Power III Arctic 500 450W 80 Plus Non Modular (Trắng)"
+      ],
+      "original": 0.0,
+      "catalog": 0.0,
+      "products": 0.0,
+      "full": 0.0,
+      "full_original": 0.0
+    },
+    {
+      "id": "lookup-021",
+      "group": "lookup",
+      "reference": "Bộ nguồn be quiet! Pure Power 13 M 750 W 80+ Gold Certified dây cáp tháo rời hoàn toàn ATX bộ nguồn: giá 2.285.400 đồng. còn 30 sản phẩm.",
+      "missing_products": [
+        "Mainboard Asus ROG CROSSHAIR X870E EXTREME WiFi 7 DDR5",
+        "Card màn hình ASUS Dual GeForce RTX 5060 Ti 16GB GDDR7 OC Edition",
+        "Nguồn máy tính Xigmatek X-Power III Arctic 500 450W 80 Plus Non Modular (Trắng)"
+      ],
+      "original": 0.5,
+      "catalog": 1.0,
+      "products": 1.0,
+      "full": 1.0,
+      "full_original": 1.0
+    },
+    {
+      "id": "lookup-022",
+      "group": "lookup",
+      "reference": "Bộ nguồn EVGA 600 W1 600 W 80+ Certified ATX bộ nguồn: giá 1.300.000 đồng. còn 30 sản phẩm.",
+      "missing_products": [
+        "Mainboard Msi MAG B550M MORTAR MAX WiFi 6 DDR4",
+        "Card màn hình ASUS Dual GeForce RTX 5060 Ti 16GB GDDR7 OC Edition",
+        "DeepCool DA500 500W 80 Plus Bronze"
+      ],
+      "original": 0.5,
+      "catalog": 1.0,
+      "products": 1.0,
+      "full": 1.0,
+      "full_original": 1.0
+    },
+    {
+      "id": "lookup-024",
+      "group": "lookup",
+      "reference": "Bộ xử lý Intel Core i5-10600K 4.1 GHz 6 nhân bộ xử lý: giá 5.174.000 đồng. còn 30 sản phẩm.",
+      "missing_products": [],
+      "original": 0.5,
+      "catalog": 1.0,
+      "products": 1.0,
+      "full": 1.0,
+      "full_original": 0.5
+    },
+    {
+      "id": "lookup-025",
+      "group": "lookup",
+      "reference": "Bộ xử lý AMD Ryzen 7 9800X3D 4.7 GHz 8 nhân bộ xử lý: giá 11.154.000 đồng. còn 30 sản phẩm.",
+      "missing_products": [],
+      "original": 0.5,
+      "catalog": 1.0,
+      "products": 1.0,
+      "full": 1.0,
+      "full_original": 0.5
+    },
+    {
+      "id": "lookup-026",
+      "group": "lookup",
+      "reference": "Bộ xử lý AMD Ryzen 7 7800X3D 4.2 GHz 8 nhân bộ xử lý: giá 9.048.000 đồng. còn 30 sản phẩm.",
+      "missing_products": [],
+      "original": 0.5,
+      "catalog": 1.0,
+      "products": 1.0,
+      "full": 1.0,
+      "full_original": 0.5
+    },
+    {
+      "id": "lookup-027",
+      "group": "lookup",
+      "reference": "Bộ xử lý Intel Core i7-9700K 3.6 GHz 8 nhân bộ xử lý: giá 5.489.380 đồng. còn 30 sản phẩm.",
+      "missing_products": [],
+      "original": 0.5,
+      "catalog": 1.0,
+      "products": 1.0,
+      "full": 1.0,
+      "full_original": 0.5
+    },
+    {
+      "id": "lookup-028",
+      "group": "lookup",
+      "reference": "Bo mạch chủ Asus ROG STRIX Z490-E GAMING ATX LGA1200 bo mạch chủ: giá 13.910.000 đồng. còn 30 sản phẩm.",
+      "missing_products": [
+        "Mainboard Msi MAG B550M MORTAR MAX WiFi 6 DDR4",
+        "Card màn hình Asus DUAL GeForce RTX 3060 OC 12G 12GB GDDR6",
+        "Nguồn máy tính Xigmatek X-Power III Arctic 500 450W 80 Plus Non Modular (Trắng)"
+      ],
+      "original": 0.0,
+      "catalog": 0.0,
+      "products": 0.0,
+      "full": 0.0,
+      "full_original": 0.0
+    },
+    {
+      "id": "lookup-029",
+      "group": "lookup",
+      "reference": "Bo mạch chủ Asus ROG STRIX X870E-H GAMING WIFI7 HATSUNE MIKU EDITION ATX AM5 bo mạch chủ: giá 15.599.740 đồng. còn 30 sản phẩm.",
+      "missing_products": [
+        "Nguồn máy tính Golden Field Field SmartCore SMC3500 350W Non Modular (Đen)"
+      ],
+      "original": 0.0,
+      "catalog": 0.5,
+      "products": 0.0,
+      "full": 0.0,
+      "full_original": 0.0
+    },
+    {
+      "id": "lookup-030",
+      "group": "lookup",
+      "reference": "Bộ nhớ RAM Corsair Vengeance LPX 32 GB (2 x 16 GB) DDR4-3200 CL16 RAM: giá 6.239.740 đồng. còn 30 sản phẩm.",
+      "missing_products": [
+        "CPU Intel Core Ultra 7 270K Plus (Intel LGA1851, 24 Nhân, 24 Luồng, 3.7 GHz - Turbo 5.5Ghz, Cache 36MB)",
+        "Mainboard Gigabyte Z890 UD WiFi 6E DDR5",
+        "Ổ cứng SSD Crucial BX500 2TB SATA 3",
+        "DeepCool DA500 500W 80 Plus Bronze"
+      ],
+      "original": 0.0,
+      "catalog": 0.0,
+      "products": 0.0,
+      "full": 0.0,
+      "full_original": 0.0
+    },
+    {
+      "id": "lookup-031",
+      "group": "lookup",
+      "reference": "Các sản phẩm phù hợp: Bản quyền hệ điều hành Microsoft Windows 11 Pro bản bán lẻ USB 64 bit (5.173.740 đồng).",
+      "missing_products": [
+        "Mainboard Msi PRO X870E-P WiFi 7 DDR5",
+        "Nguồn máy tính Xigmatek X-Power III Arctic 500 450W 80 Plus Non Modular (Trắng)",
+        "Bản quyền Microsoft Windows 11 Home 64-bit OEM (KW9-00632)"
+      ],
+      "original": 0.0,
+      "catalog": 0.0,
+      "products": 0.0,
+      "full": 0.0,
+      "full_original": 0.0
+    },
+    {
+      "id": "lookup-032",
+      "group": "lookup",
+      "reference": "Các sản phẩm phù hợp: Tản nhiệt CPU Thermalright Frozen Warframe 360 SE ARGB V2 68.9 CFM tản nhiệt nước (1.819.480 đồng).",
+      "missing_products": [
+        "Card màn hình Gainward GeForce RTX3060 GHOST 12GB GDDR6",
+        "Nguồn máy tính Thermaltake Smart BM2 550W 80 Plus Bronze Semi Modular (Đen)"
+      ],
+      "original": 0.0,
+      "catalog": 0.0,
+      "products": 0.0,
+      "full": 0.0,
+      "full_original": 0.0
+    },
+    {
+      "id": "lookup-035",
+      "group": "lookup",
+      "reference": "Các sản phẩm phù hợp: Card đồ họa Gigabyte GAMING OC Radeon RX 9060 XT 16 GB card đồ họa (16.899.740 đồng); Card đồ họa Asus ROG Astral OC HATSUNE MIKU EDITION GeForce RTX 5080 16 GB card đồ họa (49.399.740 đồng).",
+      "missing_products": [
+        "Mainboard Msi MAG B550M MORTAR MAX WiFi 6 DDR4",
+        "Card màn hình Asus Dual GeForce RTX™ 3060 V2 12GB GDDR6",
+        "Nguồn máy tính Xigmatek X-Power III Arctic 500 450W 80 Plus Non Modular (Trắng)"
+      ],
+      "original": 0.0,
+      "catalog": 0.0,
+      "products": 0.0,
+      "full": 0.0,
+      "full_original": 0.0
+    },
+    {
+      "id": "lookup-036",
+      "group": "lookup",
+      "reference": "Các sản phẩm phù hợp: Bo mạch chủ Asus ROG STRIX X870E-H GAMING WIFI7 HATSUNE MIKU EDITION ATX AM5 bo mạch chủ (15.599.740 đồng).",
+      "missing_products": [
+        "Nguồn máy tính Golden Field Field SmartCore SMC3500 350W Non Modular (Đen)"
+      ],
+      "original": 0.0,
+      "catalog": 0.0,
+      "products": 0.0,
+      "full": 0.0,
+      "full_original": 0.0
+    },
+    {
+      "id": "lookup-037",
+      "group": "lookup",
+      "reference": "Các sản phẩm phù hợp: Bộ nguồn be quiet! Pure Power 13 M 750 W 80+ Gold Certified dây cáp tháo rời hoàn toàn ATX bộ nguồn (2.285.400 đồng).",
+      "missing_products": [
+        "Nguồn máy tính Golden Field Field SmartCore SMC3500 350W Non Modular (Đen)"
+      ],
+      "original": 0.0,
+      "catalog": 0.0,
+      "products": 0.0,
+      "full": 0.0,
+      "full_original": 0.0
+    },
+    {
+      "id": "lookup-038",
+      "group": "lookup",
+      "reference": "Các sản phẩm phù hợp: Bộ xử lý AMD Ryzen 7 9800X3D 4.7 GHz 8 nhân bộ xử lý (11.154.000 đồng); Bộ xử lý AMD Ryzen 7 7800X3D 4.2 GHz 8 nhân bộ xử lý (9.048.000 đồng).",
+      "missing_products": [
+        "Nguồn máy tính Golden Field Field SmartCore SMC3500 350W Non Modular (Đen)"
+      ],
+      "original": 1.0,
+      "catalog": 1.0,
+      "products": 1.0,
+      "full": 1.0,
+      "full_original": 1.0
+    },
+    {
+      "id": "lookup-039",
+      "group": "lookup",
+      "reference": "Các sản phẩm phù hợp: Bản quyền hệ điều hành Microsoft Windows 11 Pro bản bán lẻ USB 64 bit (5.173.740 đồng).",
+      "missing_products": [
+        "Nguồn máy tính Golden Field Field SmartCore SMC3500 350W Non Modular (Đen)",
+        "Bản quyền Microsoft Windows 11 Home 64-bit OEM (KW9-00632)"
+      ],
+      "original": 0.0,
+      "catalog": 0.0,
+      "products": 0.0,
+      "full": 0.0,
+      "full_original": 0.0
+    },
+    {
+      "id": "lookup-040",
+      "group": "lookup",
+      "reference": "Các sản phẩm phù hợp: Tản nhiệt CPU Thermalright Frozen Warframe 360 SE ARGB V2 68.9 CFM tản nhiệt nước (1.819.480 đồng).",
+      "missing_products": [
+        "Nguồn máy tính Golden Field Field SmartCore SMC3500 350W Non Modular (Đen)",
+        "Case máy tính Corsair iCUE 5000X RGB QL Trắng"
+      ],
+      "original": 1.0,
+      "catalog": 1.0,
+      "products": 1.0,
+      "full": 1.0,
+      "full_original": 1.0
+    },
+    {
+      "id": "lookup-041",
+      "group": "lookup",
+      "reference": "Các sản phẩm phù hợp: Ổ cứng SSD Crucial P310 2 TB M.2-2280 PCIe 4.0 X4 NVME ổ SSD (8.177.000 đồng).",
+      "missing_products": [
+        "Mainboard Msi B650M-A PRO WiFi 6 DDR5",
+        "Nguồn máy tính Xigmatek X-Power III Arctic 500 450W 80 Plus Non Modular (Trắng)"
+      ],
+      "original": 0.0,
+      "catalog": 0.0,
+      "products": 0.0,
+      "full": 0.0,
+      "full_original": 0.0
+    },
+    {
+      "id": "lookup-043",
+      "group": "lookup",
+      "reference": "Các sản phẩm phù hợp: Card đồ họa Gigabyte GAMING OC Radeon RX 9060 XT 16 GB card đồ họa (16.899.740 đồng); Card đồ họa Asus ROG Astral OC HATSUNE MIKU EDITION GeForce RTX 5080 16 GB card đồ họa (49.399.740 đồng).",
+      "missing_products": [
+        "Ram Exascend Essential-X DDR4 8GB (1x8GB) U-DIMM 3200MHz (ES08G4U3200AU)",
+        "Card màn hình Gigabyte GeForce GTX 1660 SUPER OC 6GB GDDR6",
+        "Nguồn máy tính Xigmatek POLIMA M12-600 450W(Bạc)",
+        "Case máy tính Xigmatek XS-29 Đen"
+      ],
+      "original": 0.0,
+      "catalog": 0.0,
+      "products": 0.0,
+      "full": 0.0,
+      "full_original": 0.0
+    },
+    {
+      "id": "lookup-044",
+      "group": "lookup",
+      "reference": "Các sản phẩm phù hợp: Bo mạch chủ Asus ROG STRIX X870E-H GAMING WIFI7 HATSUNE MIKU EDITION ATX AM5 bo mạch chủ (15.599.740 đồng).",
+      "missing_products": [
+        "Nguồn máy tính Golden Field Field SmartCore SMC3500 350W Non Modular (Đen)"
+      ],
+      "original": 0.0,
+      "catalog": 0.0,
+      "products": 0.0,
+      "full": 0.0,
+      "full_original": 0.0
+    },
+    {
+      "id": "lookup-045",
+      "group": "lookup",
+      "reference": "Các sản phẩm phù hợp: Bộ nguồn be quiet! Pure Power 13 M 750 W 80+ Gold Certified dây cáp tháo rời hoàn toàn ATX bộ nguồn (2.285.400 đồng).",
+      "missing_products": [
+        "Nguồn máy tính Golden Field Field SmartCore SMC3500 350W Non Modular (Đen)"
+      ],
+      "original": 0.0,
+      "catalog": 0.0,
+      "products": 0.0,
+      "full": 0.0,
+      "full_original": 0.0
+    }
+  ]
+}

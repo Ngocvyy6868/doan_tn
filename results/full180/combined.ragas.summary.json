@@ -1,0 +1,44 @@
+{
+  "model": "techzone-qwen3-4b",
+  "selector": "rules",
+  "hyde": "combined",
+  "reranker": true,
+  "embedding_model": "BAAI/bge-m3",
+  "judge_model": "tz-ragas-direct:8b",
+  "cases": 180,
+  "retrieval_samples": 102,
+  "generation_samples": 127,
+  "scored_samples": {
+    "llm_context_precision_with_reference": 102,
+    "context_recall": 102,
+    "faithfulness": 127,
+    "answer_relevancy": 127
+  },
+  "metrics": {
+    "llm_context_precision_with_reference": 0.14761333156544804,
+    "context_recall": 0.26062091503267976,
+    "faithfulness": 0.9185509908603249,
+    "answer_relevancy": 0.5948311986391663
+  },
+  "by_group": {
+    "complete": {
+      "llm_context_precision_with_reference": 0.040062222802479376,
+      "context_recall": 0.24348958333333331,
+      "faithfulness": 0.9358884158187827,
+      "answer_relevancy": 0.5972194438067833
+    },
+    "lookup": {
+      "llm_context_precision_with_reference": 0.3287520410609742,
+      "context_recall": 0.2894736842105263,
+      "faithfulness": 0.8758503721061325,
+      "answer_relevancy": 0.5724876863579856
+    },
+    "vague": {
+      "llm_context_precision_with_reference": null,
+      "context_recall": null,
+      "faithfulness": 0.9511143618286475,
+      "answer_relevancy": 0.6322397617383144
+    }
+  },
+  "ragas_mean": 0.4804041090244048
+}

@@ -219,6 +219,47 @@ docker compose -f docker-compose.advisor.yml up -d --build --no-deps web
 
 Nếu chạy trình chấm trong mạng Docker của dự án, thêm `--base-url http://ollama:11434/v1`. Web đóng gói ba tệp `*.ragas.summary.json`, `*.ragas.jsonl` và `*.ragas.examples.json` của TN2 khi build. Chỉ dùng dữ liệu thử nghiệm được phép công khai vì trình duyệt tải được nội dung này.
 
+#### Lượt chạy đủ 180 hội thoại
+
+Tab **RAGAS · 180 hội thoại** dùng `results/full180/report.json`. Bộ nhãn nháp có 60 mẫu cần hỏi thêm, 75 mẫu tư vấn và 45 mẫu tra cứu. Đúng nhánh nghĩa là trạng thái ở lượt cuối lần lượt là clarification, recommendation hoặc lookup. Tỉ lệ này khác với `clarification_accuracy` chỉ phân biệt có hỏi thêm hay không.
+
+Context Precision và Context Recall dùng danh sách truy xuất và đáp án gốc trên 102 mẫu. Lệnh `--reuse-recall` lấy trường `original` từ báo cáo kiểm tra Recall. Faithfulness và Answer Relevancy dùng 127 phản hồi có dữ liệu để kiểm chứng. Điểm trung bình bốn chỉ số chỉ dùng tham khảo vì mỗi chỉ số có thể dùng tập mẫu khác nhau.
+
+Để chạy lại, lưu riêng bản cũ trước khi ghi kết quả mới. Dùng môi trường backend đã có chỉ mục và môi trường RAGAS riêng với giám khảo 16.384 token mô tả bên dưới. Chạy từ thư mục gốc:
+
+```powershell
+python src/backend/manage.py evaluate_advisor data/eval/advisor_eval.jsonl --output results/full180/combined.jsonl --hyde-mode combined --resume --catalog-snapshot "$env:TEMP/catalog180.json"
+.venv-eval/Scripts/python -X utf8 scripts/audit_recall.py results/full180/combined.jsonl data/eval/advisor_eval.jsonl "$env:TEMP/catalog180.json" --judge tz-ragas-direct:8b
+.venv-eval/Scripts/python -X utf8 scripts/ragas_judge.py results/full180/combined.jsonl --model tz-ragas-direct:8b --timeout 1800 --reuse-recall results/full180/combined.ragas.recall.json --resume
+python -X utf8 scripts/full_recall_report.py
+docker compose -f docker-compose.advisor.yml up -d --build --no-deps web
+```
+
+Các tệp `*.progress.jsonl` lưu hội thoại và điểm đã hoàn tất. Dùng thư mục đầu ra mới cho thực nghiệm độc lập. Chấm 5 điều kiện theo phần dưới, tái sử dụng kết quả nếu câu hỏi, ngữ cảnh và đáp án trùng nhau. Không tính mẫu thiếu đáp án hoặc thiếu ngữ cảnh vào trung bình. Không so sánh trực tiếp điểm với bộ thử 9 mẫu vì phân bố câu hỏi khác nhau.
+
+#### Kiểm tra Context Recall
+
+Mục **Phân tích Context Recall** dùng tám mẫu có đáp án của lượt `tn2-grounded`. Kết quả nằm trong `results/docker-pilot/tn2-grounded.ragas.recall.json`. Không thay số trong báo cáo gốc hoặc tính lại RAGAS Mean bằng các điểm khác điều kiện.
+
+| Điều kiện | Điểm | Dữ liệu chấm |
+|---|---:|---|
+| Gốc | 0,292 | Top-K và nhãn nháp |
+| Đồng bộ tồn kho | 0,542 | Top-K cũ, đối chiếu bốn mã theo ID từ bộ câu hỏi. Tên và giá khớp, tồn kho từ 10 thành 30 |
+| Bổ sung sản phẩm | 0,602 | Nhãn đã đồng bộ, thêm thông tin các sản phẩm đã chọn, gồm bảy lượt bị thiếu trong top-K |
+| Đầy đủ | 0,896 | Thêm phiếu nhu cầu, ngân sách, dự phòng, tổng giá và trạng thái kiểm tra của backend |
+| Đầy đủ với nhãn cũ | 0,583 | Dữ liệu như dòng trên, dùng lại đáp án nháp ban đầu |
+
+Hai dòng cuối đo cả quá trình tư vấn, kể cả thông tin tính sau truy xuất. Điểm cao không xác nhận mọi cấu hình đều tương thích. Một số quy tắc còn thiếu thông số. Danh mục lúc đối chiếu có mã băm khác lần chạy gốc. Chỉ thay trường tồn kho theo ID trong bản chấm riêng, không lấy nhãn từ câu trả lời của chatbot. Giữ các kết quả trùng đầu vào để tránh chấm lặp.
+
+Để tái chạy, dùng backend có kết nối cơ sở dữ liệu và môi trường Python của RAGAS. Chạy ở thư mục gốc với giám khảo Ollama đã cấu hình ở trên. Lưu danh mục riêng ngoài thư mục công khai của web.
+
+```powershell
+python src/backend/manage.py evaluate_advisor results/docker-pilot/tn2-expanded.dataset.jsonl --audit-labels --catalog-snapshot "$env:TEMP/catalog-recall.json" --output "$env:TEMP/labels.json"
+.venv-eval/Scripts/python -X utf8 scripts/audit_recall.py results/docker-pilot/tn2-grounded.jsonl results/docker-pilot/tn2-expanded.dataset.jsonl "$env:TEMP/catalog-recall.json"
+node --test tests/ragas-report.test.mjs
+docker compose -f docker-compose.advisor.yml up -d --build --no-deps web
+```
+
 #### Chạy ma trận thí nghiệm
 
 Chạy trọn ma trận bằng `scripts/run_advisor_experiments.py`. Runner dùng kết quả Qwen3-4B có HyDE kết hợp câu gốc và reranker làm mốc chung cho TN1, TN2 và TN4. `--plan` in các cấu hình mà không gọi model. Khi cần chạy thử trên bộ nháp, thêm `--pilot --limit-per-group 1`.
@@ -280,3 +321,34 @@ docker compose -f docker-compose.advisor.yml exec backend python manage.py test 
 Bốn kiểm thử này xác minh vector round-trip, toàn văn không dấu, lọc lại tồn kho ở SQL và loại vector cũ. Chúng được bỏ qua khi chạy trên SQLite.
 
 Nếu container cũ đang dùng cổng 8080, đặt `SITE_PORT=8081` và `CORS_ALLOWED_ORIGINS=http://localhost:8081` trong `.env`, rồi chạy lại Compose. Không cần dừng container cũ.
+
+## Thử nghiệm nhỏ trên 7 hội thoại
+
+Mở **Admin → Đánh giá RAGAS → Thử nghiệm · 7 câu**. Chọn một dòng để xem từng câu, các mã truy xuất, ma trận nhầm lẫn và chỉ số theo linh kiện. Dòng lịch sử lấy đúng bảy ID trong kết quả 180 câu cũ. Nhãn được tính lại từ cùng ảnh chụp danh mục. Tab 180 câu giữ nguyên số đã công bố.
+
+### Quy trình tái lập
+
+Từ thư mục gốc, dùng PowerShell và các dịch vụ của docker-compose.advisor.yml đã có chỉ mục và mô hình. Các lệnh sau ghi lại kết quả pilot7. Sao lưu thư mục này trước nếu cần so sánh nhiều lần chạy.
+
+```powershell
+$run = @('compose','-f','docker-compose.advisor.yml','run','--rm','--no-deps','-T','-v',"${PWD}/src/backend/core:/app/core:ro",'-v',"${PWD}/scripts:/scripts:ro",'-v',"${PWD}/data/eval:/dataset",'-v',"${PWD}/results:/results",'backend')
+docker @run python manage.py evaluate_advisor /dataset/advisor_eval.jsonl --audit-labels --output /results/label-audit.json --catalog-snapshot /dataset/catalog_snapshot.json
+python -X utf8 scripts/normalize_ground_truth.py
+docker @run python manage.py shell -c "exec(open('/scripts/run_pilot.py').read())"
+```
+
+Chấm TN6 trong môi trường có scripts/requirements-ragas.txt và mô hình giám khảo riêng. Đổi địa chỉ máy chủ theo nơi chạy Ollama. Chỉ dùng --resume khi tệp đầu vào và cấu hình chấm giữ nguyên.
+
+```powershell
+python scripts/ragas_judge.py results/pilot7/tn6.jsonl --base-url http://localhost:11434/v1 --model tz-ragas-direct:8b --timeout 1800
+python -X utf8 scripts/pilot_report.py
+docker compose -f docker-compose.advisor.yml up -d --build --no-deps backend web
+```
+
+### Giới hạn và cách đọc
+
+- Mã TN1 đến TN6 trong pilot7 chỉ thứ tự cấu hình trong scripts/run_pilot.py, tách riêng với mã thực nghiệm trong đề cương. Cả sáu dùng cùng luật lọc cơ bản. TN1 dùng vector, TN2 thêm tìm kiếm từ khóa, TN3 thêm HyDE vào TN2, TN4 thêm reranker vào TN2, TN5 bật cả hai, TN6 thêm đối chiếu thông số và rút gọn phiếu đưa vào reranker. HyDE dùng cho dựng máy. Khớp duy nhất có thể bỏ qua xếp hạng.
+- Chọn trước 2 câu mơ hồ, 2 yêu cầu đủ thông tin và 3 tra cứu sau tư vấn. Đo ý định và luồng ở lượt cuối. Thời gian tính trên mọi lượt, có dùng chung bộ nhớ đệm. Đây là mẫu phát triển, chưa phải tập kiểm thử độc lập.
+- Precision@K chia số mã đúng cho K. Recall@K chia số mã đúng cho số mã tham chiếu. MRR dùng nghịch đảo vị trí trúng đầu tiên. NDCG@K dùng nhãn đúng hoặc sai và chiết khấu log2 theo thứ hạng. Bỏ mã lặp, tính từng nhóm có nhãn rồi trung bình theo câu. Sai luồng nhận 0. Câu không có mã tham chiếu không tham gia trung bình truy xuất.
+- Context Precision và Context Recall do mô hình chấm theo văn bản tham chiếu. Với truy vấn mở, văn bản có thể chỉ nêu vài ví dụ trong khi nhãn mã sản phẩm bao gồm nhiều phương án. Không so sánh trực tiếp điểm RAGAS với Precision@K. Dấu gạch ngang chỉ số thiếu dữ liệu.
+- Nhãn tự động có trạng thái pending_review. Tab duyệt lưu sửa đổi trong trình duyệt và cho xuất JSONL. Dùng hai người đánh giá độc lập và scripts/review_advisor_eval.py merge để xử lý bất đồng trước khi coi nhãn là đã duyệt. Kiểm tra các nhóm thiếu mã, câu trùng và khả năng thay thế linh kiện. Không chỉnh nhãn dựa trên kết quả chatbot.

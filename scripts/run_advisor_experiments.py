@@ -53,7 +53,7 @@ def judge_runs(args, runs):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('dataset', type=Path)
+    parser.add_argument('dataset', type=Path, help='JSONL hoặc db để lấy 180 nhãn đã duyệt từ Admin.')
     parser.add_argument('output', type=Path, help='Thư mục kết quả mới.')
     parser.add_argument('--manage', type=Path, default=Path('src/backend/manage.py'))
     parser.add_argument('--model4', default='techzone-qwen3-4b')
@@ -88,7 +88,11 @@ def main():
             print(f'Kết quả: {output}')
             return
 
-        rows = list(read_rows(args.dataset).values())
+        if args.dataset == Path('db'):
+            from sync_advisor_reviews import approved_rows
+            rows = approved_rows([sys.executable, str(args.manage)])
+        else:
+            rows = list(read_rows(args.dataset).values())
         if not args.pilot and any(row.get('label_status') != 'reviewed' for row in rows):
             raise ValueError('Bộ nhãn chưa được duyệt. Dùng --pilot cho lần chạy thử.')
         args.output.mkdir(parents=True, exist_ok=False)

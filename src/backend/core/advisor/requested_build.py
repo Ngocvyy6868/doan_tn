@@ -9,7 +9,19 @@ CATEGORIES = {
     'cpu': 'cpu', 'mainboard': 'mainboard', 'ram': 'ram', 'vga': 'gpu', 'gpu': 'gpu',
     'ssd': 'ssd', 'psu': 'psu', 'tan nhiet': 'cooler', 'tan nhiet nuoc': 'cooler', 'case': 'case',
 }
-PART_LINE = re.compile(r'^(tan nhiet nuoc|tan nhiet|mainboard|cpu|ram|vga|gpu|ssd|psu|case)(?:\s*[:–-]\s*|\s+)(.+)$')
+CATEGORIES.update({'ban phim':'keyboard','chuot':'mouse','main':'mainboard','bo mach chu':'mainboard','nguon':'psu','bo nguon':'psu',
+                   'vo case':'case','vo may tinh':'case','card do hoa':'gpu','card man hinh':'gpu',
+                   'bo xu ly':'cpu','bo nho ram':'ram','o cung ssd':'ssd','cooler':'cooler','hdd':'hdd'})
+PART_LINE = re.compile(r'^('+'|'.join(sorted(CATEGORIES,key=len,reverse=True))+r')(?:\s*[:–-]\s*|\s+)(.+)$')
+HINTS = [
+    ('mainboard',r'\b[abhxz]\d{3}[a-z]*\b'),
+    ('gpu',r'\b(?:rtx|gtx|rx)\s*\d{3,4}'),
+    ('cpu',r'\b(?:ryzen|xeon|i[3579][ -]?\d{4,5}|core ultra|[rR][3579]\s+\d{4})'),
+    ('ssd',r'\b(?:nvme|ssd|[89]\d0 pro)\b'),
+    ('ram',r'\bddr\s*[345]\b'),
+    ('psu',r'\b\d{3,4}\s*w\b'),
+    ('cooler',r'\b(?:aio|masterliquid|liquid freezer)\b'),
+]
 CAPACITY = re.compile(r'(\d+)\s*[x×]\s*(\d+)\s*gb')
 BRANDS = {
     'adata', 'asus', 'corsair', 'coolermaster', 'gigabyte', 'gskill', 'kingston',
@@ -19,23 +31,59 @@ BRANDS = {
 
 def tokens(text):
     normalized = re.sub(r'\bcooler\s*master\b', 'coolermaster', fold(text))
+    normalized = re.sub(r'\b(rtx|gtx|rx|ddr|i[3579])[- ]*(?=\d)',r'\1 ',normalized)
+    normalized = re.sub(r'\b(\d+)\s*(gb|tb|mhz|w|mm)\b',r'\1\2',normalized)
+    normalized = re.sub(r'\b(\d{4})(ti|super|xtx|xt)\b',r'\1 \2',normalized)
+    normalized = re.sub(r'\br([3579])\s+(?=\d{4})',r'ryzen \1 ',normalized)
     normalized = re.sub(r'\bg[.\s]*skill\b', 'gskill', normalized)
     normalized = re.sub(r'\bden\b', 'black', normalized)
     return set(re.findall(r'[a-z0-9]+', normalized))
 
 
-def requested_parts(message):
+def requested_parts(message, catalog=()):
+    """Parse names without letting ordinary budget/stock questions become quotes."""
     parts = []
-    for line in re.split(r'[\n\\]+', message):
-        line = line.strip().lstrip('•- ').strip()
-        match = PART_LINE.fullmatch(fold(line))
+    lines = re.split(r'[\n\\;]+|,\s+(?=[A-Za-zÀ-ỹ])',message)
+    if len(lines)==1 and re.search(r'\b(?:build|lap may|lap pc|tu van|choi game|can mua|muon mua|tim giup|so sanh|bao gia|gia bao|con hang|bao hanh|nang cap|co ban|thong so|trieu|ngan sach|tuong thich|co san|ton kho|muc dich)\b|\d+\s*(?:tr|cu)\b',fold(message)):
+        return []
+    for line in lines:
+        line = re.sub(r'^(?:[•*–-]|\d{1,2}[.)])\s*','',line.strip()).strip()
+        line = re.sub(r'\s+[—–-]?\s*\d{1,3}(?:[., ]\d{3})+\s*(?:₫|đ|VND)$','',line,flags=re.I)
+        text = fold(line)
+        # Bare peripherals in a budget list are not named products.
+        if re.fullmatch(r'(?:ban phim|phim|chuot|man hinh|mouse|keyboard|monitor)[.!?]*', text):
+            continue
+        if not text or re.search(r'\b(?:ngan sach|trieu|bao nhieu|con hang|tuong thich|so sanh|co ban|thong so|doi sang|nang cap)\b',text):
+            continue
+        if re.search(r'^(?:build|lap|rap|tu van|bao gia|gia|cho minh|shop|minh can|toi muon)\b',text) or '?' in line:
+            continue
+        match = PART_LINE.fullmatch(text)
         if match:
+            if CATEGORIES[match[1]] in ('mouse','keyboard') and not re.search(r'\d',text):
+                continue
             parts.append((CATEGORIES[match[1]], line[match.start(2):]))
-    return parts if len({category for category, _ in parts}) >= 2 else []
+            continue
+        if not re.search(r'\d',text) and len(lines)==1 and len(text.split())<2:
+            continue
+        exact = next((p for p in catalog if any(text==fold(p.get(k) or '') for k in ('name','id','sku'))),None)
+        category = exact['cat'] if exact else next((c for c,pattern in HINTS if re.search(pattern,text)),None)
+        if not category and (len(lines)>1 or re.search(r'\d',text)):
+            cats = {p['cat'] for p in catalog if matches(p,line)}
+            if len(cats)==1:
+                category = cats.pop()
+        if not category and re.fullmatch(r'(?:danh sach|cau hinh|linh kien|san pham|ten san pham|bao gia)[: ]*',text):
+            continue
+        if category or len(lines)>1:
+            parts.append((category,line))
+    if not any(cat for cat,_ in parts):
+        return []
+    if len(parts)>1 and len({cat for cat,_ in parts if cat})==1 and any(not c for c,_ in parts):
+        return []
+    return parts
 
 
 def matches(product, label):
-    if fold(label) in {fold(product.get(key, '')) for key in ('id', 'sku')}:
+    if fold(label) in {fold(product.get(key) or '') for key in ('id', 'sku', 'name')}:
         return True
     specs = product.get('specs', {})
     capacity = CAPACITY.search(fold(label)) if product['cat'] == 'ram' else None
@@ -46,7 +94,29 @@ def matches(product, label):
         label = CAPACITY.sub('', fold(label))
     name = ' '.join(str(product.get(key) or '') for key in ('name', 'sku', 'brand'))
     requested = tokens(label)
-    return bool(requested) and requested <= tokens(name)
+    actual = tokens(name)
+    for field, unit in [('watt','w'),('capacity_gb','gb'),('vram_gb','gb'),('speed_mhz','mhz')]:
+        value = specs.get(field)
+        if value:
+            actual.add(f'{value}{unit}')
+            if field=='capacity_gb' and isinstance(value,int) and value>=1000:
+                for scale in (1000,1024):
+                    if value%scale==0:
+                        actual.add(f'{value//scale}tb')
+    actual |= tokens(str(specs.get('ram_type') or '')+' '+str(specs.get('interface') or ''))
+    if product['cat']=='psu' and specs.get('watt'):
+        watts = re.search(r'\b(\d+)\s*w\b',fold(label))
+        if watts and int(watts[1])!=specs['watt']:
+            return False
+    if product['cat']=='gpu' and requested & {'rtx','gtx','rx'}:
+        variants = {'ti','super','xt','xtx'}
+        if requested & variants != tokens(product['name']) & variants:
+            return False
+    if product['cat']=='ram':
+        size = re.search(r'\b(\d+)\s*gb\b',fold(label))
+        if size and specs.get('capacity_gb') and int(size[1])!=specs['capacity_gb']:
+            return False
+    return bool(requested) and requested <= actual
 
 
 def brand_key(value):
@@ -190,25 +260,38 @@ def suggest_replacements(missing, catalog, chosen):
 
 def quote_requested_build(parts, catalog, sheet):
     errors, chosen, missing, seen = [], [], [], set()
+    options = []
     for category, label in parts:
+        if not category:
+            errors.append(f'Chưa nhận diện được linh kiện “{label}”.')
+            continue
         if category in seen:
             errors.append(f'Có nhiều lựa chọn cùng nhóm: {label}.')
             continue
         seen.add(category)
         matching = [p for p in catalog if p['cat'] == category and matches(p, label)]
+        exact = [p for p in matching if fold(label) in [fold(p.get(k) or '') for k in ('sku','id','name')]]
+        matching = exact or matching
         candidates = [p for p in matching if available(p)]
         if len(candidates) == 1:
             chosen.append(candidates[0])
         elif candidates:
-            errors.append(f'Có nhiều mã phù hợp với {label}. Anh/chị cho em mã SKU cụ thể.')
+            options.append({'requested':label,'products':candidates})
         else:
-            errors.append(f'{label} hiện tại đã hết hàng, mong quý khách thông cảm.')
+            errors.append(f'Chưa tìm thấy {label} trong danh mục còn hàng.')
             missing.append((category, label, matching[0] if len(matching) == 1 else None))
+    for option in options:
+        def rank(product):
+            checks = check_build([*chosen,product], final=False)
+            return (blocked(checks),product['price'],product['id'])
+        top = sorted(option['products'],key=rank)[:3]
+        option['products'] = top
+        option['blocked_ids'] = [p['id'] for p in top if rank(p)[0]]
     total = sum(p['price'] for p in chosen)
     checks = check_build(chosen)
     budget = sheet.get('ngan_sach')
-    return {'products': chosen, 'checks': checks, 'errors': errors,
+    return {'products': chosen, 'checks': checks, 'errors': errors, 'part_options':options,
             'replacement_suggestions': suggest_replacements(missing, catalog, chosen),
             'total': total if chosen else None, 'budget': budget, 'proposal': 'requested_build',
             'over_budget': max(0, total - budget) if budget is not None else 0,
-            'can_add_to_cart': not errors and not blocked(checks)}
+            'can_add_to_cart': not errors and not options and not blocked(checks)}

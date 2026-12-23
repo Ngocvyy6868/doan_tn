@@ -3,6 +3,18 @@ import {Bot, ChevronDown, History, Maximize2, MessageCircle, Minimize2, Plus, Re
 import './chatbot.css';
 import {readStore, writeStore} from './SiteLayout.jsx';
 import {track, usePersonalization} from './Personalization.jsx';
+import {Package, ChevronRight} from 'lucide-react';
+
+function SuggestedProduct({product}) {
+ const [failed,setFailed] = useState(false);
+ return <a className="tz-suggestion" href={`/product/${encodeURIComponent(product.id)}`}>
+  {product.img && !failed
+   ? <img src={product.img} alt="" width="52" height="52" loading="lazy" onError={()=>setFailed(true)}/>
+   : <Package size={24} aria-hidden="true"/>}
+  <span>{product.name}</span>
+  <ChevronRight size={16} aria-hidden="true"/>
+ </a>;
+}
 
 const endpoint = `${import.meta.env.VITE_API_BASE_URL || 'http://localhost:8000/api'}/chat/`;
 const STARTERS = [
@@ -15,7 +27,7 @@ const money = value => typeof value === 'number' ? value.toLocaleString('vi-VN')
 const checkLabel = c => c.status === 'pass' ? 'Đạt' : c.code === 'R13' && c.status === 'fail' ? 'Thiếu linh kiện'
  : c.status === 'fail' ? (c.severity === 'warning' ? 'Lưu ý' : 'Xung đột') : c.severity === 'warning' ? 'Chưa xác minh' : 'Chưa đủ dữ liệu';
 
-const CAT_LABEL = {cpu:'CPU', mainboard:'Mainboard', ram:'RAM', gpu:'Card đồ họa', ssd:'SSD', psu:'Nguồn', case:'Vỏ máy', cooler:'Tản nhiệt', license:'Bản quyền'};
+const CAT_LABEL = {cpu:'CPU', mainboard:'Mainboard', ram:'RAM', gpu:'Card đồ họa', ssd:'SSD', psu:'Nguồn', case:'Vỏ máy', cooler:'Tản nhiệt', license:'Bản quyền', keyboard:'Bàn phím', mouse:'Chuột'};
 const SWAPPABLE = new Set(['cpu', 'mainboard', 'ram', 'gpu', 'ssd', 'psu', 'case', 'cooler']);
 
 // Danh sách sản phẩm cùng nhóm còn bán, lấy từ catalog đã đồng bộ ở trang (giá/tồn sẽ được backend kiểm tra lại).
@@ -72,6 +84,38 @@ function Checks({checks}) {
    <strong>{checkLabel(check)}</strong> — {check.code} {check.rule}{check.severity === 'warning' && ' (cảnh báo)'}
    {check.pair && <small>{check.pair}</small>}<small>{check.message}</small>
   </li>)}</ul>}
+ </div>;
+}
+
+function AnswerVote({message,token,onSaved}) {
+ const [busy,setBusy]=useState(false),[error,setError]=useState('');
+ const [note,setNote]=useState(message.note||''),[editing,setEditing]=useState(false);
+ async function rate(helpful,reason='') {
+  if(busy) return;
+  setBusy(true);setError('');
+  try {
+   const response=await fetch(endpoint+'feedback/',{method:'POST',credentials:'include',
+    headers:{'Content-Type':'application/json','X-CSRFToken':token},
+    body:JSON.stringify({message_id:message.message_id,helpful,note:reason})});
+   if(!response.ok) throw Error();
+   const data=await response.json();
+   onSaved(data);setNote(data.note);setEditing(!helpful && !reason);
+  } catch {setError('Chưa lưu được đánh giá. Vui lòng thử lại.')}
+  finally {setBusy(false)}
+ }
+ return <div className="tz-vote">
+  <div role="group" aria-label="Đánh giá câu trả lời">
+   <button type="button" disabled={busy} aria-pressed={message.helpful===true} onClick={()=>rate(true)}>👍 Hữu ích</button>
+   <button type="button" disabled={busy} aria-pressed={message.helpful===false}
+    onClick={()=>message.helpful===false?setEditing(!editing):rate(false)}>👎 Không hữu ích</button>
+  </div>
+  {message.helpful!=null&&<small role="status">Đã ghi nhận đánh giá của bạn.</small>}
+  {editing&&<div>
+   <textarea aria-label="Góp ý" maxLength={500} rows={2} placeholder="Điểm nào chưa đúng? Không nhập thông tin cá nhân (không bắt buộc)." value={note} onChange={e=>setNote(e.target.value)}/>
+   <button type="button" disabled={busy||!note.trim()} onClick={()=>rate(false,note.trim())}>Gửi góp ý</button>
+   <button type="button" onClick={()=>setEditing(false)}>Đóng</button>
+  </div>}
+  {error&&<small role="alert">{error}</small>}
  </div>;
 }
 
@@ -245,13 +289,16 @@ export default function Chatbot() {
        {message.role !== 'user' && <span className="ai-avatar"><Sparkles/></span>}
        <div className="ai-bubble">
         <p className="ai-text">{message.text}</p>
-        {preference?.enabled && message.interest_names?.length > 0 && <div className="tz-interest">
-         <strong>{message.stage === 'clarification' ? 'Em có thể cân nhắc các món anh/chị quan tâm' : 'Linh kiện trùng với sở thích gần đây'}</strong>
-         {message.interest_names.map(name => <div key={name}>{name}</div>)}
-         <a href="/profile#personalization">Quản lý cá nhân hóa</a>
+        {preference?.enabled && message.stage === 'clarification' && message.promotion_products?.length > 0 && <div className="tz-interest">
+         <strong>Bên Techzone đang có chương trình khuyến mãi cho sản phẩm sau</strong>
+         {message.promotion_products.map(product => <SuggestedProduct key={product.id} product={product}/>)}
+        </div>}
+        {preference?.enabled && message.stage === 'recommendation' && message.interest_products?.length > 0 && <div className="tz-interest">
+         <strong>Linh kiện trùng với sở thích gần đây</strong>
+         {message.interest_products.map(product => <SuggestedProduct key={product.id} product={product}/>)}
         </div>}
         {message.products?.length > 0 && <div className="ai-products">{message.products.map(product => {
-         const swappable = message.stage === 'recommendation' && index === messages.length - 1 && SWAPPABLE.has(product.cat);
+         const swappable = message.stage === 'recommendation' && message.proposal!=='requested_build' && index === messages.length - 1 && SWAPPABLE.has(product.cat);
          return <div className="ai-product-wrap" key={product.id}>
           <a className="ai-product" href={`/product/${encodeURIComponent(product.id)}`}>
            {product.img ? <img src={product.img} alt="" loading="lazy"/> : <span className="ai-product-noimg"/>}
@@ -265,8 +312,15 @@ export default function Chatbot() {
           }}/>}
          </div>;
         })}</div>}
+        {message.part_options?.map(group=><div className="tz-interest" key={group.requested}>
+         <strong>{group.requested} · Chưa tính vào tổng</strong>
+         {group.products.map(p=><div key={p.id}>
+          <SuggestedProduct product={{...p,name:p.name+' · '+money(p.price)}}/>
+          {group.blocked_ids?.includes(p.id)&&<small className="ai-error">Chưa đạt kiểm tra tương thích với các món đã khớp.</small>}
+         </div>)}
+        </div>)}
         {message.total != null && <div className="ai-total"><span>Tổng sản phẩm</span><strong>{money(Number(message.total))}</strong>
-         {message.peripheral_reserve > 0 && <small>Dự phòng màn hình/phím/chuột: {money(Number(message.peripheral_reserve))} (chưa chọn sản phẩm)</small>}</div>}
+         {message.peripheral_reserve > 0 && <small>Dự phòng {message.office_pair?'màn hình':'màn hình/phím/chuột'}: {money(Number(message.peripheral_reserve))} (chưa chọn sản phẩm)</small>}</div>}
         {message.assumptions?.length > 0 && <ul className="ai-assumptions">{message.assumptions.map((a,i) => <li key={i}>{a}</li>)}</ul>}
         {message.errors?.map((a,i) => <p key={i} className="ai-error">{a}</p>)}
         {message.alternatives?.missing?.length > 0 && <Alternatives data={message.alternatives}/>}
@@ -277,6 +331,8 @@ export default function Chatbot() {
         {index === messages.length - 1 && message.quick_replies?.map(group => <div key={group.question} className="ai-starters" role="group" aria-label={group.question}>
          {group.options.map(text => <button key={text} type="button" disabled={disabled} onClick={() => send(text)}>{text}</button>)}
         </div>)}
+        {message.role==='assistant' && message.stage!=='farewell' && message.message_id && <AnswerVote key={message.message_id} token={token} message={message}
+          onSaved={data=>setMessages(list=>list.map(m=>m.message_id===message.message_id?{...m,...data}:m))}/>}
        </div>
       </div>)}
       {busy && <div className="ai-row assistant"><span className="ai-avatar"><Sparkles/></span><div className="ai-bubble ai-typing" role="status"><i/><i/><i/><span>Đang tìm linh kiện và kiểm tra thông số…</span></div></div>}
@@ -292,7 +348,7 @@ export default function Chatbot() {
       onKeyDown={e => {if (e.key === 'Enter' && !e.shiftKey && !e.nativeEvent.isComposing) {e.preventDefault(); send();}}}/>
      <button aria-label="Gửi câu hỏi" disabled={disabled || !input.trim()}><Send/></button>
     </form>
-    <small className="ai-footnote">Enter để gửi · Shift+Enter xuống dòng {preference && <>· <a href="/profile#personalization">Cá nhân hóa {preference.enabled?'đang bật':'đang tắt'}</a></>}</small>
+    <small className="ai-footnote">Enter để gửi · Shift+Enter xuống dòng</small>
    </div>
   </section>}
  </>;

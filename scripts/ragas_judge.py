@@ -23,6 +23,7 @@ Chạy:
   python scripts/ragas_judge.py results/tn2_combined.jsonl --dry-run      # chỉ kiểm tra dữ liệu
 """
 import argparse
+import hashlib
 import asyncio
 import json
 import math
@@ -119,6 +120,9 @@ def main():
     parser.add_argument('--timeout', type=int, default=600, help='Giây cho mỗi lần gọi giám khảo.')
     parser.add_argument('--workers', type=int, default=2, help='Số lời gọi song song tới giám khảo.')
     parser.add_argument('--limit', type=int)
+    parser.add_argument('--reuse-recall', type=Path, help='Reuse original top-k Context Recall from audit_recall.py.')
+    parser.add_argument('--resume', action='store_true', help='Save completed scores and retry only missing values.')
+    parser.add_argument('--retry-json', action='store_true', help='Use JSON mode for remaining scores.')
     parser.add_argument('--export-examples', action='store_true',
                         help='Xuất câu hỏi, phản hồi và đáp án để trình bày. Chỉ dùng với dữ liệu công khai.')
     parser.add_argument('--dry-run', action='store_true', help='Chỉ dựng dữ liệu và in số mẫu, không gọi giám khảo.')
@@ -146,18 +150,50 @@ def main():
     # Answer Relevancy thực sự có N câu hỏi sinh ngược (đề cương 3.4.2).
     ragas_llm_base.is_multiple_completion_supported = lambda _llm: False
 
-    llm =LangchainLLMWrapper(ChatOpenAI(model=args.model, base_url=args.base_url, api_key=args.api_key,
-                                         temperature=0, timeout=args.timeout, max_retries=2))
+    kwargs = {'model_kwargs': {'response_format': {'type': 'json_object'}}} if args.retry_json else {}
+    llm = LangchainLLMWrapper(ChatOpenAI(model=args.model, base_url=args.base_url, api_key=args.api_key,
+                                         temperature=0, timeout=args.timeout, max_retries=2, **kwargs))
     embeddings = SentenceTransformerEmbeddings(args.embedding_model)
     config = RunConfig(timeout=args.timeout, max_workers=args.workers, max_retries=3)
     scores = {}
-    for samples, metrics in ((retrieval, [LLMContextPrecisionWithReference(), LLMContextRecall()]),
-                             (generation, [Faithfulness(), ResponseRelevancy(strictness=3)])):
-        for item in run(samples, metrics, llm, embeddings, config):
-            scores.setdefault(item['id'], {}).update({k: v for k, v in item.items() if k != 'id'})
-
     output = Path(args.output) if args.output else trace.with_suffix('.ragas.jsonl')
     output.parent.mkdir(parents=True, exist_ok=True)
+    retrieval_metrics = [LLMContextPrecisionWithReference()]
+    if args.reuse_recall:
+        audit = json.loads(args.reuse_recall.read_text(encoding='utf8'))
+        info = json.loads(trace.with_suffix('.summary.json').read_text(encoding='utf8'))
+        if (audit['judge_model'] != args.model or len(rows) != audit['cases']
+                or any(info[k] != audit[k] for k in ('dataset_sha256', 'catalog_sha256'))
+                or {s['id'] for s in retrieval} != {s['id'] for s in audit['samples']}):
+            raise ValueError('Recall report does not match trace or judge')
+        scores = {s['id']: {'context_recall': s['original']} for s in audit['samples']}
+    else:
+        retrieval_metrics.append(LLMContextRecall())
+    cache = output.with_suffix('.progress.jsonl')
+    fingerprint = hashlib.sha256(trace.read_bytes() + json.dumps(
+        [args.model, args.embedding_model, 'strictness=3']).encode()).hexdigest()
+    if args.resume and cache.exists():
+        for line in cache.read_text(encoding='utf8').splitlines():
+            entry = json.loads(line)
+            if entry['hash'] != fingerprint:
+                raise ValueError('Checkpoint belongs to a different trace or judge')
+            scores.setdefault(entry['id'], {})[entry['metric']] = entry['value']
+    for samples, metrics in ((generation, [ResponseRelevancy(strictness=3), Faithfulness()]),
+                             (retrieval, retrieval_metrics)):
+        for metric in metrics:
+            pending = [s for s in samples if metric.name not in scores.get(s['id'], {})]
+            step = 2 if args.resume else max(1, len(pending))
+            for start in range(0, len(pending), step):
+                for item in run(pending[start:start+step], [metric], llm, embeddings, config):
+                    value = item[metric.name]
+                    if not math.isfinite(value):
+                        continue
+                    scores.setdefault(item['id'], {})[metric.name] = value
+                    if args.resume:
+                        with cache.open('a', encoding='utf8') as handle:
+                            handle.write(json.dumps({'hash': fingerprint, 'metric': metric.name, 'id': item['id'],
+                                                     'value': value, 'json_mode': args.retry_json}) + '\n')
+                print(metric.name, sum(metric.name in s for s in scores.values()), '/', len(samples), flush=True)
     if args.export_examples:
         examples = {row['id']: {k: row.get(k, '') for k in ('user_input', 'response', 'reference')}
                     for row in rows}

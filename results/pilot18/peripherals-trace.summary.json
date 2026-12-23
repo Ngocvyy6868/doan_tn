@@ -1,0 +1,32 @@
+{
+  "model": "techzone-qwen3-4b",
+  "selector": "rules",
+  "hyde": "combined",
+  "metadata": true,
+  "lexical": true,
+  "reranker": true,
+  "embedding_model": "BAAI/bge-m3",
+  "dataset_sha256": "a06db3219ca4654b8f0fbbae53b47c6c09d04cb28aad07d150f0c49f55c6c068",
+  "catalog_sha256": "fafe8017260650ce14f9d6936db28cb70cabbf474092322e3e7b72236e69a607",
+  "catalog_size": 929,
+  "label_statuses": {
+    "reviewed": 6
+  },
+  "cases": 6,
+  "field_f1": {
+    "ngan_sach": 1.0,
+    "muc_dich": 1.0,
+    "gom_man_hinh_phim_chuot": 1.0,
+    "hang_cpu": 1.0,
+    "gom_ban_quyen": 1.0
+  },
+  "compatibility_error_rate": 0.0,
+  "budget_within_5pct_rate": 0.8333333333333334,
+  "budget_not_exceeded_rate": 1.0,
+  "stock_compliance_rate": 1.0,
+  "clarification_accuracy": 1.0,
+  "retrieval_map": 0.10176047509374904,
+  "retrieval_id_recall": 0.3847222222222222,
+  "mean_latency_ms": 30165.75,
+  "p95_latency_ms": 33642
+}

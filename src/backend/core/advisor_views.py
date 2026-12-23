@@ -41,6 +41,6 @@ def sessions(request, session_id=None):
         session.active = True
         session.save(update_fields=['active', 'updated_at'])
         request.session['advisor_session_id'] = session.pk
-    messages = list(session.messages.order_by('-id')[:100])[::-1]
+    messages = list(session.messages.select_related('feedback').order_by('-id')[:100])[::-1]
     return JsonResponse({'history': [serialize_message(m) for m in messages],
                          'csrf_token': get_token(request), 'requirements': session.state.get('sheet', {})})

@@ -1,0 +1,32 @@
+{
+  "model": "techzone-qwen3-4b",
+  "selector": "rules",
+  "hyde": "combined",
+  "reranker": true,
+  "embedding_model": "BAAI/bge-m3",
+  "judge_model": "tz-ragas-direct:8b",
+  "cases": 18,
+  "retrieval_samples": 18,
+  "generation_samples": 18,
+  "scored_samples": {
+    "llm_context_precision_with_reference": 18,
+    "context_recall": 18,
+    "faithfulness": 18,
+    "answer_relevancy": 18
+  },
+  "metrics": {
+    "llm_context_precision_with_reference": 0.03660972648882967,
+    "context_recall": 0.07782186948853616,
+    "faithfulness": 0.9188725731708188,
+    "answer_relevancy": 0.6159034465275091
+  },
+  "by_group": {
+    "complete": {
+      "llm_context_precision_with_reference": 0.03660972648882967,
+      "context_recall": 0.07782186948853616,
+      "faithfulness": 0.9188725731708188,
+      "answer_relevancy": 0.6159034465275091
+    }
+  },
+  "ragas_mean": 0.4123019039189234
+}

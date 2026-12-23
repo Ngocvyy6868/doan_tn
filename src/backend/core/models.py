@@ -160,6 +160,26 @@ class OrderItem(models.Model):
     allocations = models.JSONField(default=list, blank=True)
 
 
+class AdvisorReview(models.Model):
+    case_id = models.CharField(max_length=32, primary_key=True)
+    reference = models.TextField(blank=True)
+    product_ids = models.JSONField(default=list)
+    updated_by = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.SET_NULL, null=True)
+    revision = models.PositiveIntegerField(default=1)
+    preferred = models.BooleanField(default=False)
+
+
+class SupportCase(models.Model):
+    question = models.TextField()
+    fingerprint = models.CharField(max_length=64, unique=True)
+    reference = models.TextField(blank=True)
+    intent = models.CharField(max_length=32)
+    source = models.CharField(max_length=32)
+    approved = models.BooleanField(default=False)
+    updated_at = models.DateTimeField(auto_now=True)
+    updated_by = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.SET_NULL, null=True)
+
+
 class ChatSession(models.Model):
     user = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.CASCADE, related_name='advisor_sessions')
     state = models.JSONField(default=dict)
@@ -178,6 +198,18 @@ class ChatMessage(models.Model):
 
     class Meta:
         ordering = ['id']
+
+
+class ChatFeedback(models.Model):
+    answer = models.OneToOneField(ChatMessage, on_delete=models.CASCADE, related_name='feedback')
+    question = models.ForeignKey(ChatMessage, on_delete=models.CASCADE, related_name='+')
+    helpful = models.BooleanField()
+    note = models.TextField(blank=True)
+    revision = models.PositiveIntegerField(default=1)
+    resolved_at = models.DateTimeField(null=True)
+    resolved_by = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.SET_NULL, null=True)
+    correction = models.ForeignKey(SupportCase, on_delete=models.SET_NULL, null=True)
+    updated_at = models.DateTimeField(auto_now=True)
 
 
 class CustomerEvent(models.Model):

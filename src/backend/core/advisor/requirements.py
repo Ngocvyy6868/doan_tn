@@ -56,7 +56,7 @@ PROMPT = (
 
 
 # Tùy chọn chỉ nhận khi tin nhắn có nhắc tới; LLM hay tự điền "có" dù khách không nói.
-MENTIONS = {'gom_man_hinh_phim_chuot': ('man hinh', 'phim', 'chuot', 'monitor'),
+MENTIONS = {'gom_man_hinh_phim_chuot': ('man hinh', 'phim', 'chuot', 'monitor', 'chi tinh thung may'),
             'gom_ban_quyen': ('windows', 'win ', 'win1', 'ban quyen', 'he dieu hanh', 'license')}
 
 
@@ -66,7 +66,14 @@ MILLIONS = re.compile(r'(?<![\w.,])(\d{1,6})(?:[.,](\d{1,2}))?\s*(?:trieu|tr)(?:
 def drop_unmentioned(extracted, message):
     if not isinstance(extracted, dict):
         return extracted
-    text = fold(message) + ' '
+    # Normalize before stripping accents so "cũ" (used) is never read as a price.
+    normalized = re.sub(r'(?<=\d)\s*củ\b', ' triệu', message, flags=re.I)
+    text = fold(normalized) + ' '
+    if re.search(r'\b(?:chua gom|khong (?:gom|can|tinh)) (?:ca )?man hinh\b|'
+                 r'\bchi tinh thung may\b|\bman hinh[^.]{0,30}(?:co roi|san roi)\b', text):
+        extracted = {**extracted, 'gom_man_hinh_phim_chuot': False}
+    elif re.search(r'\b(?:tinh luon|da gom|bao gom) (?:ca )?man hinh\b', text):
+        extracted = {**extracted, 'gom_man_hinh_phim_chuot': True}
     if re.search(r'\b(?:win(?:dows)?(?: 1[01])? (?:minh |toi |em )?tu cai|tu cai win(?:dows)?|'
                  r'khong (?:can|tinh|mua) win(?:dows)?(?: ban quyen)?)\b', text):
         extracted = {**extracted, 'gom_ban_quyen': False}
@@ -81,7 +88,7 @@ def drop_unmentioned(extracted, message):
         extracted = {**extracted, 'muc_dich': None}
     # LLM identifies the budget field, but can drop a zero during VND conversion.
     # Leave ranges, multiple prices and relative adjustments to the context-aware extractor.
-    if type(extracted.get('ngan_sach')) is int:
+    if type(extracted.get('ngan_sach')) is int or normalized != message:
         amounts = MILLIONS.findall(text)
         if len(amounts) == 1 and not re.search(
                 r'\d\s*(?:[-–—]|den|toi|hoac)\s*\d|\b(?:them|bot|tang|giam|con lai)\b', text):

@@ -7,6 +7,10 @@ COPY index.html vite.config.mjs ./
 COPY public ./public
 COPY src ./src
 COPY results/docker-pilot/*.ragas.* ./results/docker-pilot/
+COPY results/pilot7/report.json ./results/pilot7/
+COPY results/pilot18/report.json ./results/pilot18/
+COPY results/pilot18/report.json ./results/pilot18/
+COPY results/full180/report.json ./results/full180/
 ENV VITE_API_BASE_URL=/api
 RUN npm run build
 

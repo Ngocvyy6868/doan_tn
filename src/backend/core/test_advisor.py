@@ -4,6 +4,7 @@ from django.test import SimpleTestCase, TestCase, override_settings
 
 from .advisor.assembly import assemble
 from .advisor.catalog import available
+from .advisor.evidence import build_evidence, evidence_contexts
 from .advisor.fields import ProductVectorField
 from .advisor.pipeline import build_summary, respond
 from .advisor.requirements import clarify, drop_unmentioned, merge_sheet
@@ -29,6 +30,43 @@ def fixture():
 
 SHEET = {'ngan_sach': 25000000, 'muc_dich': 'gaming', 'hang_cpu': 'tuy_shop',
          'gom_man_hinh_phim_chuot': False, 'gom_ban_quyen': False}
+
+
+class RecallEvidenceTests(SimpleTestCase):
+    def test_office_peripherals_use_reserve_once(self):
+        sheet = {**SHEET, 'muc_dich':'van_phong','gom_man_hinh_phim_chuot':True}
+        pair = [dict(id=cat,cat=cat,name=cat,price=price,stock=2,specs={'office_default':True})
+                for cat,price in [('keyboard',159000),('mouse',69000)]]
+        base = assemble(sheet,fixture())
+        result = assemble(sheet,fixture()+pair)
+        self.assertTrue(result['office_pair'])
+        self.assertEqual(result['total'],base['total']+228000)
+        self.assertEqual(result['peripheral_reserve'],base['peripheral_reserve']-228000)
+        self.assertFalse(assemble({**sheet,'gom_man_hinh_phim_chuot':False},fixture()+pair)['office_pair'])
+        self.assertFalse(assemble(sheet,fixture()+pair[:1])['office_pair'])
+
+    def test_selected_products_are_included_without_changing_raw_rankings(self):
+        raw = ['CPU A']
+        result = {'products': [next(p for p in fixture() if p['cat'] == 'psu')],
+                  'answer': 'GENERATED ANSWER', 'reference': 'GOLD ANSWER'}
+        enriched = evidence_contexts(result, raw)
+        self.assertEqual(raw, ['CPU A'])
+        self.assertEqual(enriched[1:], raw)
+        self.assertIn('nguồn', enriched[0])
+        self.assertIn('Còn 3 sản phẩm', enriched[0])
+        self.assertNotIn('ANSWER', enriched[0])
+
+    def test_build_context_preserves_unknown_checks_and_budget_misses(self):
+        result = {'stage': 'recommendation', 'requirements': SHEET, 'budget': 25000000,
+                  'peripheral_reserve': 5000000, 'total': 16000000, 'products': fixture(),
+                  'checks': [{'code': 'R7', 'severity': 'warning', 'status': 'unknown',
+                              'rule': 'Kích thước', 'message': 'Thiếu thông số'}]}
+        evidence = build_evidence(result)
+        self.assertIn('20.000.000 đồng', evidence)
+        self.assertIn('-20.00%', evidence)
+        self.assertIn('unknown', evidence)
+        self.assertNotIn('pass', evidence)
+        self.assertEqual(build_evidence({'stage': 'lookup'}), '')
 
 
 class AdvisorRuleTests(SimpleTestCase):
@@ -112,6 +150,23 @@ class AdvisorRuleTests(SimpleTestCase):
 
 
 class RequirementTests(SimpleTestCase):
+    def test_generic_peripherals_are_not_a_parts_quote(self):
+        from .advisor.requested_build import requested_parts
+        message = 'Build PC 12 củ, tính luôn cả màn hình, bàn phím, chuột, Win mình tự cài'
+        self.assertEqual(requested_parts(message, [
+            dict(cat='keyboard', name='Bàn phím Dareu LK185'),
+            dict(cat='mouse', name='Chuột AULA AM104')]), [])
+        self.assertTrue(drop_unmentioned({}, message)['gom_man_hinh_phim_chuot'])
+        self.assertEqual(len(requested_parts('Bàn phím Dareu LK185, chuột AULA AM104')), 2)
+
+    def test_slang_budget_and_peripherals(self):
+        fields = drop_unmentioned({'ngan_sach':None,'gom_man_hinh_phim_chuot':True},
+                                  'PC học tập 12 củ, chưa gồm màn hình')
+        self.assertEqual(fields['ngan_sach'], 12000000)
+        self.assertFalse(fields['gom_man_hinh_phim_chuot'])
+        for message in ['RTX 3060 cũ', '15-20 củ', 'tăng thêm 2 củ']:
+            self.assertIsNone(drop_unmentioned({'ngan_sach':None},message)['ngan_sach'])
+
     def test_design_software_and_self_installed_windows(self):
         fields = drop_unmentioned({'muc_dich': 'hoc_tap', 'gom_ban_quyen': True},
                                   'PC chạy Photoshop và Illustrator, Win mình tự cài')
@@ -436,13 +491,32 @@ class ExperimentTests(SimpleTestCase):
 
 
 class PipelineIntegrationTests(SimpleTestCase):
+    def test_family_lookup_overrides_previous_build_and_filters_unavailable_items(self):
+        cpu = {**fixture()[0], 'name': 'CPU Intel Xeon W3-2423', 'price': 9000000, 'stock': 30}
+        catalog = [cpu, {**cpu, 'id': 'empty', 'stock': 0}, {**cpu, 'id': 'hidden', 'active': False},
+                   {**cpu, 'id': 'board', 'cat': 'mainboard', 'name': 'Mainboard cho CPU Xeon'}]
+        state = {'sheet': {**SHEET, 'muc_dich': 'video'}, 'recommended': True}
+        for message in ('bên mình có bán CPU XEON không?', 'có bán xeon không?', 'Xeon còn hàng không?',
+                        'shop co cpu xeon ko', 'Bên mình có bán Xeon W3-2423 không?'):
+            with self.subTest(message=message):
+                result, after = respond(message, [], catalog, [], state, self.fail)
+                self.assertEqual(result['stage'], 'lookup')
+                self.assertEqual(after, {**state, 'last_lookup_ids': [cpu['id']]})
+                self.assertEqual(result['products'], [cpu])
+                self.assertIn('9.000.000 ₫', result['answer'])
+                self.assertIn('còn 30', result['answer'])
+                self.assertNotIn('25.000.000', result['answer'])
+        result, _ = respond('Có bán Xeon không?', [], catalog[1:], [], {}, self.fail)
+        self.assertEqual(result['products'], [])
+        self.assertIn('chưa tìm thấy', result['answer'])
+
     def test_model_lookup_uses_current_turn_and_preserves_build(self):
         cpu = {**fixture()[0], 'name': 'Intel Core i5-10600K'}
         other = {**cpu, 'name': 'Intel Core i5-10600KF', 'id': 'other'}
         for state in ({}, {'sheet': dict(SHEET), 'recommended': True}):
             before = deepcopy(state)
             result, after = respond('Cho xem thông số Core i5-10600K', [], [other, cpu], [], state, self.fail)
-            self.assertEqual(after, before)
+            self.assertEqual(after, {**before, 'last_lookup_ids': [cpu['id']]})
             self.assertEqual(result['stage'], 'lookup')
             self.assertEqual(result['products'], [cpu])
             self.assertIn('Socket: AM5', result['answer'])
@@ -495,7 +569,7 @@ class PipelineIntegrationTests(SimpleTestCase):
         self.assertEqual(result['over_budget'], 0)
         self.assertEqual(
             result['errors'],
-            ['ASUS GeForce RTX 5090 32GB hiện tại đã hết hàng, mong quý khách thông cảm.'],
+            ['Chưa tìm thấy ASUS GeForce RTX 5090 32GB trong danh mục còn hàng.'],
         )
         self.assertFalse(result['can_add_to_cart'])
         self.assertNotIn('khong_gioi_han_ngan_sach', merge_sheet(state['sheet'], {'ngan_sach': 30000000}))

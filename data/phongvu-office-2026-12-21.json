@@ -1,0 +1,28 @@
+[
+  {
+    "id": "pv-keyboard-18110029",
+    "sku": "PV-18110029",
+    "name": "Bàn phím Dareu LK185 (Đen)",
+    "brand": "Dareu",
+    "category": "keyboard",
+    "price": 159000,
+    "stock": 30,
+    "img": "/images/phongvu/pv-keyboard-18110029.webp",
+    "description": "Bàn phím văn phòng có dây, bố cục full-size, USB 2.0, không đèn LED. Bảo hành 24 tháng theo thông tin Phong Vũ.",
+    "specs": {"model":"LK185","color":"Đen","connectivity":["USB 2.0"],"layout":"Full size","office_default":true},
+    "source": "https://phongvu.vn/ban-phim-dareu-lk185--s18110029"
+  },
+  {
+    "id": "pv-mouse-250807878",
+    "sku": "PV-250807878",
+    "name": "Chuột quang có dây AULA AM104 (Đen)",
+    "brand": "AULA",
+    "category": "mouse",
+    "price": 69000,
+    "stock": 30,
+    "img": "/images/phongvu/pv-mouse-250807878.webp",
+    "description": "Chuột văn phòng có dây USB, cảm biến quang học, 3 nút và độ phân giải tối đa 1200 DPI.",
+    "specs": {"model":"AM104","color":"Đen","connectivity":["USB"],"dpi":1200,"buttons":3,"office_default":true},
+    "source": "https://phongvu.vn/chuot-aula-am104--s250807878"
+  }
+]

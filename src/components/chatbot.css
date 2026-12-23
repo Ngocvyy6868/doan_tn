@@ -135,3 +135,8 @@
 .ai-swap-list b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 #root .ai-swap-list small{color:#64748b;font-size:12px}
 #root .ai-swap-empty{margin:0;color:#64748b;font-size:12px}
+.ai-chat .tz-vote {border-top:1px solid #e1e8f2;margin-top:12px;padding-top:8px}
+.ai-chat .tz-vote button {border:1px solid #d6e2f5;border-radius:15px;background:#fff;color:#384966;padding:5px 9px;margin:3px 5px 3px 0;font-size:12px;cursor:pointer}
+.ai-chat .tz-vote button:hover,.ai-chat .tz-vote button[aria-pressed=true] {background:#edf5ff;color:#105ac8;border-color:#619bf6}
+.ai-chat .tz-vote small {display:block;color:#526680;margin:4px 0}
+.ai-chat .tz-vote textarea {display:block;width:100%;box-sizing:border-box;resize:vertical;padding:8px;border:1px solid #bccde4;border-radius:8px;font:inherit}

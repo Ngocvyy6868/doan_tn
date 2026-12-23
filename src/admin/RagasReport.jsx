@@ -1,4 +1,9 @@
+import PilotReport, { DownloadPilot } from './PilotReport.jsx';
+import Pilot18, { Download18 } from './Pilot18.jsx';
+import SupportCases from './SupportCases.jsx';
+import FeedbackQueue from './FeedbackQueue.jsx';
 import React from 'react';
+import FullRecall, { DownloadFullRecall } from './FullRecall.jsx';
 import { Alert, Button, Card, Col, Progress, Row, Space, Table, Tabs, Tag, Typography } from 'antd';
 import { DownloadOutlined } from '@ant-design/icons';
 import baseline from '../../results/docker-pilot/tn2-nohyde-norerank.ragas.summary.json';
@@ -10,6 +15,7 @@ import combinedExamples from '../../results/docker-pilot/tn2-combined.ragas.exam
 import intent from '../../results/docker-pilot/tn2-grounded.ragas.summary.json';
 import intentRows from '../../results/docker-pilot/tn2-grounded.ragas.jsonl?raw';
 import intentExamples from '../../results/docker-pilot/tn2-grounded.ragas.examples.json';
+import recall from '../../results/docker-pilot/tn2-grounded.ragas.recall.json';
 
 const parseRows = raw => raw.trim().split(/\r?\n/).filter(Boolean).map(line => JSON.parse(line));
 const runs = [
@@ -75,22 +81,81 @@ function PairedScores({ samples }) {
   </Card>;
 }
 
+function RecallAudit() {
+  const variants = [
+    ['original', 'Truy xuất gốc', 'Đáp án nháp, chỉ dùng các sản phẩm đứng đầu từng nhóm.'],
+    ['catalog', 'Cập nhật tồn kho', 'Giữ nguyên đầu vào truy xuất, đổi tồn kho tham chiếu từ 10 lên 30 theo danh mục.'],
+    ['products', 'Bổ sung sản phẩm đã chọn', 'Thêm tên, nhóm, giá và tồn của các mã đã chọn, kể cả mã ngoài danh sách ban đầu.'],
+    ['full', 'Thêm dữ liệu tính toán', 'Thêm nhu cầu, dự phòng, tổng giá, độ lệch ngân sách và kiểm tra tương thích.'],
+    ['full_original', 'Đối chứng với nhãn gốc', 'Dùng đủ dữ liệu như dòng trên nhưng giữ nguyên toàn bộ đáp án nháp.'],
+  ];
+  const groupMean = (key, group) => {
+    const rows = recall.samples.filter(row => row.group === group);
+    return score(rows.reduce((sum, row) => sum + row[key], 0) / rows.length);
+  };
+  return <Card title="Phân tích Context Recall">
+    <Typography.Paragraph>
+      Giữ nguyên câu hỏi và phản hồi của chatbot. Mỗi dòng cho biết giám khảo tìm được bao nhiêu thông tin
+      trong đáp án tham chiếu khi thay đổi dữ liệu đầu vào.
+    </Typography.Paragraph>
+    <Alert type="info" showIcon style={{marginBottom: 14}}
+      title={`Cùng nhãn tồn kho đã kiểm tra, độ bao phủ tăng từ ${score(recall.averages.catalog)} lên ${score(recall.averages.products)} khi bổ sung sản phẩm đã chọn.`}
+      description={`Có ${recall.samples.reduce((n, row) => n + row.missing_products.length, 0)} lượt linh kiện được chọn ngoài danh sách ban đầu. Chọn từng dòng để xem điểm của 8 câu hỏi.`}/>
+    <Table rowKey="key" size="small" pagination={false} scroll={{ x: 750 }}
+      dataSource={variants.map(([key, name, detail]) => ({ key, name, detail }))}
+      expandable={{expandRowByClick: true, expandedRowRender: ({key}) => <Row gutter={[12,12]}>
+        {recall.samples.map(sample => <Col xs={12} md={6} key={sample.id}>
+          {sample.id} <strong>{score(sample[key])}</strong>
+        </Col>)}
+      </Row>}}
+      columns={[
+        {title: 'Điều kiện chấm', render: (_, row) => <><strong>{row.name}</strong><br/>
+          <Typography.Text type="secondary">{row.detail}</Typography.Text></>},
+        {title: 'Tư vấn', width: 95, align: 'right', render: (_, row) => groupMean(row.key, 'complete')},
+        {title: 'Tra cứu', width: 95, align: 'right', render: (_, row) => groupMean(row.key, 'lookup')},
+        {title: '8 mẫu', width: 95, align: 'right', render: (_, row) => <strong>{score(recall.averages[row.key])}</strong>},
+      ]}/>
+    <Typography.Paragraph type="secondary" style={{marginTop:12, marginBottom:0}}>
+      Hai dòng cuối đo độ bao phủ của cả quá trình tư vấn. Điểm truy xuất gốc phía trên vẫn được giữ nguyên.
+      Mẫu hỏi bổ sung không có đáp án tham chiếu.
+    </Typography.Paragraph>
+  </Card>;
+}
+
 export default function RagasReport() {
-  const [runKey, setRunKey] = React.useState('grounded');
-  const { report, samples, examples } = runs.find(run => run.key === runKey);
+  const [runKey, setRunKey] = React.useState(()=>{
+    const params=new URLSearchParams(globalThis.location?.search);
+    return params.has('feedback')?'feedback':params.has('review')?'support':params.get('pilot')==='18'?'pilot18':'pilot';
+  });
+  function changeTab(key) {
+    const url=new URL(window.location.href);
+    if(key==='pilot18') url.searchParams.set('pilot','18');
+    else url.searchParams.delete('pilot');
+    if(key==='support') url.searchParams.set('review','all');
+    else url.searchParams.delete('review');
+    if(key==='feedback') url.searchParams.set('feedback','1');
+    else url.searchParams.delete('feedback');
+    url.hash='ragas';
+    window.history.replaceState(window.history.state,'',url);
+    setRunKey(key);
+  }
+  const { report, samples, examples } = runs.find(run => run.key === runKey) || {};
   return <div style={{ display: 'grid', gap: 16, gridTemplateColumns: 'minmax(0, 1fr)' }}>
     <div className="content-title" style={{ flexWrap: 'wrap', gap: 12, margin: 0 }}>
       <div>
         <Typography.Title level={2}>Đánh giá RAGAS</Typography.Title>
-        <Typography.Text type="secondary">TN2 · Đánh giá truy xuất và phản hồi của chatbot tư vấn PC</Typography.Text>
+        <Typography.Text type="secondary">Đánh giá truy xuất và phản hồi của chatbot tư vấn PC</Typography.Text>
       </div>
-      <Button icon={<DownloadOutlined/>} download={`tn2-${runKey}-ragas.json`}
-        href={'data:application/json;charset=utf-8,' + encodeURIComponent(JSON.stringify({ ...report, samples }, null, 2))}>
+      {['support','feedback'].includes(runKey) ? null : runKey === 'pilot18' ? <Download18/> : runKey === 'pilot' ? <DownloadPilot/> : runKey === 'full180' ? <DownloadFullRecall/> : <Button icon={<DownloadOutlined/>} download={`tn2-${runKey}-ragas.json`}
+        href={'data:application/json;charset=utf-8,' + encodeURIComponent(JSON.stringify({
+          ...report, samples, recall_audit: runKey === 'grounded' ? recall : undefined,
+        }, null, 2))}>
         Tải báo cáo JSON
-      </Button>
+      </Button>}
     </div>
-    <Tabs activeKey={runKey} onChange={setRunKey} items={runs.map(({key, label, report}) =>
-      ({ key, label: label + ' · ' + report.cases + ' mẫu' }))}/>
+    <Tabs activeKey={runKey} onChange={changeTab} items={[{key:'pilot',label:'Thử nghiệm · 7 câu'},{key:'pilot18',label:'Kiểm thử · 18 câu'},{key:'support',label:'Kho câu hỏi và duyệt nhãn'},{key:'feedback',label:'Phản hồi chatbot'},{key:'full180',label:'RAGAS · 180 hội thoại'},
+      ...runs.map(({key, label, report}) => ({ key, label: label + ' · ' + report.cases + ' mẫu' }))]}/>
+    {runKey === 'pilot18' ? <Pilot18/> : runKey === 'feedback' ? <FeedbackQueue/> : runKey === 'support' ? <SupportCases/> : runKey === 'pilot' ? <PilotReport openReview={()=>changeTab('support')}/> : runKey === 'full180' ? <FullRecall/> : <>
     <Card styles={{ body: { background: '#102747', color: 'white', borderRadius: 8 } }}>
       <Row align="middle" gutter={[24, 14]}>
         <Col xs={24} md={8}>
@@ -132,7 +197,7 @@ export default function RagasReport() {
         </Col>;
       })}
     </Row>
-    {runKey === 'grounded' && <PairedScores samples={samples}/>}
+    {runKey === 'grounded' && <><RecallAudit/><PairedScores samples={samples}/></>}
     <Card title="Điểm từng tình huống">
       {runKey === 'grounded' && <Alert type="info" showIcon style={{ marginBottom: 16 }}
         title="4 tư vấn cấu hình · 4 tra cứu linh kiện · 1 câu hỏi bổ sung"
@@ -150,5 +215,6 @@ export default function RagasReport() {
     </Card>
     <Alert type="info" showIcon title="Kết quả thử nghiệm trên bộ câu hỏi có nhãn nháp"
         description="Bản 3 mẫu dùng danh mục và cấu hình giám khảo khác. Hai bản 9 mẫu đều bật HyDE và reranker khi tư vấn cấu hình. Với mã linh kiện khớp duy nhất, chatbot tra cứu trực tiếp trong danh mục."/>
+    </>}
   </div>;
 }

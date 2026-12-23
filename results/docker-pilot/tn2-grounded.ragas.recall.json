@@ -1,0 +1,114 @@
+{
+  "judge_model": "tz-ragas-direct:8b",
+  "dataset_sha256": "0fdfe8c1e3d2bc58c47b1e93c4526a6d284230fb8e168ae75758e8b111034f12",
+  "original_catalog_sha256": "c503a64089e85ab4728daeeb4643694506bc6bb6b049fce25d41781c1795b03a",
+  "catalog_sha256": "9b14c8038515ed779cf1587123a055251e47f05c8c7a11bf22d6f1ad5129b848",
+  "averages": {
+    "original": 0.2916666666666667,
+    "catalog": 0.5416666666666666,
+    "products": 0.6020833333333333,
+    "full": 0.8958333333333334,
+    "full_original": 0.5833333333333334
+  },
+  "samples": [
+    {
+      "id": "complete-001",
+      "group": "complete",
+      "original": 0.3333333333333333,
+      "reference": "Cấu hình lập trình với ngân sách 70 triệu; ngân sách đã gồm màn hình, phím chuột (dự phòng 20%); đã tính Windows bản quyền. Gồm CPU, mainboard, RAM, SSD, nguồn, case. Mọi linh kiện còn hàng, đạt kiểm tra tương thích R1–R14, tổng tiền nằm trong ±5% ngân sách khả dụng; nếu không đủ hàng thì nêu rõ và đề nghị điều chỉnh ngân sách.",
+      "missing_products": [
+        "Nguồn máy tính Golden Field Field SmartCore SMC3500 350W Non Modular (Đen)",
+        "Bản quyền Microsoft Windows 11 Home 64-bit OEM (KW9-00632)"
+      ],
+      "catalog": 0.3333333333333333,
+      "products": 0.4,
+      "full": 0.75,
+      "full_original": 0.75
+    },
+    {
+      "id": "complete-002",
+      "group": "complete",
+      "original": 0.0,
+      "reference": "Cấu hình đồ họa với ngân sách 45 triệu; ngân sách chưa gồm màn hình, phím chuột; chưa gồm Windows bản quyền. Gồm CPU, mainboard, RAM, card đồ họa rời, SSD, nguồn, case. Mọi linh kiện còn hàng, đạt kiểm tra tương thích R1–R14, tổng tiền nằm trong ±5% ngân sách khả dụng; nếu không đủ hàng thì nêu rõ và đề nghị điều chỉnh ngân sách.",
+      "missing_products": [
+        "Nguồn máy tính Xigmatek X-Power III Arctic 500 450W 80 Plus Non Modular (Trắng)"
+      ],
+      "catalog": 0.0,
+      "products": 0.16666666666666666,
+      "full": 1.0,
+      "full_original": 1.0
+    },
+    {
+      "id": "complete-003",
+      "group": "complete",
+      "original": 0.0,
+      "reference": "Cấu hình chạy AI với ngân sách 100 triệu; ngân sách chưa gồm màn hình, phím chuột; chưa gồm Windows bản quyền. Gồm CPU, mainboard, RAM, card đồ họa rời, SSD, nguồn, case. Mọi linh kiện còn hàng, đạt kiểm tra tương thích R1–R14, tổng tiền nằm trong ±5% ngân sách khả dụng; nếu không đủ hàng thì nêu rõ và đề nghị điều chỉnh ngân sách.",
+      "missing_products": [
+        "CPU AMD Ryzen 9 9950X3D (AM5, 16 nhân 32 luồng, 170W)",
+        "Card màn hình ASUS Prime Radeon™ RX 9070 XT OC Edition 16GB GDDR6 16GB GDDR6 (PRIME-RX9070XT-O16G)",
+        "Case máy tính Gigabyte AORUS C700 GLASS Đen"
+      ],
+      "catalog": 0.0,
+      "products": 0.25,
+      "full": 0.75,
+      "full_original": 0.75
+    },
+    {
+      "id": "complete-004",
+      "group": "complete",
+      "original": 0.0,
+      "reference": "Cấu hình lập trình với ngân sách 30 triệu; ngân sách đã gồm màn hình, phím chuột (dự phòng 20%); chưa gồm Windows bản quyền. Gồm CPU, mainboard, RAM, SSD, nguồn, case. Mọi linh kiện còn hàng, đạt kiểm tra tương thích R1–R14, tổng tiền nằm trong ±5% ngân sách khả dụng; nếu không đủ hàng thì nêu rõ và đề nghị điều chỉnh ngân sách.",
+      "missing_products": [
+        "Nguồn máy tính Golden Field Field SmartCore SMC3500 350W Non Modular (Đen)"
+      ],
+      "catalog": 0.0,
+      "products": 0.0,
+      "full": 0.6666666666666666,
+      "full_original": 0.6666666666666666
+    },
+    {
+      "id": "lookup-001",
+      "group": "lookup",
+      "original": 0.5,
+      "reference": "Bộ xử lý Intel Core i5-10600K 4.1 GHz 6 nhân bộ xử lý: giá 5.174.000 đồng. còn 30 sản phẩm.",
+      "missing_products": [],
+      "catalog": 1.0,
+      "products": 1.0,
+      "full": 1.0,
+      "full_original": 0.5
+    },
+    {
+      "id": "lookup-002",
+      "group": "lookup",
+      "original": 0.5,
+      "reference": "Bộ xử lý AMD Ryzen 7 9800X3D 4.7 GHz 8 nhân bộ xử lý: giá 11.154.000 đồng. còn 30 sản phẩm.",
+      "missing_products": [],
+      "catalog": 1.0,
+      "products": 1.0,
+      "full": 1.0,
+      "full_original": 0.5
+    },
+    {
+      "id": "lookup-003",
+      "group": "lookup",
+      "original": 0.5,
+      "reference": "Bộ xử lý AMD Ryzen 7 7800X3D 4.2 GHz 8 nhân bộ xử lý: giá 9.048.000 đồng. còn 30 sản phẩm.",
+      "missing_products": [],
+      "catalog": 1.0,
+      "products": 1.0,
+      "full": 1.0,
+      "full_original": 0.0
+    },
+    {
+      "id": "lookup-004",
+      "group": "lookup",
+      "original": 0.5,
+      "reference": "Bộ xử lý Intel Core i7-9700K 3.6 GHz 8 nhân bộ xử lý: giá 5.489.380 đồng. còn 30 sản phẩm.",
+      "missing_products": [],
+      "catalog": 1.0,
+      "products": 1.0,
+      "full": 1.0,
+      "full_original": 0.5
+    }
+  ]
+}

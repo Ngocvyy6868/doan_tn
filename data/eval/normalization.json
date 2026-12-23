@@ -1,0 +1,13 @@
+{
+  "cases": 180,
+  "flags": {
+    "duplicate": 14,
+    "optional_only": 15,
+    "partial_categories": 35,
+    "verify_alternatives": 75,
+    "missing_skus": 19,
+    "category_candidates": 15
+  },
+  "changed_references": 30,
+  "catalog_sha256": "9b14c8038515ed779cf1587123a055251e47f05c8c7a11bf22d6f1ad5129b848"
+}

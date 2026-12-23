@@ -1,4 +1,7 @@
 from unittest.mock import patch
+from datetime import timedelta
+from django.utils import timezone
+from .models import FlashSale
 
 from django.contrib.auth.models import User
 from django.core.cache import cache
@@ -18,7 +21,7 @@ class PersonalizationTests(TestCase):
         self.user = User.objects.create_user('shopper')
         self.customer = Customer.objects.create(user=self.user, phone='0900000000', full_name='Test')
         Product.objects.create(external_id='cpu', payload=dict(name='Ryzen 5', brand='AMD', cat='CPU',
-                                                              price=2000000, stock=1))
+                                                              price=2000000, stock=1, img='/images/cpu.png'))
         self.client.force_login(self.user)
 
     def toggle(self, enabled):
@@ -28,6 +31,17 @@ class PersonalizationTests(TestCase):
 
     def event(self, **data):
         return self.client.post(self.url, data, content_type='application/json').status_code
+
+    def test_registration_default_and_opt_out(self):
+        for index, options in enumerate([{}, {'advisor_personalization': False}]):
+            client = Client()
+            password = 'Survey-Forest-482!'
+            result = client.post('/api/auth/register/', {
+                'full_name': 'Test User', 'email': f'new{index}@example.com',
+                'phone': f'098765432{index}', 'password': password,
+                'password_confirmation': password, **options}, content_type='application/json')
+            self.assertIn(result.status_code, (200, 201))
+            self.assertEqual(client.get(self.url).json()['enabled'], index == 0)
 
     def test_consent_isolation_and_erasure(self):
         self.assertEqual(Client().get(self.url).status_code, 401)
@@ -61,11 +75,27 @@ class PersonalizationTests(TestCase):
         result = self.client.post('/api/chat/', {'message':'Tôi muốn một bộ máy tính'},
                                   content_type='application/json').json()
         self.assertEqual(result['interest_names'], ['Ryzen 5'])
+        self.assertEqual(result['promotion_names'], [])
         self.assertEqual(result['missing_info'], ['ngan_sach', 'muc_dich'])
         self.assertNotIn('interest_names', self.client.get('/api/chat/').json()['history'][-1])
         self.toggle(False)
         self.assertNotIn('interest_names', self.client.post('/api/chat/', {'message':'PC'},
                          content_type='application/json').json())
+
+    @patch('core.chat_views.generate', return_value={})
+    def test_promotions_only_during_sale_with_remaining_units(self, generate):
+        self.toggle(True)
+        self.event(type='CART_ADD', ids=['cpu'])
+        now = timezone.now()
+        sale = FlashSale.objects.create(product_external_id='cpu',quantity=1,
+            starts_at=now-timedelta(hours=1),ends_at=now+timedelta(hours=1))
+        def ask():
+            return self.client.post('/api/chat/', {'message':'Tôi muốn một bộ máy tính'},
+                                    content_type='application/json').json()['promotion_products']
+        self.assertEqual(ask(), [dict(id='cpu',name='Ryzen 5',img='/images/cpu.png')])
+        sale.sold=1
+        sale.save()
+        self.assertEqual(ask(), [])
 
     def test_only_delivered_orders(self):
         self.toggle(True)
@@ -88,5 +118,6 @@ class PersonalizationTests(TestCase):
         build.side_effect = capture
         for extra, expected in [({}, ['a','cpu','b']), ({'yeu_cau_khac':'CPU Intel'}, ['a','b','cpu'])]:
             replies = iter([dict(ngan_sach=20000000, muc_dich='gaming', **extra), 'OK'])
-            respond('PC 20tr', [], fixture(), [], {}, lambda *a, **kw: next(replies), preferences=['cpu'])
+            message = 'PC chơi game 20tr' + (' CPU Intel' if extra else '')
+            respond(message, [], fixture(), [], {}, lambda *a, **kw: next(replies), preferences=['cpu'])
             self.assertEqual(self.ranking, expected)

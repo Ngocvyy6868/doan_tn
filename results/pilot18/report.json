@@ -1,0 +1,1255 @@
+{
+  "before": {
+    "ir": {
+      "MRR": 0.076727445409489,
+      "NDCG@1": 0.018518518518518517,
+      "NDCG@10": 0.09836627411215605,
+      "NDCG@3": 0.044272362652502915,
+      "NDCG@5": 0.06313077075982865,
+      "P@1": 0.018518518518518517,
+      "P@10": 0.027513227513227514,
+      "P@3": 0.030864197530864196,
+      "P@5": 0.03015873015873016,
+      "R@1": 0.013888888888888888,
+      "R@10": 0.20634920634920634,
+      "R@3": 0.06084656084656084,
+      "R@5": 0.10185185185185185
+    },
+    "categories": [
+      {
+        "cat": "case",
+        "n": 13,
+        "MRR": 0.04439481249436,
+        "NDCG@1": 0.0,
+        "NDCG@10": 0.060529518860108864,
+        "NDCG@3": 0.0,
+        "NDCG@5": 0.03312896600564562,
+        "P@1": 0.0,
+        "P@10": 0.015384615384615385,
+        "P@3": 0.0,
+        "P@5": 0.015384615384615385,
+        "R@1": 0.0,
+        "R@10": 0.15384615384615385,
+        "R@3": 0.0,
+        "R@5": 0.07692307692307693
+      },
+      {
+        "cat": "cpu",
+        "n": 15,
+        "MRR": 0.1234537037037037,
+        "NDCG@1": 0.06666666666666667,
+        "NDCG@10": 0.1402319352807008,
+        "NDCG@3": 0.10204808493181623,
+        "NDCG@5": 0.10204808493181623,
+        "P@1": 0.06666666666666667,
+        "P@10": 0.04666666666666667,
+        "P@3": 0.08888888888888888,
+        "P@5": 0.05333333333333334,
+        "R@1": 0.03333333333333333,
+        "R@10": 0.2222222222222222,
+        "R@3": 0.1111111111111111,
+        "R@5": 0.1111111111111111
+      },
+      {
+        "cat": "gpu",
+        "n": 9,
+        "MRR": 0.04938271604938271,
+        "NDCG@1": 0.0,
+        "NDCG@10": 0.08900333285155347,
+        "NDCG@3": 0.034063732931414355,
+        "NDCG@5": 0.034063732931414355,
+        "P@1": 0.0,
+        "P@10": 0.03333333333333333,
+        "P@3": 0.037037037037037035,
+        "P@5": 0.022222222222222223,
+        "R@1": 0.0,
+        "R@10": 0.2222222222222222,
+        "R@3": 0.05555555555555555,
+        "R@5": 0.05555555555555555
+      },
+      {
+        "cat": "keyboard",
+        "n": 2,
+        "MRR": 0,
+        "NDCG@1": 0.0,
+        "NDCG@10": 0.0,
+        "NDCG@3": 0.0,
+        "NDCG@5": 0.0,
+        "P@1": 0.0,
+        "P@10": 0.0,
+        "P@3": 0.0,
+        "P@5": 0.0,
+        "R@1": 0.0,
+        "R@10": 0.0,
+        "R@3": 0.0,
+        "R@5": 0.0
+      },
+      {
+        "cat": "license",
+        "n": 6,
+        "MRR": 0,
+        "NDCG@1": 0.0,
+        "NDCG@10": 0.0,
+        "NDCG@3": 0.0,
+        "NDCG@5": 0.0,
+        "P@1": 0.0,
+        "P@10": 0.0,
+        "P@3": 0.0,
+        "P@5": 0.0,
+        "R@1": 0.0,
+        "R@10": 0.0,
+        "R@3": 0.0,
+        "R@5": 0.0
+      },
+      {
+        "cat": "mainboard",
+        "n": 16,
+        "MRR": 0.07993395493395493,
+        "NDCG@1": 0.0,
+        "NDCG@10": 0.07522396996013483,
+        "NDCG@3": 0.024178300452158852,
+        "NDCG@5": 0.055507415161026794,
+        "P@1": 0.0,
+        "P@10": 0.025,
+        "P@3": 0.020833333333333332,
+        "P@5": 0.037500000000000006,
+        "R@1": 0.0,
+        "R@10": 0.15625,
+        "R@3": 0.03125,
+        "R@5": 0.09375
+      },
+      {
+        "cat": "mouse",
+        "n": 2,
+        "MRR": 0,
+        "NDCG@1": 0.0,
+        "NDCG@10": 0.0,
+        "NDCG@3": 0.0,
+        "NDCG@5": 0.0,
+        "P@1": 0.0,
+        "P@10": 0.0,
+        "P@3": 0.0,
+        "P@5": 0.0,
+        "R@1": 0.0,
+        "R@10": 0.0,
+        "R@3": 0.0,
+        "R@5": 0.0
+      },
+      {
+        "cat": "psu",
+        "n": 18,
+        "MRR": 0.07588520639286922,
+        "NDCG@1": 0.0,
+        "NDCG@10": 0.14072362111336317,
+        "NDCG@3": 0.0,
+        "NDCG@5": 0.047852950897043674,
+        "P@1": 0.0,
+        "P@10": 0.03888888888888889,
+        "P@3": 0.0,
+        "P@5": 0.022222222222222223,
+        "R@1": 0.0,
+        "R@10": 0.3888888888888889,
+        "R@3": 0.0,
+        "R@5": 0.1111111111111111
+      },
+      {
+        "cat": "ram",
+        "n": 18,
+        "MRR": 0.05918591439424773,
+        "NDCG@1": 0.0,
+        "NDCG@10": 0.08427364869221199,
+        "NDCG@3": 0.03505165297619209,
+        "NDCG@5": 0.04822930368559743,
+        "P@1": 0.0,
+        "P@10": 0.022222222222222223,
+        "P@3": 0.018518518518518517,
+        "P@5": 0.022222222222222223,
+        "R@1": 0.0,
+        "R@10": 0.19444444444444445,
+        "R@3": 0.05555555555555555,
+        "R@5": 0.08333333333333333
+      },
+      {
+        "cat": "ssd",
+        "n": 16,
+        "MRR": 0.1552781100478469,
+        "NDCG@1": 0.0625,
+        "NDCG@10": 0.16656919905567888,
+        "NDCG@3": 0.14416084977392057,
+        "NDCG@5": 0.1567925589302048,
+        "P@1": 0.0625,
+        "P@10": 0.037500000000000006,
+        "P@3": 0.08333333333333333,
+        "P@5": 0.0625,
+        "R@1": 0.0625,
+        "R@10": 0.2604166666666667,
+        "R@3": 0.21875,
+        "R@5": 0.23958333333333334
+      }
+    ],
+    "routed": 12,
+    "budget": 12,
+    "compatible_errors": 0,
+    "unknown": 12,
+    "stock": 12,
+    "exact": 11
+  },
+  "after": {
+    "ir": {
+      "MRR": 0.14874820838668282,
+      "NDCG@1": 0.056878306878306875,
+      "NDCG@10": 0.17832914221825863,
+      "NDCG@3": 0.10107718504997265,
+      "NDCG@5": 0.13354060630213888,
+      "P@1": 0.056878306878306875,
+      "P@10": 0.047142857142857146,
+      "P@3": 0.07266313932980599,
+      "P@5": 0.062063492063492064,
+      "R@1": 0.032407407407407406,
+      "R@10": 0.34074074074074073,
+      "R@3": 0.12932098765432098,
+      "R@5": 0.20432098765432097
+    },
+    "categories": [
+      {
+        "cat": "case",
+        "n": 13,
+        "MRR": 0.03572617138860333,
+        "NDCG@1": 0.0,
+        "NDCG@10": 0.03312896600564562,
+        "NDCG@3": 0.0,
+        "NDCG@5": 0.03312896600564562,
+        "P@1": 0.0,
+        "P@10": 0.007692307692307693,
+        "P@3": 0.0,
+        "P@5": 0.015384615384615385,
+        "R@1": 0.0,
+        "R@10": 0.07692307692307693,
+        "R@3": 0.0,
+        "R@5": 0.07692307692307693
+      },
+      {
+        "cat": "cpu",
+        "n": 15,
+        "MRR": 0.26019640852974185,
+        "NDCG@1": 0.2,
+        "NDCG@10": 0.17896413839371625,
+        "NDCG@3": 0.13882839458588098,
+        "NDCG@5": 0.16853572225987723,
+        "P@1": 0.2,
+        "P@10": 0.05333333333333334,
+        "P@3": 0.1111111111111111,
+        "P@5": 0.09333333333333334,
+        "R@1": 0.07777777777777778,
+        "R@10": 0.19999999999999998,
+        "R@3": 0.12222222222222222,
+        "R@5": 0.17777777777777778
+      },
+      {
+        "cat": "gpu",
+        "n": 9,
+        "MRR": 0.21604938271604937,
+        "NDCG@1": 0.1111111111111111,
+        "NDCG@10": 0.24767730692140336,
+        "NDCG@3": 0.21422952962540545,
+        "NDCG@5": 0.21422952962540545,
+        "P@1": 0.1111111111111111,
+        "P@10": 0.06666666666666667,
+        "P@3": 0.18518518518518517,
+        "P@5": 0.11111111111111112,
+        "R@1": 0.05555555555555555,
+        "R@10": 0.37037037037037035,
+        "R@3": 0.25925925925925924,
+        "R@5": 0.25925925925925924
+      },
+      {
+        "cat": "keyboard",
+        "n": 2,
+        "MRR": 0,
+        "NDCG@1": 0.0,
+        "NDCG@10": 0.0,
+        "NDCG@3": 0.0,
+        "NDCG@5": 0.0,
+        "P@1": 0.0,
+        "P@10": 0.0,
+        "P@3": 0.0,
+        "P@5": 0.0,
+        "R@1": 0.0,
+        "R@10": 0.0,
+        "R@3": 0.0,
+        "R@5": 0.0
+      },
+      {
+        "cat": "license",
+        "n": 6,
+        "MRR": 0,
+        "NDCG@1": 0.0,
+        "NDCG@10": 0.0,
+        "NDCG@3": 0.0,
+        "NDCG@5": 0.0,
+        "P@1": 0.0,
+        "P@10": 0.0,
+        "P@3": 0.0,
+        "P@5": 0.0,
+        "R@1": 0.0,
+        "R@10": 0.0,
+        "R@3": 0.0,
+        "R@5": 0.0
+      },
+      {
+        "cat": "mainboard",
+        "n": 16,
+        "MRR": 0.121875,
+        "NDCG@1": 0.0,
+        "NDCG@10": 0.1831839248275679,
+        "NDCG@3": 0.11792830045215885,
+        "NDCG@5": 0.1421066009043177,
+        "P@1": 0.0,
+        "P@10": 0.05,
+        "P@3": 0.10416666666666666,
+        "P@5": 0.07500000000000001,
+        "R@1": 0.0,
+        "R@10": 0.375,
+        "R@3": 0.1875,
+        "R@5": 0.25
+      },
+      {
+        "cat": "mouse",
+        "n": 2,
+        "MRR": 0,
+        "NDCG@1": 0.0,
+        "NDCG@10": 0.0,
+        "NDCG@3": 0.0,
+        "NDCG@5": 0.0,
+        "P@1": 0.0,
+        "P@10": 0.0,
+        "P@3": 0.0,
+        "P@5": 0.0,
+        "R@1": 0.0,
+        "R@10": 0.0,
+        "R@3": 0.0,
+        "R@5": 0.0
+      },
+      {
+        "cat": "psu",
+        "n": 18,
+        "MRR": 0.19429852803508718,
+        "NDCG@1": 0.0,
+        "NDCG@10": 0.30745203220663175,
+        "NDCG@3": 0.13293273670635403,
+        "NDCG@5": 0.19984285740315827,
+        "P@1": 0.0,
+        "P@10": 0.07222222222222223,
+        "P@3": 0.07407407407407407,
+        "P@5": 0.07777777777777778,
+        "R@1": 0.0,
+        "R@10": 0.7222222222222222,
+        "R@3": 0.2222222222222222,
+        "R@5": 0.3888888888888889
+      },
+      {
+        "cat": "ram",
+        "n": 18,
+        "MRR": 0.12483586102007155,
+        "NDCG@1": 0.05555555555555555,
+        "NDCG@10": 0.14707322565099784,
+        "NDCG@3": 0.1020719372422207,
+        "NDCG@5": 0.13722659860743963,
+        "P@1": 0.05555555555555555,
+        "P@10": 0.03888888888888889,
+        "P@3": 0.07407407407407407,
+        "P@5": 0.06666666666666667,
+        "R@1": 0.05555555555555555,
+        "R@10": 0.2222222222222222,
+        "R@3": 0.12037037037037036,
+        "R@5": 0.19444444444444445
+      },
+      {
+        "cat": "ssd",
+        "n": 16,
+        "MRR": 0.23083695818070818,
+        "NDCG@1": 0.125,
+        "NDCG@10": 0.2846926080063967,
+        "NDCG@3": 0.13126302997463837,
+        "NDCG@5": 0.15818031485422543,
+        "P@1": 0.125,
+        "P@10": 0.07500000000000001,
+        "P@3": 0.0625,
+        "P@5": 0.05,
+        "R@1": 0.08333333333333333,
+        "R@10": 0.59375,
+        "R@3": 0.14583333333333334,
+        "R@5": 0.20833333333333334
+      }
+    ],
+    "routed": 18,
+    "budget": 16,
+    "compatible_errors": 0,
+    "unknown": 17,
+    "stock": 18,
+    "exact": 18
+  },
+  "detail": [
+    {
+      "id": "complete-009",
+      "question": "Build PC làm kế toán văn phòng 12 củ, tính luôn cả màn hình, bàn phím, chuột, Win mình tự cài",
+      "before": "clarification",
+      "after": "recommendation",
+      "matches": {
+        "pv-psu-220609564": "Nguồn máy tính MIK SPOWER 500 500W Non Modular (Đen)"
+      },
+      "budget": true,
+      "proposal": "budget",
+      "reference": "CPU Intel Core i5-12500\nMainboard MSI PRO H610M-E DDR4\nRAM Team 1 x 8GB DDR4 3200MHz\nSSD TeamGroup MP33 512GB M2 PCIe Gen3x4 (TM8FP6512G0C101)\nPSU MIK SPOWER 500 - 500W\nChuột quang có dây AULA AM104 (Đen)\nBàn phím Logitech K120\nCase MIK Office\nBàn phím Dareu LK185 (Đen)\nChuột quang có dây AULA AM104 (Đen)",
+      "ragas": {
+        "answer_relevancy": 0.5926775788435398,
+        "faithfulness": 0.8888888888888888,
+        "llm_context_precision_with_reference": 0.0,
+        "context_recall": 0.0
+      },
+      "over_budget": 0,
+      "answer": "Với ngân sách 12.000.000 ₫, em đề xuất bộ PC làm văn phòng giá **9.668.000 ₫**.\nĐã gồm bàn phím và chuột. Chưa chọn màn hình.\nDự phòng 2.172.000 ₫ cho màn hình. Tổng dự kiến cả dự phòng là 11.840.000 ₫.\nGiá chưa gồm Windows bản quyền.\n• CPU Intel Pentium Gold G6405 (4.10 GHz / 2 nhân 4 luồng / 4MB / 1200) — 2.590.000 ₫\n• Mainboard Gigabyte H510M-H V2 DDR4 — 1.990.000 ₫\n• Ram Exascend Essential-X DDR4 8GB (1x8GB) U-DIMM 3200MHz (ES08G4U3200AU) — 1.390.000 ₫\n• Ổ cứng SSD Patriot P300 256GB M.2 NVMe — 1.990.000 ₫\n• Nguồn máy tính Golden Field Field SmartCore SMC3500 350W Non Modular (Đen) — 490.000 ₫\n• Case máy tính Antec NX400 Đen — 990.000 ₫\n• Bàn phím Dareu LK185 (Đen) — 159.000 ₫\n• Chuột quang có dây AULA AM104 (Đen) — 69.000 ₫\nCần xác minh trước khi lắp — Tản nhiệt CPU.",
+      "ir": {
+        "MRR": 0.08333333333333333,
+        "NDCG@1": 0.0,
+        "NDCG@10": 0.10515495892857625,
+        "NDCG@3": 0.10515495892857625,
+        "NDCG@5": 0.10515495892857625,
+        "P@1": 0.0,
+        "P@10": 0.016666666666666666,
+        "P@3": 0.05555555555555555,
+        "P@5": 0.03333333333333333,
+        "R@1": 0.0,
+        "R@10": 0.16666666666666666,
+        "R@3": 0.16666666666666666,
+        "R@5": 0.16666666666666666
+      },
+      "errors": [],
+      "issues": [],
+      "unknown": [
+        "Tản nhiệt CPU · Thiếu thông số để kiểm tra."
+      ],
+      "mismatches": [],
+      "needs_review": false
+    },
+    {
+      "id": "complete-017",
+      "question": "Build PC học tập 12 củ, chưa gồm màn hình, không cần Windows bản quyền, ưu tiên CPU Intel",
+      "before": "clarification",
+      "after": "recommendation",
+      "matches": {
+        "pv-mb-221201959": "Mainboard Msi PRO H610M-E DDR4",
+        "kcc-ram-teamgroup-elite-plus-8gb-bus-3200-ddr4": "Ram TEAMGROUP Elite Plus 8GB Bus 3200 DDR4",
+        "kcc-ram-teamgroup-vulcan-z-8gb-1x8gb-ddr4-3200mhz-do": "Ram TEAMGROUP Vulcan Z 8GB (1x8GB) DDR4 3200Mhz (Đỏ)",
+        "kcc-ram-teamgroup-t-force-delta-rgb-8gb-1x8gb-ddr4-3200mhz-white": "Ram TEAMGROUP T-Force DELTA RGB 8GB (1x8GB) DDR4 3200MHz White"
+      },
+      "budget": true,
+      "proposal": "budget",
+      "reference": "CPU Intel Core i5-12500\nMainboard MSI PRO H610M-E DDR4\nRAM Team 1 x 8GB DDR4 3200MHz\nSSD TeamGroup MP33 512GB M2 PCIe Gen3x4 (TM8FP6512G0C101)\nPSU MIK SPOWER 500 - 500W\nCase MIK Office\nBàn phím Dareu LK185 (Đen)\nChuột quang có dây AULA AM104 (Đen)",
+      "ragas": {
+        "answer_relevancy": 0.6694666724156733,
+        "faithfulness": 1.0,
+        "llm_context_precision_with_reference": 0.0,
+        "context_recall": 0.25
+      },
+      "over_budget": 0,
+      "answer": "Với ngân sách 12.000.000 ₫, em đề xuất bộ PC học tập giá **11.370.000 ₫**.\nGiá chưa gồm màn hình, bàn phím và chuột.\nGiá chưa gồm Windows bản quyền.\n• CPU Intel Pentium Gold G7400 (3.7 GHz / 2 nhân 4 luồng / 6MB / 1700) — 3.090.000 ₫\n• Mainboard Msi PRO B760M-P DDR4 — 2.590.000 ₫\n• Ram TEAMGROUP T-Force DELTA RGB 8GB (1x8GB) DDR4 3200MHz White — 1.820.000 ₫\n• Ổ cứng SSD SP UD85 500GB M.2 NVMe — 2.390.000 ₫\n• Nguồn máy tính Golden Field Field SmartCore SMC3500 350W Non Modular (Đen) — 490.000 ₫\n• Case máy tính Xigmatek LUX S 3FX Đen — 990.000 ₫\nCần xác minh trước khi lắp — Tản nhiệt CPU.",
+      "ir": {
+        "MRR": 0.16857142857142857,
+        "NDCG@1": 0.0,
+        "NDCG@10": 0.2906029522091332,
+        "NDCG@3": 0.10614425479544869,
+        "NDCG@5": 0.22393628554246653,
+        "P@1": 0.0,
+        "P@10": 0.1,
+        "P@3": 0.13333333333333333,
+        "P@5": 0.16,
+        "R@1": 0.0,
+        "R@10": 0.6,
+        "R@3": 0.13333333333333333,
+        "R@5": 0.4
+      },
+      "errors": [],
+      "issues": [],
+      "unknown": [
+        "Tản nhiệt CPU · Thiếu thông số để kiểm tra."
+      ],
+      "mismatches": [],
+      "needs_review": false
+    },
+    {
+      "id": "complete-020",
+      "question": "Build PC train model deep learning 12 củ, chỉ tính thùng máy thôi, cần Win bản quyền",
+      "before": "clarification",
+      "after": "recommendation",
+      "matches": {},
+      "budget": false,
+      "proposal": "cheapest_complete",
+      "reference": "CPU Intel Core i5-12500\nMainboard MSI PRO H610M-E DDR4\nRAM Team 1 x 8GB DDR4 3200MHz\nSSD TeamGroup MP33 512GB M2 PCIe Gen3x4 (TM8FP6512G0C101)\nPSU MIK SPOWER 500 - 500W\nChuột quang có dây AULA AM104 (Đen)\nBàn phím Logitech K120",
+      "ragas": {
+        "answer_relevancy": 0.48909018963960343,
+        "faithfulness": 0.8333333333333334,
+        "llm_context_precision_with_reference": 0.0,
+        "context_recall": 0.14285714285714285
+      },
+      "over_budget": 944000,
+      "answer": "⚠️ Cảnh báo: với hàng đang có, ngân sách 12.000.000 ₫ chưa đủ cho một bộ PC hoàn chỉnh. Đây là cấu hình có giá thấp nhất lắp được: 12.944.000 ₫, vượt ngân sách 944.000 ₫.\n\nCấu hình tham khảo để đối chiếu với ngân sách 12.000.000 ₫ có giá 12.944.000 ₫.\nGiá chưa gồm màn hình, bàn phím và chuột.\nĐã tính Windows bản quyền.\n• AMD Ryzen 3 3200G MPK — 1.790.000 ₫\n• Mainboard Gigabyte A520M K V2 DDR4 — 1.349.000 ₫\n• Ram Exascend Essential-X DDR4 8GB (1x8GB) U-DIMM 3200MHz (ES08G4U3200AU) — 1.390.000 ₫\n• Card màn hình Colorful GeForce GTX1050Ti 4G-V3 4GB GDDR5 — 3.499.000 ₫\n• Acer FA100 256GB M.2 2280 NVMe PCIe Gen3 x4 — 1.290.000 ₫\n• Nguồn máy tính Xigmatek POLIMA M12-600 450W(Bạc) — 329.000 ₫\n• Case máy tính Xigmatek XS-29 Đen — 239.000 ₫\n• Bản quyền Microsoft Windows 11 Home 64-bit OEM (KW9-00632) — 3.058.000 ₫\nCần xác minh trước khi lắp — Chiều dài GPU.\nChưa thể xác nhận cấu hình này đủ để huấn luyện mô hình. Anh/chị cho em biết tên mô hình và kích thước dữ liệu để kiểm tra dung lượng VRAM nhé. Nếu thiếu VRAM, mình có thể cân nhắc thuê GPU theo giờ.",
+      "ir": {
+        "MRR": 0.04563492063492063,
+        "NDCG@1": 0.0,
+        "NDCG@10": 0.06309297535714575,
+        "NDCG@3": 0.0,
+        "NDCG@5": 0.0,
+        "P@1": 0.0,
+        "P@10": 0.02,
+        "P@3": 0.0,
+        "P@5": 0.0,
+        "R@1": 0.0,
+        "R@10": 0.2,
+        "R@3": 0.0,
+        "R@5": 0.0
+      },
+      "errors": [
+        "Vượt ngân sách",
+        "Không trúng top 5"
+      ],
+      "issues": [],
+      "unknown": [
+        "Chiều dài GPU · Chưa xác minh được do thiếu thông số."
+      ],
+      "mismatches": [],
+      "needs_review": false
+    },
+    {
+      "id": "complete-043",
+      "question": "Mình cần máy chơi game 30 củ, thích Intel\nChưa gồm màn hình, Win mình tự cài",
+      "before": "clarification",
+      "after": "recommendation",
+      "matches": {
+        "pv-vga-210900636": "Card màn hình Gigabyte GeForce RTX 3060 GAMING OC 12G (rev. 2.0) 12GB GDDR6",
+        "pv-psu-230904117": "Nguồn máy tính MIK C650B 650W 80 Plus Bronze Non Modular"
+      },
+      "budget": true,
+      "proposal": "budget",
+      "reference": "Bạn vui lòng cho biết thêm:\n• Mục đích sử dụng chính (chơi game cụ thể nào, làm đồ họa, lập trình hay văn phòng cơ bản)\n• Ngân sách dự kiến (đã bao gồm màn hình và phụ kiện hay chỉ tính riêng thùng máy)\n• Có yêu cầu gì đặc biệt như hãng, thiết kế, mong muốn đặc biệt?",
+      "ragas": {
+        "answer_relevancy": 0.6798166770169898,
+        "faithfulness": 0.8947368421052632,
+        "llm_context_precision_with_reference": 0.0,
+        "context_recall": 0.0
+      },
+      "over_budget": 0,
+      "answer": "Với ngân sách 30.000.000 ₫, em đề xuất bộ PC chơi game giá **29.218.480 ₫**.\nGiá chưa gồm màn hình, bàn phím và chuột.\nGiá chưa gồm Windows bản quyền.\n• CPU Intel Core i5-14400 (10 nhân 16 luồng - Boost to 4.7 GHz - 20MB - 1700) — 5.890.000 ₫\n• Mainboard Msi B760M Gaming Plus WiFi 5 DDR4 — 3.490.000 ₫\n• Ram Kingbank 16GB DDR4 3600MHz Tản nhiệt (Chuyên dùng cho PC Intel) — 2.590.000 ₫\n• Card màn hình Asus Dual GeForce RTX™ 3060 V2 12GB GDDR6 — 9.690.000 ₫\n• Tản nhiệt CPU Thermalright Frozen Warframe 360 SE ARGB V2 68.9 CFM tản nhiệt nước — 1.819.480 ₫\n• Ổ cứng SSD Kingston SNVS/1000G 1TB M.2 NVMe — 2.890.000 ₫\n• Nguồn máy tính Xigmatek X-Power III Arctic 500 450W 80 Plus Non Modular (Trắng) — 749.000 ₫\n• Case máy tính Gigabyte C301 GLASS WHITE Trắng — 2.100.000 ₫\nCần xác minh trước khi lắp — Chiều dài GPU.\nCần xác minh trước khi lắp — Cỡ radiator tản nước / case.\nCần xác minh trước khi lắp — Tản nhiệt CPU.",
+      "ir": {
+        "MRR": 0.12901450053705693,
+        "NDCG@1": 0.0,
+        "NDCG@10": 0.13967133676484886,
+        "NDCG@3": 0.03351990900162546,
+        "NDCG@5": 0.08878459574941712,
+        "P@1": 0.0,
+        "P@10": 0.04285714285714286,
+        "P@3": 0.047619047619047616,
+        "P@5": 0.05714285714285715,
+        "R@1": 0.0,
+        "R@10": 0.3333333333333333,
+        "R@3": 0.047619047619047616,
+        "R@5": 0.19047619047619047
+      },
+      "errors": [],
+      "issues": [],
+      "unknown": [
+        "Chiều dài GPU · Chưa xác minh được do thiếu thông số.",
+        "Cỡ radiator tản nước / case · Chưa xác minh được do thiếu thông số.",
+        "Tản nhiệt CPU · Thiếu thông số để kiểm tra."
+      ],
+      "mismatches": [],
+      "needs_review": true
+    },
+    {
+      "id": "complete-055",
+      "question": "Mình cần máy làm dev phần mềm 30 củ, thích Intel\nTính luôn cả màn hình, bàn phím, chuột, Win mình tự cài",
+      "before": "clarification",
+      "after": "recommendation",
+      "matches": {
+        "pv-cpu-211208131": "CPU Intel i5-12400 (2.5 GHz - 4.4 GHz / 6 nhân 12 luồng / 18MB / 1700)",
+        "pv-cpu-231204438": "CPU Intel Core i3-14100 (4 nhân 8 luồng - Boost to 4.7 GHz - 12MB - 1700)"
+      },
+      "budget": true,
+      "proposal": "budget",
+      "reference": "Bạn vui lòng cho biết thêm:\n• Mục đích sử dụng chính (chơi game cụ thể nào, làm đồ họa, lập trình hay văn phòng cơ bản)\n• Ngân sách dự kiến (đã bao gồm màn hình và phụ kiện hay chỉ tính riêng thùng máy)\n• Có yêu cầu gì đặc biệt như hãng, thiết kế, mong muốn đặc biệt?",
+      "ragas": {
+        "answer_relevancy": 0.6248192352107795,
+        "faithfulness": 0.8461538461538461,
+        "llm_context_precision_with_reference": 0.0,
+        "context_recall": 0.0
+      },
+      "over_budget": 0,
+      "answer": "Với ngân sách 30.000.000 ₫, em đề xuất bộ PC lập trình phần mềm giá **23.588.520 ₫**.\nDự phòng 6.000.000 ₫ cho màn hình, bàn phím và chuột, chưa chọn sản phẩm cụ thể. Tổng dự kiến cả dự phòng là 29.588.520 ₫.\nGiá chưa gồm Windows bản quyền.\n• CPU Intel Core i5-14400 (10 nhân 16 luồng - Boost to 4.7 GHz - 20MB - 1700) — 5.890.000 ₫\n• Mainboard Msi PRO Z790-P WiFi 6 DDR5 — 5.290.000 ₫\n• RAM PC Kingston FURY Beast 32GB (2 x 16GB) DDR5 6000MHz — 3.199.000 ₫\n• Ổ cứng SSD Crucial P310 w/ Acronis Data Recovery 1 TB M.2-2280 PCIe 4.0 X4 NVME ổ SSD — 4.420.520 ₫\n• Nguồn máy tính Golden Field Field SmartCore SMC3500 350W Non Modular (Đen) — 490.000 ₫\n• Case máy tính Corsair iCUE 5000X RGB TG Đen — 4.299.000 ₫\nCần xác minh trước khi lắp — Tản nhiệt CPU.",
+      "ir": {
+        "MRR": 0.12904040404040404,
+        "NDCG@1": 0.0,
+        "NDCG@10": 0.11106220790161521,
+        "NDCG@3": 0.0884535456628739,
+        "NDCG@5": 0.0884535456628739,
+        "P@1": 0.0,
+        "P@10": 0.05,
+        "P@3": 0.1111111111111111,
+        "P@5": 0.06666666666666667,
+        "R@1": 0.0,
+        "R@10": 0.16666666666666666,
+        "R@3": 0.1111111111111111,
+        "R@5": 0.1111111111111111
+      },
+      "errors": [],
+      "issues": [],
+      "unknown": [
+        "Tản nhiệt CPU · Thiếu thông số để kiểm tra."
+      ],
+      "mismatches": [],
+      "needs_review": true
+    },
+    {
+      "id": "complete-057",
+      "question": "Mình cần máy chạy Photoshop, Illustrator 15 củ\nChưa gồm màn hình, Win mình tự cài",
+      "before": "clarification",
+      "after": "recommendation",
+      "matches": {
+        "pv-vga-200500758": "Card màn hình Msi GeForce GTX 1650 D6 VENTUS XS OC 4GB GDDR6",
+        "pv-vga-211000710": "Card màn hình Asus TUF Gaming GeForce GTX 1650 OC Edition 4GB GDDR6"
+      },
+      "budget": true,
+      "proposal": "budget",
+      "reference": "Bạn vui lòng cho biết thêm:\n• Mục đích sử dụng chính (chơi game cụ thể nào, làm đồ họa, lập trình hay văn phòng cơ bản)\n• Ngân sách dự kiến (đã bao gồm màn hình và phụ kiện hay chỉ tính riêng thùng máy)\n• Có yêu cầu gì đặc biệt như hãng, thiết kế, mong muốn đặc biệt?",
+      "ragas": {
+        "answer_relevancy": 0.6072779147741326,
+        "faithfulness": 1.0,
+        "llm_context_precision_with_reference": 0.0,
+        "context_recall": 0.0
+      },
+      "over_budget": 0,
+      "answer": "Với ngân sách 15.000.000 ₫, em đề xuất bộ PC thiết kế đồ họa giá **14.999.000 ₫**.\nGiá chưa gồm màn hình, bàn phím và chuột.\nGiá chưa gồm Windows bản quyền.\n• CPU Intel Pentium Gold G7400 (3.7 GHz / 2 nhân 4 luồng / 6MB / 1700) — 3.090.000 ₫\n• Mainboard Asus PRIME H610M-K-CSM DDR4 — 1.890.000 ₫\n• Ram PC Corsair Vengeance LPX 8GB 3200MHz DDR4 (CMK8GX4M1E3200C16) — 1.890.000 ₫\n• Card màn hình Msi GeForce GTX 1650 D6 VENTUS XS OC 4GB GDDR6 — 4.059.000 ₫\n• Ổ cứng SSD SP UD85 500GB M.2 NVMe — 2.390.000 ₫\n• Nguồn máy tính Golden Field Field SmartCore SMC3500 350W Non Modular (Đen) — 490.000 ₫\n• Thùng máy/Case Gigabyte C102G — 1.190.000 ₫\nCần xác minh trước khi lắp — Chiều dài GPU.\nCần xác minh trước khi lắp — Tản nhiệt CPU.",
+      "ir": {
+        "MRR": 0.1977832512315271,
+        "NDCG@1": 0.14285714285714285,
+        "NDCG@10": 0.2350388590608443,
+        "NDCG@3": 0.14285714285714285,
+        "NDCG@5": 0.14285714285714285,
+        "P@1": 0.14285714285714285,
+        "P@10": 0.05714285714285715,
+        "P@3": 0.09523809523809523,
+        "P@5": 0.05714285714285715,
+        "R@1": 0.07142857142857142,
+        "R@10": 0.42857142857142855,
+        "R@3": 0.14285714285714285,
+        "R@5": 0.14285714285714285
+      },
+      "errors": [],
+      "issues": [],
+      "unknown": [
+        "Chiều dài GPU · Chưa xác minh được do thiếu thông số.",
+        "Tản nhiệt CPU · Thiếu thông số để kiểm tra."
+      ],
+      "mismatches": [],
+      "needs_review": true
+    },
+    {
+      "id": "complete-008",
+      "question": "Build PC render video 4K khoảng 20 triệu, chỉ tính thùng máy thôi, Win mình tự cài",
+      "before": "recommendation",
+      "after": "recommendation",
+      "matches": {
+        "pcpp-P4FKHx": "Bộ nhớ RAM Silicon Power GAMING 16 GB (2 x 8 GB) DDR4-3200 CL16 RAM",
+        "pv-ssd-260102057": "Ổ cứng SSD Patriot P320 512GB M.2 NVMe (P320P512GM28)",
+        "pv-psu-230904117": "Nguồn máy tính MIK C650B 650W 80 Plus Bronze Non Modular"
+      },
+      "budget": true,
+      "proposal": "budget",
+      "reference": "Cấu hình dựng video với ngân sách 20 triệu: \nCPU AMD Ryzen 5 5500\nMainboard ASUS PRIME B550M-A WIFI II-CSM DDR4 AM4\nRAM Team 2 x 8GB DDR4 3200MHz\nVGA Asus GeForce RTX 3050 6GB GDDR6\nSSD PATRIOT P320 512GB NVMe M.2 PCIe P320P512GM28\nPSU MIK C650B (SP006078)v\nCase MIK MORAX 3FA BLACK",
+      "ragas": {
+        "answer_relevancy": 0.6943454937761376,
+        "faithfulness": 0.9230769230769231,
+        "llm_context_precision_with_reference": 0.07670454545071023,
+        "context_recall": 0.5
+      },
+      "over_budget": 0,
+      "answer": "Với ngân sách 20.000.000 ₫, em đề xuất bộ PC dựng video giá **19.887.000 ₫**.\nGiá chưa gồm màn hình, bàn phím và chuột.\nGiá chưa gồm Windows bản quyền.\n• AMD Ryzen 3 3200G MPK — 1.790.000 ₫\n• Mainboard Gigabyte A520M K V2 DDR4 — 1.349.000 ₫\n• Ram Exascend Essential-X DDR4 8GB (1x8GB) U-DIMM 3200MHz (ES08G4U3200AU) — 1.390.000 ₫\n• Card màn hình Colorful GeForce RTX 3060 Ti NB DUO V2 LHR-V 8GB GDDR6 — 13.500.000 ₫\n• Acer FA100 256GB M.2 2280 NVMe PCIe Gen3 x4 — 1.290.000 ₫\n• Nguồn máy tính Xigmatek POLIMA M12-600 450W(Bạc) — 329.000 ₫\n• Case máy tính Xigmatek XS-29 Đen — 239.000 ₫\nCần xác minh trước khi lắp — Chiều dài GPU.",
+      "ir": {
+        "MRR": 0.37896825396825395,
+        "NDCG@1": 0.2857142857142857,
+        "NDCG@10": 0.4188513927479198,
+        "NDCG@3": 0.37584710765306534,
+        "NDCG@5": 0.37584710765306534,
+        "P@1": 0.2857142857142857,
+        "P@10": 0.05714285714285715,
+        "P@3": 0.14285714285714285,
+        "P@5": 0.08571428571428572,
+        "R@1": 0.2857142857142857,
+        "R@10": 0.5714285714285714,
+        "R@3": 0.42857142857142855,
+        "R@5": 0.42857142857142855
+      },
+      "errors": [],
+      "issues": [],
+      "unknown": [
+        "Chiều dài GPU · Chưa xác minh được do thiếu thông số."
+      ],
+      "mismatches": [],
+      "needs_review": false
+    },
+    {
+      "id": "complete-011",
+      "question": "Build PC làm dev phần mềm khoảng 30 triệu, tính luôn cả màn hình, bàn phím, chuột, Win mình tự cài, ưu tiên CPU Intel",
+      "before": "recommendation",
+      "after": "recommendation",
+      "matches": {},
+      "budget": true,
+      "proposal": "budget",
+      "reference": "Mainboard ASUS PRIME B760M-K DDR4 (Intel B760, Micro ATX)\nCPU Intel Core i5-12400F – Tray New VAT (LGA 1700, 4.4Ghz, 6 nhân 12 luồng, 18MB Cache, 65W)\nRam Hiksemi Armor 8GB DDR4 3200 Tản Thép Black × 2\nỔ cứng SSD PNY 256GB CS1031 M.2 2280 NVMe Gen 3×4\nVGA ASUS Dual RTX 5060 8GB GDDR7 OC (DUAL-RTX5060-O8G)\nNguồn Asus Prime-750B-Black (750W/ 80Plus Bronze/ Non-modular)\nCase Magic Aqua-M Ultra Pro (Full M-ATX/AIO 360 Top) – Black/Đen\nTản nhiệt khí CPU ID-COOLING SE-214-XT V2 ARGB Black AS-120-ARGB V2",
+      "ragas": {
+        "answer_relevancy": 0.6413734769582543,
+        "faithfulness": 1.0,
+        "llm_context_precision_with_reference": 0.0,
+        "context_recall": 0.0
+      },
+      "over_budget": 0,
+      "answer": "Với ngân sách 30.000.000 ₫, em đề xuất bộ PC lập trình phần mềm giá **21.900.260 ₫**.\nDự phòng 6.000.000 ₫ cho màn hình, bàn phím và chuột, chưa chọn sản phẩm cụ thể. Tổng dự kiến cả dự phòng là 27.900.260 ₫.\nGiá chưa gồm Windows bản quyền.\n• CPU Intel Core i7-10700K TRAY (Full VAT) — 6.370.000 ₫\n• Mainboard Gigabyte H510M-H V2 DDR4 — 1.990.000 ₫\n• Bộ nhớ RAM Corsair Vengeance LPX 32 GB (2 x 16 GB) DDR4-3200 CL16 RAM — 6.239.740 ₫\n• Ổ cứng SSD Crucial P310 w/ Acronis Data Recovery 1 TB M.2-2280 PCIe 4.0 X4 NVME ổ SSD — 4.420.520 ₫\n• Nguồn máy tính Golden Field Field SmartCore SMC3500 350W Non Modular (Đen) — 490.000 ₫\n• Case máy tính Art Ultra HM1 Trắng — 2.390.000 ₫\nTản nhiệt CPU — Không đạt điều kiện.",
+      "ir": {
+        "MRR": 0.027976190476190474,
+        "NDCG@1": 0.0,
+        "NDCG@10": 0.05555555555555555,
+        "NDCG@3": 0.0,
+        "NDCG@5": 0.0,
+        "P@1": 0.0,
+        "P@10": 0.016666666666666666,
+        "P@3": 0.0,
+        "P@5": 0.0,
+        "R@1": 0.0,
+        "R@10": 0.16666666666666666,
+        "R@3": 0.0,
+        "R@5": 0.0
+      },
+      "errors": [
+        "Không trúng top 5"
+      ],
+      "issues": [],
+      "unknown": [],
+      "mismatches": [],
+      "needs_review": false
+    },
+    {
+      "id": "complete-012",
+      "question": "Build PC sinh viên học tập khoảng 12 triệu, tính luôn cả màn hình, bàn phím, chuột, không cần Windows bản quyền",
+      "before": "recommendation",
+      "after": "recommendation",
+      "matches": {},
+      "budget": true,
+      "proposal": "budget",
+      "reference": "CPU Intel Core i5-12500\nMainboard MSI PRO H610M-E DDR4\nRAM Team 1 x 8GB DDR4 3200MHz\nSSD TeamGroup MP33 512GB M2 PCIe Gen3x4 (TM8FP6512G0C101)\nPSU MIK SPOWER 500 - 500W\nCase MIK Office\nBàn phím Dareu LK185 (Đen)\nChuột quang có dây AULA AM104 (Đen)",
+      "ragas": {
+        "answer_relevancy": 0.717383170779477,
+        "faithfulness": 0.9230769230769231,
+        "llm_context_precision_with_reference": 0.0,
+        "context_recall": 0.0
+      },
+      "over_budget": 0,
+      "answer": "Với ngân sách 12.000.000 ₫, em đề xuất bộ PC học tập giá **9.400.000 ₫**.\nDự phòng 2.400.000 ₫ cho màn hình, bàn phím và chuột, chưa chọn sản phẩm cụ thể. Tổng dự kiến cả dự phòng là 11.800.000 ₫.\nGiá chưa gồm Windows bản quyền.\n• CPU Intel Pentium Gold G6405 (4.10 GHz / 2 nhân 4 luồng / 4MB / 1200) — 2.590.000 ₫\n• Mainboard Gigabyte H510M-H V2 DDR4 — 1.990.000 ₫\n• Ram Exascend Essential-X DDR4 8GB (1x8GB) U-DIMM 3200MHz (ES08G4U3200AU) — 1.390.000 ₫\n• Ổ cứng SSD TeamGroup CX2 512GB SATA 3 — 1.890.000 ₫\n• Nguồn máy tính Golden Field Field SmartCore SMC3500 350W Non Modular (Đen) — 490.000 ₫\n• Case máy tính Xigmatek LUX A SHADOW Xám, Đen — 1.050.000 ₫\nCần xác minh trước khi lắp — Tản nhiệt CPU.",
+      "ir": {
+        "MRR": 0.020833333333333332,
+        "NDCG@1": 0.0,
+        "NDCG@10": 0.052577479464288125,
+        "NDCG@3": 0.0,
+        "NDCG@5": 0.0,
+        "P@1": 0.0,
+        "P@10": 0.016666666666666666,
+        "P@3": 0.0,
+        "P@5": 0.0,
+        "R@1": 0.0,
+        "R@10": 0.16666666666666666,
+        "R@3": 0.0,
+        "R@5": 0.0
+      },
+      "errors": [
+        "Không trúng top 5"
+      ],
+      "issues": [],
+      "unknown": [
+        "Tản nhiệt CPU · Thiếu thông số để kiểm tra."
+      ],
+      "mismatches": [],
+      "needs_review": false
+    },
+    {
+      "id": "complete-021",
+      "question": "Build PC gaming 20tr, chỉ tính thùng máy thôi, không cần Windows bản quyền",
+      "before": "recommendation",
+      "after": "recommendation",
+      "matches": {},
+      "budget": true,
+      "proposal": "budget",
+      "reference": "CPU AMD Ryzen 5 5500\nMainboard ASUS PRIME B550M-A WIFI II-CSM DDR4 AM4\nRAM Asus 2 x 8GB DDR4 3200MHz\nVGA Asus Radeon RX 9050 8GB GDDR6\nSSD Kingmax AX4480 512GB M.2 2280 PCIe 4.0\nPSU MIK C650B - 650W\nCase Magic Neon Ultimate - Đen",
+      "ragas": {
+        "answer_relevancy": 0.7369844954765249,
+        "faithfulness": 0.9230769230769231,
+        "llm_context_precision_with_reference": 0.0,
+        "context_recall": 0.2857142857142857
+      },
+      "over_budget": 0,
+      "answer": "Với ngân sách 20.000.000 ₫, em đề xuất bộ PC chơi game giá **19.887.000 ₫**.\nGiá chưa gồm màn hình, bàn phím và chuột.\nGiá chưa gồm Windows bản quyền.\n• AMD Ryzen 3 3200G MPK — 1.790.000 ₫\n• Mainboard Gigabyte A520M K V2 DDR4 — 1.349.000 ₫\n• Ram Exascend Essential-X DDR4 8GB (1x8GB) U-DIMM 3200MHz (ES08G4U3200AU) — 1.390.000 ₫\n• Card màn hình Colorful GeForce RTX 3060 Ti NB DUO V2 LHR-V 8GB GDDR6 — 13.500.000 ₫\n• Acer FA100 256GB M.2 2280 NVMe PCIe Gen3 x4 — 1.290.000 ₫\n• Nguồn máy tính Xigmatek POLIMA M12-600 450W(Bạc) — 329.000 ₫\n• Case máy tính Xigmatek XS-29 Đen — 239.000 ₫\nCần xác minh trước khi lắp — Chiều dài GPU.",
+      "ir": {
+        "MRR": 0.028037162799471795,
+        "NDCG@1": 0.0,
+        "NDCG@10": 0.0,
+        "NDCG@3": 0.0,
+        "NDCG@5": 0.0,
+        "P@1": 0.0,
+        "P@10": 0.0,
+        "P@3": 0.0,
+        "P@5": 0.0,
+        "R@1": 0.0,
+        "R@10": 0.0,
+        "R@3": 0.0,
+        "R@5": 0.0
+      },
+      "errors": [
+        "Không trúng top 5"
+      ],
+      "issues": [],
+      "unknown": [
+        "Chiều dài GPU · Chưa xác minh được do thiếu thông số."
+      ],
+      "mismatches": [],
+      "needs_review": false
+    },
+    {
+      "id": "complete-030",
+      "question": "Build PC lập trình 25 củ, tính luôn cả màn hình, bàn phím, chuột, Win mình tự cài, ưu tiên CPU Intel",
+      "before": "recommendation",
+      "after": "recommendation",
+      "matches": {
+        "pv-psu-230904117": "Nguồn máy tính MIK C650B 650W 80 Plus Bronze Non Modular"
+      },
+      "budget": true,
+      "proposal": "budget",
+      "reference": "CPU Intel Core i5 12400F\nMainboard ASUS PRIME B760M-A D4-CSM\nRAM Team 2 x 8GB DDR4 3200MHz\nVGA Asus GeForce RTX 3050 6GB GDDR6\nSSD WD SN3000 1TB NVMe Gen4x4 - Green (WDS100T5G0E)\nPSU MIK C650B (SP006078)\nTản nhiệt khí/ COOLER AIGO ICE200 PRO RGB - Đen\nFan Case MAGIC FC-04 ARGB BLACK\nCASE MAGIC CUBI-M ELITE BLACK",
+      "ragas": {
+        "answer_relevancy": 0.6392590271990316,
+        "faithfulness": 0.9230769230769231,
+        "llm_context_precision_with_reference": 0.0,
+        "context_recall": 0.2222222222222222
+      },
+      "over_budget": 0,
+      "answer": "Với ngân sách 25.000.000 ₫, em đề xuất bộ PC lập trình phần mềm giá **19.243.480 ₫**.\nDự phòng 5.000.000 ₫ cho màn hình, bàn phím và chuột, chưa chọn sản phẩm cụ thể. Tổng dự kiến cả dự phòng là 24.243.480 ₫.\nGiá chưa gồm Windows bản quyền.\n• CPU Intel i5-14400 Tray (2.5 GHz - 4.7 GHz / 10 nhân 16 luồng / 20MB / 1700) — 5.790.000 ₫\n• Mainboard Msi B760M GAMING PLUS WiFi 6 DDR5 — 3.790.000 ₫\n• RAM PC Kingston FURY Beast 16GB (1 x 16GB) DDR5 4800MHz — 1.674.000 ₫\n• Tản nhiệt CPU Thermalright Frozen Warframe 360 SE ARGB V2 68.9 CFM tản nhiệt nước — 1.819.480 ₫\n• SSD Kingston NV3 500GB M.2 2280 PCIe Gen4 NVMe (SNV3S/500G) — 3.290.000 ₫\n• Nguồn máy tính Golden Field Field SmartCore SMC3500 350W Non Modular (Đen) — 490.000 ₫\n• Case máy tính Art Ultra HM1 Trắng — 2.390.000 ₫\nCần xác minh trước khi lắp — Cỡ radiator tản nước / case.",
+      "ir": {
+        "MRR": 0.09829059829059829,
+        "NDCG@1": 0.0,
+        "NDCG@10": 0.1331371070336341,
+        "NDCG@3": 0.09013282193877965,
+        "NDCG@5": 0.09013282193877965,
+        "P@1": 0.0,
+        "P@10": 0.028571428571428574,
+        "P@3": 0.047619047619047616,
+        "P@5": 0.028571428571428574,
+        "R@1": 0.0,
+        "R@10": 0.2857142857142857,
+        "R@3": 0.14285714285714285,
+        "R@5": 0.14285714285714285
+      },
+      "errors": [],
+      "issues": [],
+      "unknown": [
+        "Cỡ radiator tản nước / case · Chưa xác minh được do thiếu thông số."
+      ],
+      "mismatches": [],
+      "needs_review": false
+    },
+    {
+      "id": "complete-031",
+      "question": "Build PC render video 4K 20 triệu, màn hình phím chuột mình có rồi, cần Win bản quyền",
+      "before": "recommendation",
+      "after": "recommendation",
+      "matches": {
+        "pv-psu-230904117": "Nguồn máy tính MIK C650B 650W 80 Plus Bronze Non Modular"
+      },
+      "budget": true,
+      "proposal": "budget",
+      "reference": "CPU. Intel Core i5-14600K\nCard đồ họa (VGA). NVIDIA GeForce RTX 3060 12GB GDDR6\nRAM. 32GB (2x16GB) DDR4 Bus 3200MHz\nBo mạch chủ (Mainboard). Chipset B760M DDR4 \nỔ cứng SSD. SSD NVMe PCIe Gen4 512GB hoặc 1TB\nTản nhiệt CPU. Tản khí tháp đôi\nNguồn (PSU). 650W chuẩn 80 Plus Bronze \nVỏ case. Case mATX/ATX mặt lưới (Mesh)",
+      "ragas": {
+        "answer_relevancy": 0.7008024864980843,
+        "faithfulness": 0.9285714285714286,
+        "llm_context_precision_with_reference": 0.08227053139822384,
+        "context_recall": 0.0
+      },
+      "over_budget": 0,
+      "answer": "Với ngân sách 20.000.000 ₫, em đề xuất bộ PC dựng video giá **19.135.000 ₫**.\nGiá chưa gồm màn hình, bàn phím và chuột.\nĐã tính Windows bản quyền.\n• AMD Ryzen 3 3200G MPK — 1.790.000 ₫\n• Mainboard Gigabyte A520M K V2 DDR4 — 1.349.000 ₫\n• Ram Exascend Essential-X DDR4 8GB (1x8GB) U-DIMM 3200MHz (ES08G4U3200AU) — 1.390.000 ₫\n• Card màn hình Asus Dual GeForce RTX™ 3060 V2 12GB GDDR6 — 9.690.000 ₫\n• Acer FA100 256GB M.2 2280 NVMe PCIe Gen3 x4 — 1.290.000 ₫\n• Nguồn máy tính Xigmatek POLIMA M12-600 450W(Bạc) — 329.000 ₫\n• Case máy tính Xigmatek XS-29 Đen — 239.000 ₫\n• Bản quyền Microsoft Windows 11 Home 64-bit OEM (KW9-00632) — 3.058.000 ₫\nCần xác minh trước khi lắp — Chiều dài GPU.",
+      "ir": {
+        "MRR": 0.041666666666666664,
+        "NDCG@1": 0.0,
+        "NDCG@10": 0.07177942634556551,
+        "NDCG@3": 0.0,
+        "NDCG@5": 0.07177942634556551,
+        "P@1": 0.0,
+        "P@10": 0.016666666666666666,
+        "P@3": 0.0,
+        "P@5": 0.03333333333333333,
+        "R@1": 0.0,
+        "R@10": 0.16666666666666666,
+        "R@3": 0.0,
+        "R@5": 0.16666666666666666
+      },
+      "errors": [],
+      "issues": [],
+      "unknown": [
+        "Chiều dài GPU · Chưa xác minh được do thiếu thông số."
+      ],
+      "mismatches": [],
+      "needs_review": false
+    },
+    {
+      "id": "complete-042",
+      "question": "Mình cần máy làm dev phần mềm 18.000.000đ\nTính luôn cả màn hình, bàn phím, chuột, cần Win bản quyền",
+      "before": "recommendation",
+      "after": "recommendation",
+      "matches": {
+        "pv-mb-221201959": "Mainboard Msi PRO H610M-E DDR4",
+        "pv-mb-240703192": "Mainboard Gigabyte H610M H V3 DDR4",
+        "kcc-ram-exascend-essential-x-ddr4-8gb-1x8gb-u-dimm-3200mhz-es08g": "Ram Exascend Essential-X DDR4 8GB (1x8GB) U-DIMM 3200MHz (ES08G4U3200AU)"
+      },
+      "budget": true,
+      "proposal": "budget",
+      "reference": "Bạn vui lòng cho biết thêm:\n• Mục đích sử dụng chính (chơi game cụ thể nào, làm đồ họa, lập trình hay văn phòng cơ bản)\n• Ngân sách dự kiến (đã bao gồm màn hình và phụ kiện hay chỉ tính riêng thùng máy)\n• Có yêu cầu gì đặc biệt như hãng, thiết kế, mong muốn đặc biệt?",
+      "ragas": {
+        "answer_relevancy": 0.6281834773587974,
+        "faithfulness": 0.7857142857142857,
+        "llm_context_precision_with_reference": 0.0,
+        "context_recall": 0.0
+      },
+      "over_budget": 0,
+      "answer": "Với ngân sách 18.000.000 ₫, em đề xuất bộ PC lập trình phần mềm giá **14.198.000 ₫**.\nDự phòng 3.600.000 ₫ cho màn hình, bàn phím và chuột, chưa chọn sản phẩm cụ thể. Tổng dự kiến cả dự phòng là 17.798.000 ₫.\nĐã tính Windows bản quyền.\n• CPU Intel Pentium Gold G7400 (3.7 GHz / 2 nhân 4 luồng / 6MB / 1700) — 3.090.000 ₫\n• Mainboard Asus PRIME H610M-K-CSM DDR4 — 1.890.000 ₫\n• RAM PC Adata 8GB (1 x 8GB) DDR4 3200MHz — 1.990.000 ₫\n• Ổ cứng SSD SP UD85 500GB M.2 NVMe — 2.390.000 ₫\n• Nguồn máy tính Golden Field Field SmartCore SMC3500 350W Non Modular (Đen) — 490.000 ₫\n• Case máy tính Golden Field Z2 Đen — 1.290.000 ₫\n• Bản quyền Microsoft Windows 11 Home 64-bit OEM (KW9-00632) — 3.058.000 ₫\nCần xác minh trước khi lắp — Tản nhiệt CPU.",
+      "ir": {
+        "MRR": 0.15277777777777776,
+        "NDCG@1": 0.0,
+        "NDCG@10": 0.256247737033394,
+        "NDCG@3": 0.14285714285714285,
+        "NDCG@5": 0.14285714285714285,
+        "P@1": 0.0,
+        "P@10": 0.08571428571428572,
+        "P@3": 0.14285714285714285,
+        "P@5": 0.08571428571428572,
+        "R@1": 0.0,
+        "R@10": 0.5714285714285714,
+        "R@3": 0.21428571428571427,
+        "R@5": 0.21428571428571427
+      },
+      "errors": [],
+      "issues": [],
+      "unknown": [
+        "Tản nhiệt CPU · Thiếu thông số để kiểm tra."
+      ],
+      "mismatches": [],
+      "needs_review": true
+    },
+    {
+      "id": "complete-045",
+      "question": "Mình cần máy train model deep learning tầm 15tr\nChỉ tính thùng máy thôi, Win mình tự cài",
+      "before": "recommendation",
+      "after": "recommendation",
+      "matches": {
+        "pv-mb-260507864": "Mainboard Gigabyte A520M K V2 DDR4",
+        "kcc-ram-exascend-essential-x-ddr4-8gb-1x8gb-u-dimm-3200mhz-es08g": "Ram Exascend Essential-X DDR4 8GB (1x8GB) U-DIMM 3200MHz (ES08G4U3200AU)",
+        "pv-ssd-261001278": "Acer FA100 256GB M.2 2280 NVMe PCIe Gen3 x4",
+        "pv-psu-220609564": "Nguồn máy tính MIK SPOWER 500 500W Non Modular (Đen)"
+      },
+      "budget": true,
+      "proposal": "budget",
+      "reference": "Bạn vui lòng cho biết thêm:\n• Mục đích sử dụng chính (chơi game cụ thể nào, làm đồ họa, lập trình hay văn phòng cơ bản)\n• Ngân sách dự kiến (đã bao gồm màn hình và phụ kiện hay chỉ tính riêng thùng máy)\n• Có yêu cầu gì đặc biệt như hãng, thiết kế, mong muốn đặc biệt?",
+      "ragas": {
+        "answer_relevancy": 0.0,
+        "faithfulness": 0.8,
+        "llm_context_precision_with_reference": 0.0,
+        "context_recall": 0.0
+      },
+      "over_budget": 0,
+      "answer": "Cấu hình tham khảo để đối chiếu với ngân sách 15.000.000 ₫ có giá 14.868.000 ₫.\nGiá chưa gồm màn hình, bàn phím và chuột.\nGiá chưa gồm Windows bản quyền.\n• AMD Ryzen 5 5500 — 2.549.000 ₫\n• Mainboard Asus PRIME B550M-A II-CSM WiFi 6 DDR4 — 2.690.000 ₫\n• RAM PC Adata 8GB (1 x 8GB) DDR4 3200MHz — 1.990.000 ₫\n• Card màn hình Msi GeForce GTX 1650 D6 VENTUS XS OC 4GB GDDR6 — 4.059.000 ₫\n• Ổ cứng SSD TeamGroup CX2 512GB SATA 3 — 1.890.000 ₫\n• Nguồn máy tính Golden Field Field SmartCore SMC3500 350W Non Modular (Đen) — 490.000 ₫\n• Case máy tính Gigabyte C200G Đen — 1.200.000 ₫\nCần xác minh trước khi lắp — Chiều dài GPU.\nChưa thể xác nhận cấu hình này đủ để huấn luyện mô hình. Anh/chị cho em biết tên mô hình và kích thước dữ liệu để kiểm tra dung lượng VRAM nhé. Nếu thiếu VRAM, mình có thể cân nhắc thuê GPU theo giờ.",
+      "ir": {
+        "MRR": 0.21536796536796537,
+        "NDCG@1": 0.0,
+        "NDCG@10": 0.2945151873778358,
+        "NDCG@3": 0.23298996479592252,
+        "NDCG@5": 0.2945151873778358,
+        "P@1": 0.0,
+        "P@10": 0.05714285714285715,
+        "P@3": 0.14285714285714285,
+        "P@5": 0.1142857142857143,
+        "R@1": 0.0,
+        "R@10": 0.5714285714285714,
+        "R@3": 0.42857142857142855,
+        "R@5": 0.5714285714285714
+      },
+      "errors": [],
+      "issues": [],
+      "unknown": [
+        "Chiều dài GPU · Chưa xác minh được do thiếu thông số."
+      ],
+      "mismatches": [],
+      "needs_review": true
+    },
+    {
+      "id": "complete-053",
+      "question": "Mình cần máy chạy Photoshop, Illustrator 20tr\nChưa gồm màn hình, không cần Windows bản quyền",
+      "before": "recommendation",
+      "after": "recommendation",
+      "matches": {
+        "1797404871858": "Mainboard Asus PRIME A520M-K DDR4",
+        "pv-mb-260507864": "Mainboard Gigabyte A520M K V2 DDR4",
+        "pv-vga-250204743": "Card màn hình MSI GeForce RTX 3050 VENTUS 2X E 6GB OC GDDR6 (912-V812-055)",
+        "pv-vga-240301408": "Card màn hình Asus Dual GeForce RTX 3050 OC Edition 6GB GDDR6"
+      },
+      "budget": true,
+      "proposal": "budget",
+      "reference": "Bạn vui lòng cho biết thêm:\n• Mục đích sử dụng chính (chơi game cụ thể nào, làm đồ họa, lập trình hay văn phòng cơ bản)\n• Ngân sách dự kiến (đã bao gồm màn hình và phụ kiện hay chỉ tính riêng thùng máy)\n• Có yêu cầu gì đặc biệt như hãng, thiết kế, mong muốn đặc biệt?",
+      "ragas": {
+        "answer_relevancy": 0.650012635075418,
+        "faithfulness": 1.0,
+        "llm_context_precision_with_reference": 0.0,
+        "context_recall": 0.0
+      },
+      "over_budget": 0,
+      "answer": "Với ngân sách 20.000.000 ₫, em đề xuất bộ PC thiết kế đồ họa giá **19.930.000 ₫**.\nGiá chưa gồm màn hình, bàn phím và chuột.\nGiá chưa gồm Windows bản quyền.\n• CPU AMD Ryzen 7 5700X Tray (3.4 GHz - 4.6 GHz / 8 nhân 16 luồng / 32MB / AM4) — 4.290.000 ₫\n• Mainboard Asus PRIME B550M-A II-CSM WiFi 6 DDR4 — 2.690.000 ₫\n• Ram Desktop SSTC 16GB (1x16GB) CL22 3200MHz DDR4 (U3200I-CL22-16GB) — 2.690.000 ₫\n• Card màn hình Gigabyte GeForce RTX 3050 WINDFORCE OC V2 6GB GDDR6 — 6.090.000 ₫\n• Ổ cứng SSD MSI SPATIUM M371 NVMe M.2 500GB — 2.490.000 ₫\n• Nguồn máy tính Golden Field Field SmartCore SMC3500 350W Non Modular (Đen) — 490.000 ₫\n• Thùng máy/Case Gigabyte C102G — 1.190.000 ₫\nCần xác minh trước khi lắp — Chiều dài GPU.\nTản nhiệt CPU — Không đạt điều kiện.",
+      "ir": {
+        "MRR": 0.19430330877699298,
+        "NDCG@1": 0.0,
+        "NDCG@10": 0.28448321576259405,
+        "NDCG@3": 0.19812182960493452,
+        "NDCG@5": 0.19812182960493452,
+        "P@1": 0.0,
+        "P@10": 0.08571428571428572,
+        "P@3": 0.19047619047619047,
+        "P@5": 0.1142857142857143,
+        "R@1": 0.0,
+        "R@10": 0.5714285714285714,
+        "R@3": 0.2857142857142857,
+        "R@5": 0.2857142857142857
+      },
+      "errors": [],
+      "issues": [],
+      "unknown": [
+        "Chiều dài GPU · Chưa xác minh được do thiếu thông số."
+      ],
+      "mismatches": [],
+      "needs_review": true
+    },
+    {
+      "id": "complete-058",
+      "question": "Mình cần máy làm văn phòng tầm 20tr\nChỉ tính thùng máy thôi, tính luôn Windows bản quyền",
+      "before": "recommendation",
+      "after": "recommendation",
+      "matches": {
+        "pv-cpu-211208128": "CPU Intel Core i3 12100 (4 nhân 8 luồng - Boost tối đa 4.3 GHz - 12MB - 1700)"
+      },
+      "budget": true,
+      "proposal": "budget",
+      "reference": "Bạn vui lòng cho biết thêm:\n• Mục đích sử dụng chính (chơi game cụ thể nào, làm đồ họa, lập trình hay văn phòng cơ bản)\n• Ngân sách dự kiến (đã bao gồm màn hình và phụ kiện hay chỉ tính riêng thùng máy)\n• Có yêu cầu gì đặc biệt như hãng, thiết kế, mong muốn đặc biệt?",
+      "ragas": {
+        "answer_relevancy": 0.6745332336486878,
+        "faithfulness": 0.92,
+        "llm_context_precision_with_reference": 0.0,
+        "context_recall": 0.0
+      },
+      "over_budget": 0,
+      "answer": "Với ngân sách 20.000.000 ₫, em đề xuất bộ PC làm văn phòng giá **19.798.000 ₫**.\nGiá chưa gồm màn hình, bàn phím và chuột.\nĐã tính Windows bản quyền.\n• CPU AMD RYZEN™ 5 5600G (6 Core/12 Threads - 3.9 GHz Boost to 4.4 GHz - 3MB Cache - AM4) — 4.290.000 ₫\n• Mainboard Asus PRIME B550M-A II-CSM WiFi 6 DDR4 — 2.690.000 ₫\n• Ram Kingbank 16GB DDR4 3600MHz Tản nhiệt (Chuyên dùng cho PC Intel) — 2.590.000 ₫\n• Ổ cứng SSD WD SN7100 500GB M.2 NVMe (WDS500G4X0E) — 4.290.000 ₫\n• Nguồn máy tính Golden Field Field SmartCore SMC3500 350W Non Modular (Đen) — 490.000 ₫\n• Case máy tính Art Ultra HM1 Trắng — 2.390.000 ₫\n• Bản quyền Microsoft Windows 11 Home 64-bit OEM (KW9-00632) — 3.058.000 ₫\nCần xác minh trước khi lắp — Tản nhiệt CPU.",
+      "ir": {
+        "MRR": 0.18208180708180707,
+        "NDCG@1": 0.14285714285714285,
+        "NDCG@10": 0.16002305247308485,
+        "NDCG@3": 0.06703981800325091,
+        "NDCG@5": 0.06703981800325091,
+        "P@1": 0.14285714285714285,
+        "P@10": 0.05714285714285715,
+        "P@3": 0.047619047619047616,
+        "P@5": 0.028571428571428574,
+        "R@1": 0.047619047619047616,
+        "R@10": 0.30952380952380953,
+        "R@3": 0.047619047619047616,
+        "R@5": 0.047619047619047616
+      },
+      "errors": [],
+      "issues": [],
+      "unknown": [
+        "Tản nhiệt CPU · Thiếu thông số để kiểm tra."
+      ],
+      "mismatches": [],
+      "needs_review": true
+    },
+    {
+      "id": "complete-063",
+      "question": "Tư vấn giúp mình một bộ PC\nTầm 12tr, dùng để làm đồ họa\nChưa gồm màn hình, cần Win bản quyền",
+      "before": "recommendation",
+      "after": "recommendation",
+      "matches": {
+        "pv-cpu-260301106": "CPU AMD Ryzen 5 3400G MPK (3.7 GHz - 4.2 GHz / 4 nhân 8 luồng / 4MB / AM4)",
+        "pv-cpu-19070059": "AMD Ryzen 3 3200G MPK",
+        "pv-ssd-261001278": "Acer FA100 256GB M.2 2280 NVMe PCIe Gen3 x4",
+        "pv-psu-220609564": "Nguồn máy tính MIK SPOWER 500 500W Non Modular (Đen)",
+        "pv-case-231103622": "Case máy tính Xigmatek XS-29 Đen"
+      },
+      "budget": false,
+      "proposal": "cheapest_complete",
+      "reference": "Tôi cần bạn cho tôi thêm các thông tin về ngân sách, linh kiện và mục đích mua máy.",
+      "ragas": {
+        "answer_relevancy": 0.674537587580809,
+        "faithfulness": 1.0,
+        "llm_context_precision_with_reference": 0.49999999995,
+        "context_recall": 0.0
+      },
+      "over_budget": 944000,
+      "answer": "⚠️ Cảnh báo: với hàng đang có, ngân sách 12.000.000 ₫ chưa đủ cho một bộ PC hoàn chỉnh. Đây là cấu hình có giá thấp nhất lắp được: 12.944.000 ₫, vượt ngân sách 944.000 ₫.\n\nKhách cần cấu hình máy tính cho mục đích đồ họa, ngân sách 12 triệu, tổng chi phí 12,944 triệu. Cấu hình đã gồm CPU, mainboard, RAM, GPU, SSD, nguồn, case, và bản quyền Windows. Không gồm màn hình. \n\n- **CPU**: AMD Ryzen 3 3200G MPK – có iGPU, đủ cho đồ họa nhẹ. \n- **Mainboard**: Gigabyte A520M K V2 DDR4 – hỗ trợ RAM 8GB, SSD M.2. \n- **RAM**: Exascend Essential-X DDR4 8GB – tốc độ 3200MHz, đủ cho nhu cầu. \n- **GPU**: Colorful GeForce GTX1050Ti 4GB – đủ cho đồ họa nhẹ. \n- **SSD**: Acer FA100 256GB NVMe – tốc độ nhanh, đủ lưu trữ. \n- **Nguồn**: Xigmatek POLIMA M12-600 450W – đủ công suất. \n- **Case**: Xigmatek XS-29 – hỗ trợ mainboard Micro ATX. \n- **Windows**: Bản quyền Windows 11 Home – đã tính trong tổng chi phí. \n\nTổng chi phí: 12,944 triệu. Ngân sách còn thiếu 944 nghìn. Em chưa có thông tin về chiều dài GPU, nên cần kiểm tra lại khi lắp. Khách có đồng ý tăng ngân sách không?\n\nĐây đã là cấu hình có giá thấp nhất lắp được từ hàng đang có. Anh/chị có đồng ý tăng ngân sách để mua cấu hình này không ạ?",
+      "ir": {
+        "MRR": 0.2833333333333333,
+        "NDCG@1": 0.16666666666666666,
+        "NDCG@10": 0.35423687311989616,
+        "NDCG@3": 0.10219119879424306,
+        "NDCG@5": 0.35423687311989616,
+        "P@1": 0.16666666666666666,
+        "P@10": 0.08333333333333334,
+        "P@3": 0.05555555555555555,
+        "P@5": 0.16666666666666669,
+        "R@1": 0.08333333333333333,
+        "R@10": 0.6666666666666666,
+        "R@3": 0.08333333333333333,
+        "R@5": 0.6666666666666666
+      },
+      "errors": [
+        "Vượt ngân sách"
+      ],
+      "issues": [],
+      "unknown": [
+        "Chiều dài GPU · Chưa xác minh được do thiếu thông số."
+      ],
+      "mismatches": [],
+      "needs_review": true
+    },
+    {
+      "id": "complete-068",
+      "question": "Shop build pc giúp em\n25.000.000đ, dùng để làm văn phòng, ưu tiên CPU Intel\nChưa gồm màn hình, tính luôn Windows bản quyền",
+      "before": "recommendation",
+      "after": "recommendation",
+      "matches": {
+        "pv-cpu-231204438": "CPU Intel Core i3-14100 (4 nhân 8 luồng - Boost to 4.7 GHz - 12MB - 1700)",
+        "pv-cpu-211208131": "CPU Intel i5-12400 (2.5 GHz - 4.4 GHz / 6 nhân 12 luồng / 18MB / 1700)",
+        "pv-ssd-210500218": "Ổ cứng SSD Kingston SNVS/1000G 1TB M.2 NVMe"
+      },
+      "budget": true,
+      "proposal": "budget",
+      "reference": "Bạn vui lòng cho biết thêm:\n• Mục đích sử dụng chính (chơi game cụ thể nào, làm đồ họa, lập trình hay văn phòng cơ bản)\n• Ngân sách dự kiến (đã bao gồm màn hình và phụ kiện hay chỉ tính riêng thùng máy)\n• Có yêu cầu gì đặc biệt như hãng, thiết kế, mong muốn đặc biệt?",
+      "ragas": {
+        "answer_relevancy": 0.6656986852432228,
+        "faithfulness": 0.95,
+        "llm_context_precision_with_reference": 0.0,
+        "context_recall": 0.0
+      },
+      "over_budget": 0,
+      "answer": "Với ngân sách 25.000.000 ₫, em đề xuất bộ PC làm văn phòng giá **23.637.520 ₫**.\nGiá chưa gồm màn hình, bàn phím và chuột.\nĐã tính Windows bản quyền.\n• CPU Intel Core i5-14400 (10 nhân 16 luồng - Boost to 4.7 GHz - 20MB - 1700) — 5.890.000 ₫\n• Mainboard Gigabyte B760M AORUS ELITE AX WiFi 6 DDR5 — 4.390.000 ₫\n• RAM PC Kingston FURY Beast 32GB (2 x 16GB) DDR5 6000MHz — 3.199.000 ₫\n• Ổ cứng SSD Crucial P310 w/ Acronis Data Recovery 1 TB M.2-2280 PCIe 4.0 X4 NVME ổ SSD — 4.420.520 ₫\n• Nguồn máy tính Golden Field Field SmartCore SMC3500 350W Non Modular (Đen) — 490.000 ₫\n• Case máy tính Gigabyte AORUS C300 GLASS — 2.190.000 ₫\n• Bản quyền Microsoft Windows 11 Home 64-bit OEM (KW9-00632) — 3.058.000 ₫\nCần xác minh trước khi lắp — Tản nhiệt CPU.",
+      "ir": {
+        "MRR": 0.30045351473922904,
+        "NDCG@1": 0.2857142857142857,
+        "NDCG@10": 0.18389424279272398,
+        "NDCG@3": 0.13407963600650183,
+        "NDCG@5": 0.16001417779755223,
+        "P@1": 0.2857142857142857,
+        "P@10": 0.05714285714285715,
+        "P@3": 0.09523809523809523,
+        "P@5": 0.08571428571428572,
+        "R@1": 0.09523809523809523,
+        "R@10": 0.19047619047619047,
+        "R@3": 0.09523809523809523,
+        "R@5": 0.14285714285714285
+      },
+      "errors": [],
+      "issues": [],
+      "unknown": [
+        "Tản nhiệt CPU · Thiếu thông số để kiểm tra."
+      ],
+      "mismatches": [],
+      "needs_review": true
+    }
+  ],
+  "judge": {
+    "model": "techzone-qwen3-4b",
+    "selector": "rules",
+    "hyde": "combined",
+    "reranker": true,
+    "embedding_model": "BAAI/bge-m3",
+    "judge_model": "tz-ragas-direct:8b",
+    "cases": 18,
+    "retrieval_samples": 18,
+    "generation_samples": 18,
+    "scored_samples": {
+      "llm_context_precision_with_reference": 18,
+      "context_recall": 18,
+      "faithfulness": 18,
+      "answer_relevancy": 18
+    },
+    "metrics": {
+      "llm_context_precision_with_reference": 0.03660972648882967,
+      "context_recall": 0.07782186948853616,
+      "faithfulness": 0.9188725731708188,
+      "answer_relevancy": 0.6159034465275091
+    },
+    "by_group": {
+      "complete": {
+        "llm_context_precision_with_reference": 0.03660972648882967,
+        "context_recall": 0.07782186948853616,
+        "faithfulness": 0.9188725731708188,
+        "answer_relevancy": 0.6159034465275091
+      }
+    },
+    "ragas_mean": 0.4123019039189234
+  },
+  "reference_groups": [
+    {
+      "name": "Có cấu hình",
+      "count": 9,
+      "llm_context_precision_with_reference": 0.01766389742765934,
+      "context_recall": 0.15564373897707232,
+      "faithfulness": 0.9270112603445937,
+      "answer_relevancy": 0.6534869546207029
+    },
+    {
+      "name": "Hỏi lại",
+      "count": 9,
+      "llm_context_precision_with_reference": 0.055555555549999996,
+      "context_recall": 0.0,
+      "faithfulness": 0.9107338859970439,
+      "answer_relevancy": 0.5783199384343152
+    }
+  ],
+  "retrieval_samples": 18,
+  "generation_samples": 18,
+  "dataset_sha256": "1dfcf2e1642408ae72bc47e3f172d617a3a7b8cf2053b8be9c861711e5c7c8bb",
+  "trace_sha256": "f657ed19ea474278dc676ed484e9b2780f536be50304310540b6190c3ba62840",
+  "catalog_sha256": "fafe8017260650ce14f9d6936db28cb70cabbf474092322e3e7b72236e69a607",
+  "model": "techzone-qwen3-4b",
+  "rerun": {
+    "peripherals": [
+      "complete-009",
+      "complete-055",
+      "complete-011",
+      "complete-012",
+      "complete-030",
+      "complete-042"
+    ],
+    "creative": [
+      "complete-020",
+      "complete-057",
+      "complete-008",
+      "complete-031",
+      "complete-045",
+      "complete-053",
+      "complete-063"
+    ],
+    "ai": [
+      "complete-020",
+      "complete-045"
+    ]
+  }
+}

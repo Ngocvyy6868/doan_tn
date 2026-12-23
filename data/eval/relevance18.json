@@ -1,0 +1,269 @@
+{
+  "complete-008": {
+    "revision": 1,
+    "basis": "reference_and_equivalents",
+    "products": {
+      "gvn-r5-5500": "Bộ vi xử lý AMD Ryzen 5 5500 / 3.6GHz Boost 4.2GHz / 6 nhân 12 luồng / 16MB / AM4",
+      "pv-mb-260305630": "Mainboard Asus PRIME B550M-A II-CSM WiFi 6 DDR4",
+      "pcpp-P4FKHx": "Bộ nhớ RAM Silicon Power GAMING 16 GB (2 x 8 GB) DDR4-3200 CL16 RAM",
+      "pv-vga-240301408": "Card màn hình Asus Dual GeForce RTX 3050 OC Edition 6GB GDDR6",
+      "pv-ssd-260102057": "Ổ cứng SSD Patriot P320 512GB M.2 NVMe (P320P512GM28)",
+      "pv-psu-230904117": "Nguồn máy tính MIK C650B 650W 80 Plus Bronze Non Modular",
+      "pv-case-240705235": "Case máy tính MIK MORAX 3FA BLACK Đen"
+    }
+  },
+  "complete-009": {
+    "revision": 2,
+    "basis": "reference_and_equivalents",
+    "products": {
+      "pv-mb-221201959": "Mainboard Msi PRO H610M-E DDR4",
+      "kcc-ram-teamgroup-vulcan-z-8gb-1x8gb-ddr4-3200mhz-do": "Ram TEAMGROUP Vulcan Z 8GB (1x8GB) DDR4 3200Mhz (Đỏ)",
+      "kcc-ram-teamgroup-elite-plus-8gb-bus-3200-ddr4": "Ram TEAMGROUP Elite Plus 8GB Bus 3200 DDR4",
+      "kcc-ram-teamgroup-t-force-delta-rgb-8gb-1x8gb-ddr4-3200mhz-white": "Ram TEAMGROUP T-Force DELTA RGB 8GB (1x8GB) DDR4 3200MHz White",
+      "pv-ssd-240802736": "Ổ cứng SSD TeamGroup MP33 PRO 512GB M.2 PCIe Gen3x4",
+      "pv-psu-220609564": "Nguồn máy tính MIK SPOWER 500 500W Non Modular (Đen)",
+      "pv-keyboard-18110029": "Bàn phím Dareu LK185 (Đen)",
+      "pv-mouse-250807878": "Chuột quang có dây AULA AM104 (Đen)"
+    }
+  },
+  "complete-011": {
+    "revision": 1,
+    "basis": "reference_and_equivalents",
+    "products": {
+      "pv-cpu-251204776": "CPU Intel i5-12400F Tray (2.5 GHz - 4.4 GHz / 6 nhân 12 luồng / 18MB / 1700)",
+      "pv-mb-230900017": "Mainboard Asus PRIME B760M-A D4-CSM DDR4",
+      "kcc-ram-hiksemi-armor-16gb-ddr4-3200mhz-1x16gb-hsc416u32d2": "RAM Hiksemi Armor 16GB DDR4 3200MHz (1x16GB) (HSC416U32D2)",
+      "pv-ssd-261001278": "Acer FA100 256GB M.2 2280 NVMe PCIe Gen3 x4",
+      "pv-vga-250509161": "Card màn hình MSI GeForce RTX 5060 VENTUS 2X OC 8GB GDDR7",
+      "pv-psu-231103289": "Nguồn máy tính Msi MAG A750BN PCIE5 750W 80 Plus Bronze Non Modular (Đen)"
+    }
+  },
+  "complete-012": {
+    "revision": 1,
+    "basis": "reference_and_equivalents",
+    "products": {
+      "pv-mb-221201959": "Mainboard Msi PRO H610M-E DDR4",
+      "kcc-ram-teamgroup-vulcan-z-8gb-1x8gb-ddr4-3200mhz-do": "Ram TEAMGROUP Vulcan Z 8GB (1x8GB) DDR4 3200Mhz (Đỏ)",
+      "kcc-ram-teamgroup-elite-plus-8gb-bus-3200-ddr4": "Ram TEAMGROUP Elite Plus 8GB Bus 3200 DDR4",
+      "kcc-ram-teamgroup-t-force-delta-rgb-8gb-1x8gb-ddr4-3200mhz-white": "Ram TEAMGROUP T-Force DELTA RGB 8GB (1x8GB) DDR4 3200MHz White",
+      "pv-ssd-240802736": "Ổ cứng SSD TeamGroup MP33 PRO 512GB M.2 PCIe Gen3x4",
+      "pv-psu-220609564": "Nguồn máy tính MIK SPOWER 500 500W Non Modular (Đen)",
+      "pv-keyboard-18110029": "Bàn phím Dareu LK185 (Đen)",
+      "pv-mouse-250807878": "Chuột quang có dây AULA AM104 (Đen)"
+    }
+  },
+  "complete-017": {
+    "revision": 1,
+    "basis": "reference_and_equivalents",
+    "products": {
+      "pv-mb-221201959": "Mainboard Msi PRO H610M-E DDR4",
+      "kcc-ram-teamgroup-vulcan-z-8gb-1x8gb-ddr4-3200mhz-do": "Ram TEAMGROUP Vulcan Z 8GB (1x8GB) DDR4 3200Mhz (Đỏ)",
+      "kcc-ram-teamgroup-elite-plus-8gb-bus-3200-ddr4": "Ram TEAMGROUP Elite Plus 8GB Bus 3200 DDR4",
+      "kcc-ram-teamgroup-t-force-delta-rgb-8gb-1x8gb-ddr4-3200mhz-white": "Ram TEAMGROUP T-Force DELTA RGB 8GB (1x8GB) DDR4 3200MHz White",
+      "pv-ssd-240802736": "Ổ cứng SSD TeamGroup MP33 PRO 512GB M.2 PCIe Gen3x4",
+      "pv-psu-220609564": "Nguồn máy tính MIK SPOWER 500 500W Non Modular (Đen)",
+      "pv-cpu-211208131": "CPU Intel i5-12400 (2.5 GHz - 4.4 GHz / 6 nhân 12 luồng / 18MB / 1700)"
+    }
+  },
+  "complete-020": {
+    "revision": 1,
+    "basis": "requirements",
+    "products": {
+      "kcc-ram-exascend-essential-x-ddr4-8gb-1x8gb-u-dimm-3200mhz-es08g": "Ram Exascend Essential-X DDR4 8GB (1x8GB) U-DIMM 3200MHz (ES08G4U3200AU)",
+      "kcc-ram-sstc-ddr4-3200-jedec-8gb-1x8gb-u3200a-c22-8g": "Ram SSTC DDR4 3200 JEDEC 8GB(1x8GB) (U3200A-C22-8G)",
+      "pv-ssd-261001278": "Acer FA100 256GB M.2 2280 NVMe PCIe Gen3 x4",
+      "pv-psu-220609564": "Nguồn máy tính MIK SPOWER 500 500W Non Modular (Đen)",
+      "license-kw9-00632": "Bản quyền Microsoft Windows 11 Home 64-bit OEM (KW9-00632)",
+      "pv-case-231103622": "Case máy tính Xigmatek XS-29 Đen"
+    }
+  },
+  "complete-021": {
+    "revision": 1,
+    "basis": "reference_and_equivalents",
+    "products": {
+      "gvn-r5-5500": "Bộ vi xử lý AMD Ryzen 5 5500 / 3.6GHz Boost 4.2GHz / 6 nhân 12 luồng / 16MB / AM4",
+      "pv-mb-260305630": "Mainboard Asus PRIME B550M-A II-CSM WiFi 6 DDR4",
+      "pcpp-P4FKHx": "Bộ nhớ RAM Silicon Power GAMING 16 GB (2 x 8 GB) DDR4-3200 CL16 RAM",
+      "pv-vga-261000696": "Card màn hình Asus Dual Radeon RX 9050 8GB GDDR6 OC Edition 8GB GDDR6",
+      "pv-psu-230904117": "Nguồn máy tính MIK C650B 650W 80 Plus Bronze Non Modular",
+      "pv-case-260901615": "Case máy tính Magic Neon Ultimate Đen"
+    }
+  },
+  "complete-030": {
+    "revision": 1,
+    "basis": "reference_and_equivalents",
+    "products": {
+      "pv-cpu-251204776": "CPU Intel i5-12400F Tray (2.5 GHz - 4.4 GHz / 6 nhân 12 luồng / 18MB / 1700)",
+      "pv-cpu-211208130": "CPU Intel i5-12400F (2.5 GHz - 4.4 GHz / 6 nhân 12 luồng / 18MB / 1700)",
+      "pv-mb-230900017": "Mainboard Asus PRIME B760M-A D4-CSM DDR4",
+      "pcpp-P4FKHx": "Bộ nhớ RAM Silicon Power GAMING 16 GB (2 x 8 GB) DDR4-3200 CL16 RAM",
+      "pv-vga-240301408": "Card màn hình Asus Dual GeForce RTX 3050 OC Edition 6GB GDDR6",
+      "pv-ssd-210500218": "Ổ cứng SSD Kingston SNVS/1000G 1TB M.2 NVMe",
+      "pv-psu-230904117": "Nguồn máy tính MIK C650B 650W 80 Plus Bronze Non Modular",
+      "pv-case-250906233": "Magic Cubi M Elite Black"
+    }
+  },
+  "complete-031": {
+    "revision": 1,
+    "basis": "reference_and_equivalents",
+    "products": {
+      "kcc-cpu-6483": "CPU Intel Core i5 14600K (3.50 Ghz, up to 5.30GHz, 14 Nhân 20 Luồng, 24 MB Cache) (Full VAT)",
+      "pv-vga-210900636": "Card màn hình Gigabyte GeForce RTX 3060 GAMING OC 12G (rev. 2.0) 12GB GDDR6",
+      "pv-vga-210900637": "Card màn hình Gigabyte GeForce RTX 3060 VISION OC 12G (rev. 2.0) 12GB GDDR6",
+      "pv-vga-210900635": "Card màn hình Gigabyte GeForce RTX 3060 EAGLE OC 12G (rev. 2.0) 12GB GDDR6",
+      "pv-ram-220303975": "RAM PC Corsair Vengeance RGB RS 32GB (2 x 16GB) DDR4 3200MHz",
+      "pv-mb-230900017": "Mainboard Asus PRIME B760M-A D4-CSM DDR4",
+      "pv-mb-260804558": "Mainboard Msi PRO B760M-B DDR4",
+      "pv-psu-230904117": "Nguồn máy tính MIK C650B 650W 80 Plus Bronze Non Modular",
+      "license-kw9-00632": "Bản quyền Microsoft Windows 11 Home 64-bit OEM (KW9-00632)"
+    }
+  },
+  "complete-042": {
+    "revision": 1,
+    "basis": "requirements",
+    "products": {
+      "pv-cpu-211208128": "CPU Intel Core i3 12100 (4 nhân 8 luồng - Boost tối đa 4.3 GHz - 12MB - 1700)",
+      "pv-cpu-231204438": "CPU Intel Core i3-14100 (4 nhân 8 luồng - Boost to 4.7 GHz - 12MB - 1700)",
+      "pv-mb-221201959": "Mainboard Msi PRO H610M-E DDR4",
+      "pv-mb-240703192": "Mainboard Gigabyte H610M H V3 DDR4",
+      "kcc-ram-exascend-essential-x-ddr4-8gb-1x8gb-u-dimm-3200mhz-es08g": "Ram Exascend Essential-X DDR4 8GB (1x8GB) U-DIMM 3200MHz (ES08G4U3200AU)",
+      "kcc-ram-sstc-ddr4-3200-jedec-8gb-1x8gb-u3200a-c22-8g": "Ram SSTC DDR4 3200 JEDEC 8GB(1x8GB) (U3200A-C22-8G)",
+      "pv-ssd-19030376": "Ổ cứng SSD Samsung 970 Evo Plus 500GB M.2 NVMe - MZ-V7S500BW",
+      "pv-psu-220609564": "Nguồn máy tính MIK SPOWER 500 500W Non Modular (Đen)",
+      "pv-case-231103622": "Case máy tính Xigmatek XS-29 Đen",
+      "license-kw9-00632": "Bản quyền Microsoft Windows 11 Home 64-bit OEM (KW9-00632)"
+    }
+  },
+  "complete-043": {
+    "revision": 1,
+    "basis": "requirements",
+    "products": {
+      "pv-cpu-251204776": "CPU Intel i5-12400F Tray (2.5 GHz - 4.4 GHz / 6 nhân 12 luồng / 18MB / 1700)",
+      "pv-cpu-211208130": "CPU Intel i5-12400F (2.5 GHz - 4.4 GHz / 6 nhân 12 luồng / 18MB / 1700)",
+      "pv-mb-230900017": "Mainboard Asus PRIME B760M-A D4-CSM DDR4",
+      "kcc-ram-hiksemi-armor-16gb-ddr4-3200mhz-1x16gb-hsc416u32d2": "RAM Hiksemi Armor 16GB DDR4 3200MHz (1x16GB) (HSC416U32D2)",
+      "pcpp-P4FKHx": "Bộ nhớ RAM Silicon Power GAMING 16 GB (2 x 8 GB) DDR4-3200 CL16 RAM",
+      "pv-vga-250509161": "Card màn hình MSI GeForce RTX 5060 VENTUS 2X OC 8GB GDDR7",
+      "pv-vga-260100504": "Card màn hình Inno3d GEFORCE RTX 5060 TWIN X2 8GB GDDR7",
+      "pv-vga-210900636": "Card màn hình Gigabyte GeForce RTX 3060 GAMING OC 12G (rev. 2.0) 12GB GDDR6",
+      "pv-ssd-19030376": "Ổ cứng SSD Samsung 970 Evo Plus 500GB M.2 NVMe - MZ-V7S500BW",
+      "pv-psu-230904117": "Nguồn máy tính MIK C650B 650W 80 Plus Bronze Non Modular",
+      "pv-case-240705235": "Case máy tính MIK MORAX 3FA BLACK Đen"
+    }
+  },
+  "complete-045": {
+    "revision": 1,
+    "basis": "requirements",
+    "products": {
+      "gvn-r5-5500": "Bộ vi xử lý AMD Ryzen 5 5500 / 3.6GHz Boost 4.2GHz / 6 nhân 12 luồng / 16MB / AM4",
+      "pv-mb-260507864": "Mainboard Gigabyte A520M K V2 DDR4",
+      "kcc-ram-exascend-essential-x-ddr4-8gb-1x8gb-u-dimm-3200mhz-es08g": "Ram Exascend Essential-X DDR4 8GB (1x8GB) U-DIMM 3200MHz (ES08G4U3200AU)",
+      "pv-vga-240301408": "Card màn hình Asus Dual GeForce RTX 3050 OC Edition 6GB GDDR6",
+      "pv-vga-250204743": "Card màn hình MSI GeForce RTX 3050 VENTUS 2X E 6GB OC GDDR6 (912-V812-055)",
+      "pv-ssd-261001278": "Acer FA100 256GB M.2 2280 NVMe PCIe Gen3 x4",
+      "pv-psu-220609564": "Nguồn máy tính MIK SPOWER 500 500W Non Modular (Đen)",
+      "pv-case-231103622": "Case máy tính Xigmatek XS-29 Đen"
+    }
+  },
+  "complete-053": {
+    "revision": 1,
+    "basis": "requirements",
+    "products": {
+      "gvn-r5-5500": "Bộ vi xử lý AMD Ryzen 5 5500 / 3.6GHz Boost 4.2GHz / 6 nhân 12 luồng / 16MB / AM4",
+      "1797404871858": "Mainboard Asus PRIME A520M-K DDR4",
+      "pv-mb-260507864": "Mainboard Gigabyte A520M K V2 DDR4",
+      "kcc-ram-hiksemi-armor-16gb-ddr4-3200mhz-1x16gb-hsc416u32d2": "RAM Hiksemi Armor 16GB DDR4 3200MHz (1x16GB) (HSC416U32D2)",
+      "kcc-ram-hiksemi-future-ddr4-16gb-3200mhz-u10-u-dimm-hsc416u32c2": "Ram HIKSEMI FUTURE DDR4 16GB 3200MHZ U10 U-DIMM (HSC416U32C2)",
+      "pv-vga-240301408": "Card màn hình Asus Dual GeForce RTX 3050 OC Edition 6GB GDDR6",
+      "pv-vga-250204743": "Card màn hình MSI GeForce RTX 3050 VENTUS 2X E 6GB OC GDDR6 (912-V812-055)",
+      "pv-ssd-19030376": "Ổ cứng SSD Samsung 970 Evo Plus 500GB M.2 NVMe - MZ-V7S500BW",
+      "pv-psu-220609564": "Nguồn máy tính MIK SPOWER 500 500W Non Modular (Đen)",
+      "pv-case-231103622": "Case máy tính Xigmatek XS-29 Đen"
+    }
+  },
+  "complete-055": {
+    "revision": 1,
+    "basis": "requirements",
+    "products": {
+      "pv-cpu-211208131": "CPU Intel i5-12400 (2.5 GHz - 4.4 GHz / 6 nhân 12 luồng / 18MB / 1700)",
+      "pv-cpu-211208128": "CPU Intel Core i3 12100 (4 nhân 8 luồng - Boost tối đa 4.3 GHz - 12MB - 1700)",
+      "pv-cpu-231204438": "CPU Intel Core i3-14100 (4 nhân 8 luồng - Boost to 4.7 GHz - 12MB - 1700)",
+      "pv-mb-221201959": "Mainboard Msi PRO H610M-E DDR4",
+      "pv-mb-240703192": "Mainboard Gigabyte H610M H V3 DDR4",
+      "kcc-ram-hiksemi-armor-16gb-ddr4-3200mhz-1x16gb-hsc416u32d2": "RAM Hiksemi Armor 16GB DDR4 3200MHz (1x16GB) (HSC416U32D2)",
+      "kcc-ram-hiksemi-future-ddr4-16gb-3200mhz-u10-u-dimm-hsc416u32c2": "Ram HIKSEMI FUTURE DDR4 16GB 3200MHZ U10 U-DIMM (HSC416U32C2)",
+      "pv-ssd-19030376": "Ổ cứng SSD Samsung 970 Evo Plus 500GB M.2 NVMe - MZ-V7S500BW",
+      "pv-ssd-240802736": "Ổ cứng SSD TeamGroup MP33 PRO 512GB M.2 PCIe Gen3x4",
+      "pv-psu-220609564": "Nguồn máy tính MIK SPOWER 500 500W Non Modular (Đen)",
+      "pv-case-231103622": "Case máy tính Xigmatek XS-29 Đen",
+      "pv-ssd-210500218": "Ổ cứng SSD Kingston SNVS/1000G 1TB M.2 NVMe"
+    }
+  },
+  "complete-057": {
+    "revision": 1,
+    "basis": "requirements",
+    "products": {
+      "gvn-r5-5500": "Bộ vi xử lý AMD Ryzen 5 5500 / 3.6GHz Boost 4.2GHz / 6 nhân 12 luồng / 16MB / AM4",
+      "1797404871858": "Mainboard Asus PRIME A520M-K DDR4",
+      "pv-mb-260507864": "Mainboard Gigabyte A520M K V2 DDR4",
+      "kcc-ram-hiksemi-armor-16gb-ddr4-3200mhz-1x16gb-hsc416u32d2": "RAM Hiksemi Armor 16GB DDR4 3200MHz (1x16GB) (HSC416U32D2)",
+      "kcc-ram-hiksemi-future-ddr4-16gb-3200mhz-u10-u-dimm-hsc416u32c2": "Ram HIKSEMI FUTURE DDR4 16GB 3200MHZ U10 U-DIMM (HSC416U32C2)",
+      "pv-vga-211000710": "Card màn hình Asus TUF Gaming GeForce GTX 1650 OC Edition 4GB GDDR6",
+      "pv-vga-200500758": "Card màn hình Msi GeForce GTX 1650 D6 VENTUS XS OC 4GB GDDR6",
+      "pv-ssd-19030376": "Ổ cứng SSD Samsung 970 Evo Plus 500GB M.2 NVMe - MZ-V7S500BW",
+      "pv-psu-220609564": "Nguồn máy tính MIK SPOWER 500 500W Non Modular (Đen)",
+      "pv-case-231103622": "Case máy tính Xigmatek XS-29 Đen"
+    }
+  },
+  "complete-058": {
+    "revision": 1,
+    "basis": "requirements",
+    "products": {
+      "pv-cpu-211208131": "CPU Intel i5-12400 (2.5 GHz - 4.4 GHz / 6 nhân 12 luồng / 18MB / 1700)",
+      "pv-cpu-211208128": "CPU Intel Core i3 12100 (4 nhân 8 luồng - Boost tối đa 4.3 GHz - 12MB - 1700)",
+      "pv-cpu-231204438": "CPU Intel Core i3-14100 (4 nhân 8 luồng - Boost to 4.7 GHz - 12MB - 1700)",
+      "pv-mb-221201959": "Mainboard Msi PRO H610M-E DDR4",
+      "pv-mb-240703192": "Mainboard Gigabyte H610M H V3 DDR4",
+      "kcc-ram-hiksemi-armor-16gb-ddr4-3200mhz-1x16gb-hsc416u32d2": "RAM Hiksemi Armor 16GB DDR4 3200MHz (1x16GB) (HSC416U32D2)",
+      "kcc-ram-hiksemi-future-ddr4-16gb-3200mhz-u10-u-dimm-hsc416u32c2": "Ram HIKSEMI FUTURE DDR4 16GB 3200MHZ U10 U-DIMM (HSC416U32C2)",
+      "pv-ssd-19030376": "Ổ cứng SSD Samsung 970 Evo Plus 500GB M.2 NVMe - MZ-V7S500BW",
+      "pv-ssd-240802736": "Ổ cứng SSD TeamGroup MP33 PRO 512GB M.2 PCIe Gen3x4",
+      "pv-psu-220609564": "Nguồn máy tính MIK SPOWER 500 500W Non Modular (Đen)",
+      "pv-case-231103622": "Case máy tính Xigmatek XS-29 Đen",
+      "license-kw9-00632": "Bản quyền Microsoft Windows 11 Home 64-bit OEM (KW9-00632)"
+    }
+  },
+  "complete-063": {
+    "revision": 1,
+    "basis": "requirements",
+    "products": {
+      "pv-cpu-260301106": "CPU AMD Ryzen 5 3400G MPK (3.7 GHz - 4.2 GHz / 4 nhân 8 luồng / 4MB / AM4)",
+      "pv-cpu-19070059": "AMD Ryzen 3 3200G MPK",
+      "kcc-ram-exascend-essential-x-ddr4-8gb-1x8gb-u-dimm-3200mhz-es08g": "Ram Exascend Essential-X DDR4 8GB (1x8GB) U-DIMM 3200MHz (ES08G4U3200AU)",
+      "kcc-ram-sstc-ddr4-3200-jedec-8gb-1x8gb-u3200a-c22-8g": "Ram SSTC DDR4 3200 JEDEC 8GB(1x8GB) (U3200A-C22-8G)",
+      "pv-ssd-261001278": "Acer FA100 256GB M.2 2280 NVMe PCIe Gen3 x4",
+      "pv-psu-220609564": "Nguồn máy tính MIK SPOWER 500 500W Non Modular (Đen)",
+      "pv-case-231103622": "Case máy tính Xigmatek XS-29 Đen",
+      "license-kw9-00632": "Bản quyền Microsoft Windows 11 Home 64-bit OEM (KW9-00632)"
+    }
+  },
+  "complete-068": {
+    "revision": 1,
+    "basis": "requirements",
+    "products": {
+      "pv-cpu-211208131": "CPU Intel i5-12400 (2.5 GHz - 4.4 GHz / 6 nhân 12 luồng / 18MB / 1700)",
+      "pv-cpu-211208128": "CPU Intel Core i3 12100 (4 nhân 8 luồng - Boost tối đa 4.3 GHz - 12MB - 1700)",
+      "pv-cpu-231204438": "CPU Intel Core i3-14100 (4 nhân 8 luồng - Boost to 4.7 GHz - 12MB - 1700)",
+      "pv-mb-221201959": "Mainboard Msi PRO H610M-E DDR4",
+      "pv-mb-240703192": "Mainboard Gigabyte H610M H V3 DDR4",
+      "kcc-ram-hiksemi-armor-16gb-ddr4-3200mhz-1x16gb-hsc416u32d2": "RAM Hiksemi Armor 16GB DDR4 3200MHz (1x16GB) (HSC416U32D2)",
+      "kcc-ram-hiksemi-future-ddr4-16gb-3200mhz-u10-u-dimm-hsc416u32c2": "Ram HIKSEMI FUTURE DDR4 16GB 3200MHZ U10 U-DIMM (HSC416U32C2)",
+      "pv-ssd-19030376": "Ổ cứng SSD Samsung 970 Evo Plus 500GB M.2 NVMe - MZ-V7S500BW",
+      "pv-ssd-240802736": "Ổ cứng SSD TeamGroup MP33 PRO 512GB M.2 PCIe Gen3x4",
+      "pv-psu-220609564": "Nguồn máy tính MIK SPOWER 500 500W Non Modular (Đen)",
+      "pv-case-231103622": "Case máy tính Xigmatek XS-29 Đen",
+      "license-kw9-00632": "Bản quyền Microsoft Windows 11 Home 64-bit OEM (KW9-00632)",
+      "pv-ssd-210500218": "Ổ cứng SSD Kingston SNVS/1000G 1TB M.2 NVMe"
+    }
+  }
+}

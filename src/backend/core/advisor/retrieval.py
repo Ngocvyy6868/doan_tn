@@ -117,17 +117,22 @@ def hybrid_search(query, hypothetical, catalog):
                 ORDER BY embedding <=> %s::vector LIMIT 50
             """, [list(current), ceiling, json.dumps(vector)])
             semantic = [row[0] for row in cursor.fetchall()]
-    with connection.cursor() as cursor:
-        cursor.execute("""
-            SELECT external_id FROM core_product
-            WHERE external_id = ANY(%s)
-              AND advisor_stock >= 1 AND advisor_price > 0 AND advisor_price <= %s
-              AND payload->>'active' IS DISTINCT FROM 'false'
-              AND search_tsv @@ plainto_tsquery('simple', public.advisor_unaccent(%s))
-            ORDER BY ts_rank(search_tsv, plainto_tsquery('simple', public.advisor_unaccent(%s))) DESC
-            LIMIT 50
-        """, [list(by_id), ceiling, query, query])
-        lexical = [row[0] for row in cursor.fetchall()]
+    from .intent import terms
+    keywords = sorted(terms(query.splitlines()[0]) - {'build','lap','pc','may','trieu','cau','hinh'})
+    lexical = []
+    if keywords and getattr(settings, 'ADVISOR_LEXICAL', True):
+        expression = ' OR '.join(keywords[:32])
+        with connection.cursor() as cursor:
+            cursor.execute("""
+                SELECT external_id FROM core_product
+                WHERE external_id = ANY(%s)
+                  AND advisor_stock >= 1 AND advisor_price > 0 AND advisor_price <= %s
+                  AND payload->>'active' IS DISTINCT FROM 'false'
+                  AND search_tsv @@ websearch_to_tsquery('simple', public.advisor_unaccent(%s))
+                ORDER BY ts_rank(search_tsv, websearch_to_tsquery('simple', public.advisor_unaccent(%s))) DESC, external_id
+                LIMIT 50
+            """, [list(by_id), ceiling, expression, expression])
+            lexical = [row[0] for row in cursor.fetchall()]
     scores = {}
     for ranking in (semantic, lexical):
         for i, key in enumerate(ranking):
@@ -138,9 +143,17 @@ def hybrid_search(query, hypothetical, catalog):
         # Keep the rest of the hybrid ranking available without scoring it again on CPU.
         limit = max(settings.ADVISOR_ASSEMBLY_TOP_K, settings.ADVISOR_RERANK_LIMIT)
         shortlist = ranked[:limit]
-        predictions = reranker_model().predict([(query, search_text(by_id[key])) for key in shortlist])
+        rerank_query = query
+        if getattr(settings, 'ADVISOR_METADATA', True) and '\n{' in query:
+            text, raw = query.split('\n',1)
+            try:
+                sheet = json.loads(raw)
+                rerank_query = text + ' ' + ' '.join(str(v) for v in sheet.values() if v)
+            except (ValueError, AttributeError):
+                pass
+        predictions = reranker_model().predict([(rerank_query, search_text(by_id[key])) for key in shortlist])
         ranked[:limit] = [key for _, key in sorted(zip(map(float, predictions), shortlist), reverse=True)]
-    return ranked, {'mode': 'hybrid', 'hyde': bool(hypothetical),
+    return ranked, {'mode': 'hybrid' if lexical else 'semantic', 'hyde': bool(hypothetical),
                     'hyde_mode': settings.ADVISOR_HYDE_MODE if hypothetical else None,
                     'embedding_model': settings.ADVISOR_EMBEDDING_MODEL,
                     'vector_store': settings.ADVISOR_VECTOR_STORE,

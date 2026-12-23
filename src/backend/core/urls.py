@@ -1,4 +1,7 @@
 from django.urls import path
+from .support_cases import support_cases
+from .advisor_reviews import advisor_reviews
+from .feedback import vote, feedback_admin
 from .personalization import activity
 from .advisor_views import sessions, validate_build
 from .customer_views import customer_orders, admin_session
@@ -17,6 +20,10 @@ from .views import (
 )
 
 urlpatterns = [
+    path('chat/feedback/', vote),
+    path('admin/chat-feedback/', feedback_admin),
+    path('admin/advisor-reviews/', advisor_reviews),
+    path('admin/support-cases/', support_cases),
     path('admin/session/', admin_session, name='admin-session'),
     path('admin/categories/rename/', edit_category, name='edit-category'),
     path('admin/product-images/', upload_product_image, name='upload-product-image'),

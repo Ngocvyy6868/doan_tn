@@ -1,0 +1,180 @@
+{"id": "vague-001", "group": "vague"}
+{"id": "vague-002", "group": "vague"}
+{"id": "vague-003", "group": "vague"}
+{"id": "vague-004", "group": "vague", "answer_relevancy": 0.6938581294235969, "faithfulness": 0.7857142857142857}
+{"id": "vague-005", "group": "vague", "answer_relevancy": 0.5774027328793182, "faithfulness": 1.0}
+{"id": "vague-006", "group": "vague"}
+{"id": "vague-007", "group": "vague"}
+{"id": "vague-008", "group": "vague", "answer_relevancy": 0.0, "faithfulness": 0.9230769230769231}
+{"id": "vague-009", "group": "vague"}
+{"id": "vague-010", "group": "vague"}
+{"id": "vague-011", "group": "vague"}
+{"id": "vague-012", "group": "vague", "answer_relevancy": 0.6477358774627061, "faithfulness": 0.8181818181818182}
+{"id": "vague-013", "group": "vague", "answer_relevancy": 0.6280002726309305, "faithfulness": 1.0}
+{"id": "vague-014", "group": "vague"}
+{"id": "vague-015", "group": "vague"}
+{"id": "vague-016", "group": "vague", "answer_relevancy": 0.6341110604469328, "faithfulness": 1.0}
+{"id": "vague-017", "group": "vague"}
+{"id": "vague-018", "group": "vague"}
+{"id": "vague-019", "group": "vague"}
+{"id": "vague-020", "group": "vague", "answer_relevancy": 0.6937372422033614, "faithfulness": 1.0}
+{"id": "vague-021", "group": "vague"}
+{"id": "vague-022", "group": "vague", "answer_relevancy": 0.5936743116781175, "faithfulness": 0.875}
+{"id": "vague-023", "group": "vague"}
+{"id": "vague-024", "group": "vague", "answer_relevancy": 0.7333820013393267, "faithfulness": 0.9166666666666666}
+{"id": "vague-025", "group": "vague"}
+{"id": "vague-026", "group": "vague"}
+{"id": "vague-027", "group": "vague"}
+{"id": "vague-028", "group": "vague", "answer_relevancy": 0.7309389543408978, "faithfulness": 1.0}
+{"id": "vague-029", "group": "vague", "answer_relevancy": 0.6932900183802625, "faithfulness": 0.8333333333333334}
+{"id": "vague-030", "group": "vague"}
+{"id": "vague-031", "group": "vague"}
+{"id": "vague-032", "group": "vague", "answer_relevancy": 0.7172509177035198, "faithfulness": 1.0}
+{"id": "vague-033", "group": "vague", "answer_relevancy": 0.6897528938419873, "faithfulness": 1.0}
+{"id": "vague-034", "group": "vague"}
+{"id": "vague-035", "group": "vague"}
+{"id": "vague-036", "group": "vague", "answer_relevancy": 0.703195588277277, "faithfulness": 0.9047619047619048}
+{"id": "vague-037", "group": "vague"}
+{"id": "vague-038", "group": "vague"}
+{"id": "vague-039", "group": "vague"}
+{"id": "vague-040", "group": "vague"}
+{"id": "vague-041", "group": "vague", "answer_relevancy": 0.5651508116297103, "faithfulness": 1.0}
+{"id": "vague-042", "group": "vague"}
+{"id": "vague-043", "group": "vague"}
+{"id": "vague-044", "group": "vague", "answer_relevancy": 0.7279309912662267, "faithfulness": 1.0}
+{"id": "vague-045", "group": "vague", "answer_relevancy": 0.6419750616720598, "faithfulness": 0.9166666666666666}
+{"id": "vague-046", "group": "vague"}
+{"id": "vague-047", "group": "vague"}
+{"id": "vague-048", "group": "vague", "answer_relevancy": 0.5986424739547015, "faithfulness": 1.0}
+{"id": "vague-049", "group": "vague", "answer_relevancy": 0.7105177031730356, "faithfulness": 1.0}
+{"id": "vague-050", "group": "vague"}
+{"id": "vague-051", "group": "vague"}
+{"id": "vague-052", "group": "vague", "answer_relevancy": 0.6494453966734663, "faithfulness": 1.0}
+{"id": "vague-053", "group": "vague"}
+{"id": "vague-054", "group": "vague"}
+{"id": "vague-055", "group": "vague"}
+{"id": "vague-056", "group": "vague"}
+{"id": "vague-057", "group": "vague"}
+{"id": "vague-058", "group": "vague"}
+{"id": "vague-059", "group": "vague"}
+{"id": "vague-060", "group": "vague", "answer_relevancy": 0.6470425575271684, "faithfulness": 1.0}
+{"id": "complete-001", "group": "complete", "context_recall": 0.3333333333333333, "answer_relevancy": 0.654895239629348, "faithfulness": 1.0, "llm_context_precision_with_reference": 0.0}
+{"id": "complete-002", "group": "complete", "context_recall": 0.3333333333333333, "answer_relevancy": 0.6557312144955793, "faithfulness": 0.9333333333333333, "llm_context_precision_with_reference": 0.0}
+{"id": "complete-003", "group": "complete", "context_recall": 0.3333333333333333, "answer_relevancy": 0.0, "faithfulness": 0.9130434782608695, "llm_context_precision_with_reference": 0.0}
+{"id": "complete-004", "group": "complete", "context_recall": 0.3333333333333333, "answer_relevancy": 0.6710675622512504, "faithfulness": 0.75, "llm_context_precision_with_reference": 0.0}
+{"id": "complete-005", "group": "complete", "context_recall": 0.5, "answer_relevancy": 0.0, "faithfulness": 1.0, "llm_context_precision_with_reference": 0.0}
+{"id": "complete-006", "group": "complete", "context_recall": 0.3333333333333333, "answer_relevancy": 0.6834242451437506, "faithfulness": 0.9333333333333333, "llm_context_precision_with_reference": 0.058823529405882355}
+{"id": "complete-007", "group": "complete", "context_recall": 0.0, "answer_relevancy": 0.5458512525332053, "faithfulness": 1.0, "llm_context_precision_with_reference": 0.3333333333}
+{"id": "complete-008", "group": "complete", "context_recall": 0.3333333333333333, "answer_relevancy": 0.7001858876121885, "faithfulness": 0.8333333333333334, "llm_context_precision_with_reference": 0.0}
+{"id": "complete-009", "group": "complete"}
+{"id": "complete-010", "group": "complete", "context_recall": 0.5, "answer_relevancy": 0.632527354123127, "faithfulness": 1.0, "llm_context_precision_with_reference": 0.0}
+{"id": "complete-011", "group": "complete", "context_recall": 0.3333333333333333, "answer_relevancy": 0.6846410630954173, "faithfulness": 1.0, "llm_context_precision_with_reference": 0.6666666666333333}
+{"id": "complete-012", "group": "complete", "context_recall": 0.6666666666666666, "answer_relevancy": 0.6755703028252964, "faithfulness": 0.8461538461538461, "llm_context_precision_with_reference": 0.0}
+{"id": "complete-013", "group": "complete", "context_recall": 0.0, "answer_relevancy": 0.6986869128733488, "faithfulness": 1.0, "llm_context_precision_with_reference": 0.16666666665}
+{"id": "complete-014", "group": "complete", "context_recall": 0.0, "answer_relevancy": 0.678061351532031, "faithfulness": 1.0, "llm_context_precision_with_reference": 0.0}
+{"id": "complete-015", "group": "complete", "context_recall": 0.0, "answer_relevancy": 0.0, "faithfulness": 0.8666666666666667, "llm_context_precision_with_reference": 0.0}
+{"id": "complete-016", "group": "complete", "context_recall": 0.6666666666666666, "answer_relevancy": 0.6540507631555558, "faithfulness": 0.8695652173913043, "llm_context_precision_with_reference": 0.14285714284285714}
+{"id": "complete-017", "group": "complete"}
+{"id": "complete-018", "group": "complete", "context_recall": 0.0, "answer_relevancy": 0.0, "faithfulness": 0.9285714285714286, "llm_context_precision_with_reference": 0.0}
+{"id": "complete-019", "group": "complete"}
+{"id": "complete-020", "group": "complete"}
+{"id": "complete-021", "group": "complete", "context_recall": 0.0, "answer_relevancy": 0.7474052096484649, "faithfulness": 1.0, "llm_context_precision_with_reference": 0.0}
+{"id": "complete-022", "group": "complete", "context_recall": 0.0, "answer_relevancy": 0.7390501664962817, "faithfulness": 1.0, "llm_context_precision_with_reference": 0.0}
+{"id": "complete-023", "group": "complete", "context_recall": 0.25, "answer_relevancy": 0.6796756341923249, "faithfulness": 1.0, "llm_context_precision_with_reference": 0.0}
+{"id": "complete-024", "group": "complete", "context_recall": 0.3333333333333333, "answer_relevancy": 0.6015578887641846, "faithfulness": 1.0, "llm_context_precision_with_reference": 0.0}
+{"id": "complete-025", "group": "complete", "context_recall": 0.3333333333333333, "answer_relevancy": 0.0, "faithfulness": 0.875, "llm_context_precision_with_reference": 0.0}
+{"id": "complete-026", "group": "complete", "context_recall": 0.0, "answer_relevancy": 0.7338620136218187, "faithfulness": 0.8571428571428571, "llm_context_precision_with_reference": 0.0}
+{"id": "complete-027", "group": "complete"}
+{"id": "complete-028", "group": "complete", "context_recall": 0.6666666666666666, "answer_relevancy": 0.7015930112786263, "faithfulness": 0.7857142857142857, "llm_context_precision_with_reference": 0.0}
+{"id": "complete-029", "group": "complete", "context_recall": 0.0, "answer_relevancy": 0.6654284400967437, "faithfulness": 0.8666666666666667, "llm_context_precision_with_reference": 0.0}
+{"id": "complete-030", "group": "complete", "context_recall": 0.25, "answer_relevancy": 0.6361804843454436, "faithfulness": 0.7692307692307693, "llm_context_precision_with_reference": 0.0}
+{"id": "complete-031", "group": "complete", "context_recall": 0.3333333333333333, "answer_relevancy": 0.6841419143162156, "faithfulness": 1.0, "llm_context_precision_with_reference": 0.0}
+{"id": "complete-032", "group": "complete", "context_recall": 0.0, "answer_relevancy": 0.7244011197229213, "faithfulness": 1.0, "llm_context_precision_with_reference": 0.0}
+{"id": "complete-033", "group": "complete", "context_recall": 0.0, "answer_relevancy": 0.0, "faithfulness": 0.9285714285714286, "llm_context_precision_with_reference": 0.0}
+{"id": "complete-034", "group": "complete", "context_recall": 0.25, "answer_relevancy": 0.7137158784363501, "faithfulness": 1.0, "llm_context_precision_with_reference": 0.0}
+{"id": "complete-035", "group": "complete"}
+{"id": "complete-036", "group": "complete", "context_recall": 0.0, "answer_relevancy": 0.684762676462439, "faithfulness": 1.0, "llm_context_precision_with_reference": 0.22499999998875}
+{"id": "complete-037", "group": "complete", "context_recall": 0.6666666666666666, "answer_relevancy": 0.6108593751634681, "faithfulness": 1.0, "llm_context_precision_with_reference": 0.0}
+{"id": "complete-038", "group": "complete", "context_recall": 0.6666666666666666, "answer_relevancy": 0.7157213486465143, "faithfulness": 1.0, "llm_context_precision_with_reference": 0.09999999999}
+{"id": "complete-039", "group": "complete"}
+{"id": "complete-040", "group": "complete", "context_recall": 0.0, "answer_relevancy": 0.694797550741261, "faithfulness": 0.9375, "llm_context_precision_with_reference": 0.0}
+{"id": "complete-041", "group": "complete", "context_recall": 0.3333333333333333, "answer_relevancy": 0.6484332138578329, "faithfulness": 0.9230769230769231, "llm_context_precision_with_reference": 0.0}
+{"id": "complete-042", "group": "complete", "context_recall": 0.16666666666666666, "answer_relevancy": 0.667800111961406, "faithfulness": 1.0, "llm_context_precision_with_reference": 0.0}
+{"id": "complete-043", "group": "complete"}
+{"id": "complete-044", "group": "complete", "context_recall": 0.0, "answer_relevancy": 0.6855342590188371, "faithfulness": 1.0, "llm_context_precision_with_reference": 0.11111111109999999}
+{"id": "complete-045", "group": "complete", "context_recall": 0.0, "answer_relevancy": 0.6745446216465868, "faithfulness": 0.9545454545454546, "llm_context_precision_with_reference": 0.0}
+{"id": "complete-046", "group": "complete", "context_recall": 0.6666666666666666, "answer_relevancy": 0.0, "faithfulness": 0.8333333333333334, "llm_context_precision_with_reference": 0.0}
+{"id": "complete-047", "group": "complete", "context_recall": 0.25, "answer_relevancy": 0.662240372248118, "faithfulness": 1.0, "llm_context_precision_with_reference": 0.0}
+{"id": "complete-048", "group": "complete"}
+{"id": "complete-049", "group": "complete", "context_recall": 0.6666666666666666, "answer_relevancy": 0.6396552692856917, "faithfulness": 1.0, "llm_context_precision_with_reference": 0.0}
+{"id": "complete-050", "group": "complete", "context_recall": 0.0, "answer_relevancy": 0.6475823953018306, "faithfulness": 1.0, "llm_context_precision_with_reference": 0.0}
+{"id": "complete-051", "group": "complete", "context_recall": 0.0, "answer_relevancy": 0.6897522720434875, "faithfulness": 0.9375, "llm_context_precision_with_reference": 0.0}
+{"id": "complete-052", "group": "complete", "context_recall": 0.16666666666666666, "answer_relevancy": 0.5243604083435697, "faithfulness": 0.9090909090909091, "llm_context_precision_with_reference": 0.0}
+{"id": "complete-053", "group": "complete", "context_recall": 0.0, "answer_relevancy": 0.6502539483854015, "faithfulness": 0.9333333333333333, "llm_context_precision_with_reference": 0.0}
+{"id": "complete-054", "group": "complete", "context_recall": 0.0, "answer_relevancy": 0.6219381908960998, "faithfulness": 1.0, "llm_context_precision_with_reference": 0.0}
+{"id": "complete-055", "group": "complete"}
+{"id": "complete-056", "group": "complete", "context_recall": 0.0, "answer_relevancy": 0.6847842063320226, "faithfulness": 1.0, "llm_context_precision_with_reference": 0.0}
+{"id": "complete-057", "group": "complete"}
+{"id": "complete-058", "group": "complete", "context_recall": 0.0, "answer_relevancy": 0.6717034383194048, "faithfulness": 0.8461538461538461, "llm_context_precision_with_reference": 0.0}
+{"id": "complete-059", "group": "complete", "context_recall": 0.0, "answer_relevancy": 0.6901972157661856, "faithfulness": 1.0, "llm_context_precision_with_reference": 0.0}
+{"id": "complete-060", "group": "complete", "context_recall": 0.0, "answer_relevancy": 0.6370074740183855, "faithfulness": 1.0, "llm_context_precision_with_reference": 0.0}
+{"id": "complete-061", "group": "complete", "context_recall": 0.0, "answer_relevancy": 0.711494504382407, "faithfulness": 1.0, "llm_context_precision_with_reference": 0.14285714284285714}
+{"id": "complete-062", "group": "complete", "context_recall": 0.5, "answer_relevancy": 0.636102710275036, "faithfulness": 0.9285714285714286, "llm_context_precision_with_reference": 0.0}
+{"id": "complete-063", "group": "complete", "context_recall": 0.0, "answer_relevancy": 0.7846264849115405, "faithfulness": 1.0, "llm_context_precision_with_reference": 0.0}
+{"id": "complete-064", "group": "complete", "context_recall": 0.5, "answer_relevancy": 0.6754202523193068, "faithfulness": 1.0, "llm_context_precision_with_reference": 0.0}
+{"id": "complete-065", "group": "complete", "context_recall": 0.3333333333333333, "answer_relevancy": 0.6167970450816403, "faithfulness": 0.8461538461538461, "llm_context_precision_with_reference": 0.0}
+{"id": "complete-066", "group": "complete", "context_recall": 0.25, "answer_relevancy": 0.5034075578184404, "faithfulness": 0.8333333333333334, "llm_context_precision_with_reference": 0.249999999975}
+{"id": "complete-067", "group": "complete", "context_recall": 0.5, "answer_relevancy": 0.7069096730455539, "faithfulness": 1.0, "llm_context_precision_with_reference": 0.0}
+{"id": "complete-068", "group": "complete", "context_recall": 0.6666666666666666, "answer_relevancy": 0.654275879361094, "faithfulness": 0.9166666666666666, "llm_context_precision_with_reference": 0.0}
+{"id": "complete-069", "group": "complete", "context_recall": 0.3333333333333333, "answer_relevancy": 0.6829862516266124, "faithfulness": 0.875, "llm_context_precision_with_reference": 0.16666666665}
+{"id": "complete-070", "group": "complete", "context_recall": 0.6666666666666666, "answer_relevancy": 0.7217626611924098, "faithfulness": 0.9333333333333333, "llm_context_precision_with_reference": 0.09999999999}
+{"id": "complete-071", "group": "complete", "context_recall": 0.3333333333333333, "answer_relevancy": 0.6915649976181374, "faithfulness": 0.8461538461538461, "llm_context_precision_with_reference": 0.0}
+{"id": "complete-072", "group": "complete", "context_recall": 0.0, "answer_relevancy": 0.7331996554282902, "faithfulness": 0.8125, "llm_context_precision_with_reference": 0.0}
+{"id": "complete-073", "group": "complete", "context_recall": 0.25, "answer_relevancy": 0.6757470452190364, "faithfulness": 0.7857142857142857, "llm_context_precision_with_reference": 0.0}
+{"id": "complete-074", "group": "complete", "context_recall": 0.25, "answer_relevancy": 0.6756809581542947, "faithfulness": 0.9285714285714286, "llm_context_precision_with_reference": 0.0}
+{"id": "complete-075", "group": "complete", "context_recall": 0.3333333333333333, "answer_relevancy": 0.6884354685723122, "faithfulness": 0.96, "llm_context_precision_with_reference": 0.09999999999}
+{"id": "lookup-001", "group": "lookup", "context_recall": 0.5, "answer_relevancy": 0.7109351421947429, "faithfulness": 1.0, "llm_context_precision_with_reference": 0.9999999999}
+{"id": "lookup-002", "group": "lookup", "context_recall": 0.5, "answer_relevancy": 0.6941919126655728, "faithfulness": 1.0, "llm_context_precision_with_reference": 0.9999999999}
+{"id": "lookup-003", "group": "lookup", "context_recall": 0.5, "answer_relevancy": 0.7586991570762947, "faithfulness": 0.9230769230769231, "llm_context_precision_with_reference": 0.9999999999666667}
+{"id": "lookup-004", "group": "lookup", "context_recall": 0.5, "answer_relevancy": 0.7123180875435392, "faithfulness": 1.0, "llm_context_precision_with_reference": 0.9999999999}
+{"id": "lookup-005", "group": "lookup", "context_recall": 0.5, "answer_relevancy": 0.6190863026813481, "faithfulness": 1.0, "llm_context_precision_with_reference": 0.22619047617916663}
+{"id": "lookup-006", "group": "lookup", "context_recall": 0.0, "answer_relevancy": 0.5105861442359462, "faithfulness": 0.9090909090909091, "llm_context_precision_with_reference": 0.0}
+{"id": "lookup-007", "group": "lookup", "context_recall": 1.0, "answer_relevancy": 0.543261167047537, "faithfulness": 0.967741935483871, "llm_context_precision_with_reference": 0.11212121211560606}
+{"id": "lookup-008", "group": "lookup"}
+{"id": "lookup-009", "group": "lookup", "context_recall": 0.0, "answer_relevancy": 0.6841352439801408, "faithfulness": 1.0, "llm_context_precision_with_reference": 0.11111111109999999}
+{"id": "lookup-010", "group": "lookup", "context_recall": 0.0, "answer_relevancy": 0.5673503393545313, "faithfulness": 0.875, "llm_context_precision_with_reference": 0.0}
+{"id": "lookup-011", "group": "lookup", "answer_relevancy": 0.0, "faithfulness": 0.0}
+{"id": "lookup-012", "group": "lookup", "context_recall": 0.0, "answer_relevancy": 0.6479290555146785, "faithfulness": 1.0, "llm_context_precision_with_reference": 0.0}
+{"id": "lookup-013", "group": "lookup", "context_recall": 0.0, "answer_relevancy": 0.5428199733942664, "faithfulness": 1.0, "llm_context_precision_with_reference": 0.0}
+{"id": "lookup-014", "group": "lookup", "context_recall": 0.5, "answer_relevancy": 0.6742937129125764, "faithfulness": 1.0, "llm_context_precision_with_reference": 0.9999999999}
+{"id": "lookup-015", "group": "lookup", "context_recall": 0.5, "answer_relevancy": 0.659343624984816, "faithfulness": 1.0, "llm_context_precision_with_reference": 0.9999999999}
+{"id": "lookup-016", "group": "lookup", "context_recall": 0.5, "answer_relevancy": 0.6195644172643954, "faithfulness": 1.0, "llm_context_precision_with_reference": 0.99999999995}
+{"id": "lookup-017", "group": "lookup"}
+{"id": "lookup-018", "group": "lookup", "context_recall": 1.0, "answer_relevancy": 0.6178674326853814, "faithfulness": 0.9285714285714286, "llm_context_precision_with_reference": 0.035714285710714284}
+{"id": "lookup-019", "group": "lookup", "context_recall": 0.0, "answer_relevancy": 0.49922355945281344, "faithfulness": 0.8461538461538461, "llm_context_precision_with_reference": 0.0}
+{"id": "lookup-020", "group": "lookup", "context_recall": 0.0, "answer_relevancy": 0.5396813927590124, "faithfulness": 1.0, "llm_context_precision_with_reference": 0.0}
+{"id": "lookup-021", "group": "lookup", "context_recall": 0.5, "answer_relevancy": 0.5297126865181367, "faithfulness": 1.0, "llm_context_precision_with_reference": 0.035714285710714284}
+{"id": "lookup-022", "group": "lookup", "context_recall": 0.5, "answer_relevancy": 0.6598534833748628, "faithfulness": 1.0, "llm_context_precision_with_reference": 0.035714285710714284}
+{"id": "lookup-023", "group": "lookup"}
+{"id": "lookup-024", "group": "lookup", "context_recall": 0.5, "answer_relevancy": 0.7304511125974303, "faithfulness": 1.0, "llm_context_precision_with_reference": 0.9999999999}
+{"id": "lookup-025", "group": "lookup", "context_recall": 0.5, "answer_relevancy": 0.6915179784871232, "faithfulness": 1.0, "llm_context_precision_with_reference": 0.9999999999}
+{"id": "lookup-026", "group": "lookup", "context_recall": 0.5, "answer_relevancy": 0.8063410032219412, "faithfulness": 1.0, "llm_context_precision_with_reference": 0.9999999999666667}
+{"id": "lookup-027", "group": "lookup", "context_recall": 0.5, "answer_relevancy": 0.6953077911849904, "faithfulness": 1.0, "llm_context_precision_with_reference": 0.9999999999}
+{"id": "lookup-028", "group": "lookup", "context_recall": 0.0, "answer_relevancy": 0.6058602131705219, "faithfulness": 0.8461538461538461, "llm_context_precision_with_reference": 0.0}
+{"id": "lookup-029", "group": "lookup", "context_recall": 0.0, "answer_relevancy": 0.5843308175199289, "faithfulness": 1.0, "llm_context_precision_with_reference": 0.0}
+{"id": "lookup-030", "group": "lookup", "context_recall": 0.0, "answer_relevancy": 0.612153012923971, "faithfulness": 1.0, "llm_context_precision_with_reference": 0.0}
+{"id": "lookup-031", "group": "lookup", "context_recall": 0.0, "answer_relevancy": 0.5944995472353414, "faithfulness": 0.8571428571428571, "llm_context_precision_with_reference": 0.0}
+{"id": "lookup-032", "group": "lookup", "context_recall": 0.0, "answer_relevancy": 0.5671142761290061, "faithfulness": 1.0, "llm_context_precision_with_reference": 0.0}
+{"id": "lookup-033", "group": "lookup", "answer_relevancy": 0.0, "faithfulness": 0.25}
+{"id": "lookup-034", "group": "lookup", "answer_relevancy": 0.0, "faithfulness": 0.0}
+{"id": "lookup-035", "group": "lookup", "context_recall": 0.0, "answer_relevancy": 0.7122562781140521, "faithfulness": 1.0, "llm_context_precision_with_reference": 0.0}
+{"id": "lookup-036", "group": "lookup", "context_recall": 0.0, "answer_relevancy": 0.6120885125275408, "faithfulness": 1.0, "llm_context_precision_with_reference": 0.0}
+{"id": "lookup-037", "group": "lookup", "context_recall": 0.0, "answer_relevancy": 0.6052346663877279, "faithfulness": 0.8461538461538461, "llm_context_precision_with_reference": 0.16666666665}
+{"id": "lookup-038", "group": "lookup", "context_recall": 1.0, "answer_relevancy": 0.6359747943568551, "faithfulness": 1.0, "llm_context_precision_with_reference": 0.5833333333041666}
+{"id": "lookup-039", "group": "lookup", "context_recall": 0.0, "answer_relevancy": 0.6257893213803164, "faithfulness": 0.8571428571428571, "llm_context_precision_with_reference": 0.0}
+{"id": "lookup-040", "group": "lookup", "context_recall": 1.0, "answer_relevancy": 0.5473571029465588, "faithfulness": 1.0, "llm_context_precision_with_reference": 0.0669642857109375}
+{"id": "lookup-041", "group": "lookup", "context_recall": 0.0, "answer_relevancy": 0.6519012247430014, "faithfulness": 1.0, "llm_context_precision_with_reference": 0.0}
+{"id": "lookup-042", "group": "lookup", "answer_relevancy": 0.0, "faithfulness": 0.0}
+{"id": "lookup-043", "group": "lookup", "context_recall": 0.0, "answer_relevancy": 0.7529395705380107, "faithfulness": 0.8461538461538461, "llm_context_precision_with_reference": 0.0}
+{"id": "lookup-044", "group": "lookup", "context_recall": 0.0, "answer_relevancy": 0.66561583446155, "faithfulness": 1.0, "llm_context_precision_with_reference": 0.11904761904166666}
+{"id": "lookup-045", "group": "lookup", "context_recall": 0.0, "answer_relevancy": 0.5568969334689347, "faithfulness": 0.8333333333333334, "llm_context_precision_with_reference": 0.0}

@@ -1,0 +1,33 @@
+{
+  "dataset_sha256": "a6a9099a40ddeb919281ce84423e371fafd3a63b6dc90da2fa432abbc6d05cfc",
+  "catalog_sha256": "fafe8017260650ce14f9d6936db28cb70cabbf474092322e3e7b72236e69a607",
+  "catalog_size": 929,
+  "label_statuses": {
+    "reviewed": 180
+  },
+  "cases_by_group": {
+    "vague": 60,
+    "complete": 75,
+    "lookup": 45
+  },
+  "missing_relevance_labels": [],
+  "unavailable_reference_ids": {},
+  "optional_only_clarification_cases": [
+    "vague-004",
+    "vague-008",
+    "vague-012",
+    "vague-016",
+    "vague-020",
+    "vague-024",
+    "vague-028",
+    "vague-032",
+    "vague-036",
+    "vague-040",
+    "vague-044",
+    "vague-048",
+    "vague-052",
+    "vague-056",
+    "vague-060"
+  ]
+}
+

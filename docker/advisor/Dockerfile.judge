@@ -1,0 +1,6 @@
+FROM techzone-advisor-backend:latest
+COPY scripts/requirements-ragas.txt /judge/requirements.txt
+RUN pip install --no-cache-dir -r /judge/requirements.txt
+ENV RAGAS_DO_NOT_TRACK=true HF_HUB_OFFLINE=1
+COPY scripts/ragas_judge.py /judge/ragas_judge.py
+ENTRYPOINT ["python", "/judge/ragas_judge.py"]

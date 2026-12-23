@@ -2,6 +2,46 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import test from 'node:test';
 
+test('180 conversations retain original recall and all three new metric averages', () => {
+  const { records, ragas } = JSON.parse(readFileSync(new URL('../results/full180/report.json', import.meta.url)));
+  assert.equal(new Set(records.map(r => r.id)).size, 180);
+  assert.equal(records.length, 180);
+  for (const row of records) assert.equal(row.metrics.context_recall, row.scores?.original ?? null);
+  const average = values => values.reduce((a,b) => a+b, 0) / values.length;
+  for (const [key, value] of Object.entries(ragas.metrics)) {
+    const values = records.map(r => r.metrics[key]).filter(Number.isFinite);
+    assert.equal(values.length, ragas.scored_samples[key]);
+    assert.equal(values.length, key.includes('context') ? 102 : 127);
+    assert.ok(Math.abs(value - average(values)) < 1e-10);
+    for (const [group, metrics] of Object.entries(ragas.by_group)) {
+      const subset = records.filter(r => r.group === group).map(r => r.metrics[key]).filter(Number.isFinite);
+      if (subset.length) assert.ok(Math.abs(metrics[key] - average(subset)) < 1e-10);
+      else assert.equal(metrics[key], null);
+    }
+  }
+  assert.ok(Math.abs(ragas.ragas_mean - average(Object.values(ragas.metrics))) < 1e-10);
+});
+
+test('Recall audit preserves baseline scores and uses the same eligible IDs', () => {
+  const read = suffix => readFileSync(new URL('../results/docker-pilot/tn2-grounded.ragas.' + suffix, import.meta.url), 'utf8');
+  const audit = JSON.parse(read('recall.json'));
+  const original = read('jsonl').trim().split(/\r?\n/).map(line => JSON.parse(line))
+    .filter(row => Number.isFinite(row.context_recall));
+  assert.deepEqual(audit.samples.map(r => [r.id, r.original]), original.map(r => [r.id, r.context_recall]));
+  for (const [key, value] of Object.entries(audit.averages)) {
+    const values = audit.samples.map(row => row[key]);
+    assert.ok(values.every(v => Number.isFinite(v) && v >= 0 && v <= 1));
+    assert.ok(Math.abs(value - values.reduce((a,b) => a+b,0) / values.length) < 1e-10);
+  }
+  for (const row of audit.samples) {
+    if (row.group === 'lookup') assert.equal(row.products, row.full);
+    else {
+      assert.equal(row.original, row.catalog);
+      assert.equal(row.full_original, row.full);
+    }
+  }
+});
+
 for (const variant of ['nohyde-norerank', 'combined', 'intent', 'grounded']) {
   const read = suffix => readFileSync(new URL(
     '../results/docker-pilot/tn2-' + variant + suffix, import.meta.url), 'utf8');

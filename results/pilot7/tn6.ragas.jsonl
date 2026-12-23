@@ -1,0 +1,7 @@
+{"id": "vague-001", "group": "vague"}
+{"id": "vague-002", "group": "vague"}
+{"id": "complete-001", "group": "complete", "answer_relevancy": 0.5986312302806146, "faithfulness": 0.8, "llm_context_precision_with_reference": 0.0, "context_recall": 0.0}
+{"id": "complete-002", "group": "complete", "answer_relevancy": 0.6674747658907513, "faithfulness": 0.9333333333333333, "llm_context_precision_with_reference": 0.0, "context_recall": 0.0}
+{"id": "lookup-005", "group": "lookup", "answer_relevancy": 0.7837458305146406, "faithfulness": 1.0, "llm_context_precision_with_reference": 0.9999999999, "context_recall": 1.0}
+{"id": "lookup-033", "group": "lookup", "answer_relevancy": 0.6204984057679055, "faithfulness": 1.0, "llm_context_precision_with_reference": 0.19999999998, "context_recall": 1.0}
+{"id": "lookup-034", "group": "lookup", "answer_relevancy": 0.6203472978099911, "faithfulness": 1.0, "llm_context_precision_with_reference": 0.0, "context_recall": 0.5}

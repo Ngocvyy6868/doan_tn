@@ -16,6 +16,7 @@ from django.conf import settings
 from django.core.management.base import BaseCommand, CommandError
 from django.test.utils import override_settings
 from core.advisor.catalog import adapt, available
+from core.advisor.evidence import build_evidence, evidence_contexts
 from core.advisor.pipeline import respond
 from core.advisor.rules import check_build
 from core.chat_service import generate
@@ -50,7 +51,10 @@ class Command(BaseCommand):
     def add_arguments(self, parser):
         parser.add_argument('dataset')
         parser.add_argument('--output', required=True)
+        parser.add_argument('--resume', action='store_true', help='Save completed conversations and resume a matching run.')
         parser.add_argument('--model', default=settings.OLLAMA_MODEL)
+        parser.add_argument('--semantic-only', action='store_true')
+        parser.add_argument('--no-metadata', action='store_true')
         parser.add_argument('--no-hyde', action='store_true')
         parser.add_argument('--hyde-mode', choices=('combined', 'only'), default=settings.ADVISOR_HYDE_MODE)
         parser.add_argument('--no-reranker', action='store_true')
@@ -58,6 +62,7 @@ class Command(BaseCommand):
         parser.add_argument('--selector', choices=('rules', 'llm'), default='rules')
         parser.add_argument('--limit', type=int, help='Chỉ chạy N mẫu đầu (chạy thử).')
         parser.add_argument('--audit-labels', action='store_true', help='Đối chiếu nhãn với catalog, không gọi model.')
+        parser.add_argument('--catalog-snapshot', help='Lưu dữ liệu sản phẩm theo ID để đối chiếu nhãn độc lập.')
 
     def handle(self, *args, **options):
         try:
@@ -73,6 +78,9 @@ class Command(BaseCommand):
         catalog = [adapt(p) for p in Product.objects.select_related('category').defer('embedding').order_by('id')]
         catalog = [p for p in catalog if available(p)]
         by_id = {p['id']: p for p in catalog}
+        if options.get('catalog_snapshot'):
+            Path(options['catalog_snapshot']).write_text(json.dumps(
+                {key: json.loads(context_text(p)) for key, p in by_id.items()}, ensure_ascii=False), encoding='utf8')
         provenance = {
             'dataset_sha256': hashlib.sha256(dataset).hexdigest(),
             'catalog_sha256': hashlib.sha256('\n'.join(p['id'] + '\t' + context_text(p) for p in catalog).encode()).hexdigest(),
@@ -106,17 +114,38 @@ class Command(BaseCommand):
             return
         if not catalog:
             raise CommandError('Catalog chưa có sản phẩm đang bán đủ giá và tồn kho để chạy thực nghiệm.')
-        overrides = dict(OLLAMA_MODEL=options['model'], ADVISOR_HYDE=not options['no_hyde'],
+        overrides = dict(ADVISOR_LEXICAL=not options['semantic_only'], ADVISOR_METADATA=not options['no_metadata'],
+                         OLLAMA_MODEL=options['model'], ADVISOR_HYDE=not options['no_hyde'],
                          ADVISOR_HYDE_MODE=options['hyde_mode'], ADVISOR_RERANK=not options['no_reranker'])
         if options['embedding_model']:
             overrides.update(ADVISOR_EMBEDDING_MODEL=options['embedding_model'], ADVISOR_VECTOR_STORE='memory')
         config = {'model': options['model'], 'selector': options['selector'],
                   'hyde': 'none' if options['no_hyde'] else options['hyde_mode'],
+                  'metadata': not options['no_metadata'], 'lexical': not options['semantic_only'],
                   'reranker': not options['no_reranker'],
                   'embedding_model': overrides.get('ADVISOR_EMBEDDING_MODEL', settings.ADVISOR_EMBEDDING_MODEL)}
         rows, latencies = [], []
+        output = Path(options['output'])
+        output.parent.mkdir(parents=True, exist_ok=True)
+        checkpoint = output.with_suffix('.progress.jsonl')
+        if options['resume']:
+            header = {**config, **provenance, 'count': len(cases)}
+            if checkpoint.exists():
+                with checkpoint.open(encoding='utf8') as saved:
+                    if json.loads(next(saved)) != header:
+                        raise CommandError('Checkpoint configuration, dataset or catalog changed.')
+                    for line in saved:
+                        entry = json.loads(line)
+                        if entry['row']['id'] != cases[len(rows)].get('id', len(rows)):
+                            raise CommandError('Checkpoint sample order mismatch.')
+                        rows.append(entry['row'])
+                        latencies.extend(entry['latencies'])
+            else:
+                checkpoint.write_text(json.dumps(header) + '\n', encoding='utf8')
         with override_settings(**overrides):
             for index, case in enumerate(cases):
+                if index < len(rows):
+                    continue
                 state, history, result = {}, [], {}
                 for message in case['messages']:
                     result, state = respond(message, history, catalog, [], state, generate,
@@ -136,15 +165,18 @@ class Command(BaseCommand):
                 precision = sum(sum(key in relevant for key in retrieved[:i+1]) / (i+1) for i in hits) / max(1, len(hits))
                 # Independent re-check of the final configuration (tỉ lệ lỗi tương thích).
                 checks = check_build(products) if result['stage'] == 'recommendation' else []
-                within, not_exceeded = budget_metrics(result, state['sheet'])
+                within, not_exceeded = budget_metrics(result, state.get('sheet', {}))
+                contexts = [context_text(by_id[key]) for key in context_ids if key in by_id]
                 rows.append({
                     'id': case.get('id', index), 'group': case.get('group'), **config,
                     'user_input': '\n'.join(case['messages']), 'response': result['answer'],
                     'stage': result['stage'],
-                    'retrieved_contexts': [context_text(by_id[key]) for key in context_ids if key in by_id],
+                    'retrieved_contexts': contexts,
+                    'product_contexts': evidence_contexts(result, contexts),
+                    'build_context': build_evidence(result),
                     'reference': case.get('reference', ''), 'result': result,
-                    'field_exact_match': {k: state['sheet'].get(k) == v for k, v in expected.items()},
-                    'expected_requirements': expected, 'predicted_requirements': state['sheet'],
+                    'field_exact_match': {k: state.get('sheet', {}).get(k) == v for k, v in expected.items()},
+                    'expected_requirements': expected, 'predicted_requirements': state.get('sheet', {}),
                     'retrieval_average_precision': precision if relevant else None,
                     'retrieval_id_recall': len(set(retrieved) & relevant) / len(relevant) if relevant else None,
                     'has_compatibility_error': any(c['status'] == 'fail' and c['severity'] == 'error' for c in checks)
@@ -156,6 +188,11 @@ class Command(BaseCommand):
                                             if 'expect_clarification' in case else None,
                     'invalid_llm_ids': result.get('invalid_ids'),
                 })
+                if options['resume']:
+                    with checkpoint.open('a', encoding='utf8') as saved:
+                        saved.write(json.dumps({'row': rows[-1], 'latencies': latencies[-len(case['messages']):]},
+                                               ensure_ascii=False) + '\n')
+                    self.stdout.write(f"{index+1}/{len(cases)} {rows[-1]['id']} {result['stage']}")
         output = Path(options['output'])
         output.parent.mkdir(parents=True, exist_ok=True)
         output.write_text('\n'.join(json.dumps(row, ensure_ascii=False) for row in rows) + '\n', encoding='utf-8')

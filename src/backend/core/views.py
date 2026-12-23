@@ -328,7 +328,10 @@ def register(request):
     phone = str(payload.get('phone', '')).strip()
     password = str(payload.get('password', ''))
     password_confirmation = str(payload.get('password_confirmation', ''))
+    personalize = payload.get('advisor_personalization', True)
     errors = {}
+    if type(personalize) is not bool:
+        errors['advisor_personalization'] = 'Tùy chọn cá nhân hóa không hợp lệ.'
     if not full_name:
         errors['full_name'] = 'Vui lòng nhập họ và tên.'
     if not email or '@' not in email:
@@ -353,7 +356,8 @@ def register(request):
     with transaction.atomic():
         user = User.objects.create_user(username=email, email=email, password=password,
                                         first_name=first_name, last_name=' '.join(remaining_name))
-        customer = Customer.objects.create(user=user, full_name=full_name, phone=phone)
+        customer = Customer.objects.create(user=user, full_name=full_name, phone=phone,
+                                           advisor_personalization=personalize)
         crm.record(customer, crm.Type.REGISTERED, {'email': email, 'phone': phone}, source=crm.Source.CUSTOMER)
     auth_login(request, user)
     return JsonResponse({'message': 'Đăng ký tài khoản thành công.',
